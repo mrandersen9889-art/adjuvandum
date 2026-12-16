@@ -25,6 +25,7 @@
     "app:both": "node scripts/second-household.mjs --both",
     "installer:beta": "node scripts/installer-beta.mjs",
     "installer:final": "node scripts/installer-beta.mjs --final",
+    "installer:pl": "node scripts/installer-beta.mjs --pl",
     "library:index": "node scripts/library-index.mjs"
   },
   "dependencies": {

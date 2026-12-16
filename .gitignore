@@ -32,6 +32,7 @@ Adjuvandum binder.html
 # The beta installer for a second computer (npm run installer:beta)
 Installer-beta.exe
 Installer-Final.exe
+Installer-Final-PLEdition.exe
 
 # Layout reference for the Table: a commercial game screenshot, kept locally only
 docs/features/exchange-table-reference.png

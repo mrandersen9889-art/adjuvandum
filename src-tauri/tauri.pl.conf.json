@@ -1,0 +1,19 @@
+{
+  "bundle": {
+    "resources": {
+      "../data/photos/": "photos/",
+      "../data/manuals/": null,
+      "../data/reference/scenarios.json": "reference/scenarios.json",
+      "../data/reference/seasonal.json": "reference/seasonal.json",
+      "../data/reference/skills.json": "reference/skills.json",
+      "../data/reference/plans.json": "reference/plans.json",
+      "../data/reference/lifelines.json": "reference/lifelines.json",
+      "../data/installer/Donations Welcome.html": "Donations Welcome.html"
+    },
+    "windows": {
+      "nsis": {
+        "installerHooks": "./windows/hooks-pl.nsh"
+      }
+    }
+  }
+}
