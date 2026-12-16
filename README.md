@@ -13,6 +13,28 @@ Edge WebView2, which the installer carries (no internet needed). The app works o
 under 1% of the processor at rest; on a budget laptop with a quarter of the test laptop's power, its heaviest
 steps take 2 to 4 times as long. Measurements and details: [docs/system-requirements.md](docs/system-requirements.md).
 
+## Why the installer is not signed (yet)
+
+Windows shows "Windows protected your PC" for `Installer-Final.exe` because it carries no code-signing certificate.
+Click **More info**, check that it names Installer-Final.exe, then **Run anyway**. To be sure the file is the one
+published here, compare its SHA-256 fingerprint with the list on the
+[download page](https://mrandersen9889-art.github.io/adjuvandum/) (in PowerShell: `Get-FileHash Installer-Final.exe`).
+
+**What happened.** For 1.0 we looked at the [SignPath Foundation](https://signpath.org/terms), which signs open-source
+programs for free. Its conditions do not fit this release yet: it signs only builds made automatically on GitHub's
+servers from this repository (ours are built by hand on the author's computer, a build that needs SQLCipher and
+Strawberry Perl); it accepts no proprietary component (the installer carries Microsoft's WebView2 offline installer,
+so it runs with no internet); and Windows would name "SignPath Foundation" as the publisher. A paid certificate costs
+hundreds of dollars a year, and this program is free. So we judged it better to publish now, unsigned, with
+fingerprints, than to hold the release back.
+
+**How to proceed.** Signing can come in a later version: (1) build the installer with GitHub Actions from this
+repository; (2) settle the WebView2 question with SignPath (ask, or have the installer fetch WebView2 instead of
+carrying it); (3) turn on two-step sign-in for every maintainer on GitHub and SignPath; (4) apply at signpath.org;
+(5) add their credit line to each signed release, and once signed copies have built up reputation, remove the
+"Windows protected your PC" help from the download page. Help with steps 1 and 2 is welcome: see
+[CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Where things are
 
 | Path | What it is |
