@@ -527,6 +527,8 @@
       change and share Adjuvandum; every changed copy that is shared must stay under the same license, with its
       source, and keep this credit. Copyright © 2026 Brother Peter Longo, T.O.P. Comes with no warranty.
     </dd>
+    <dt>Source code</dt>
+    <dd>github.com/mrandersen9889-art/adjuvandum <span class="hint">(type it into a web browser on any computer; the app itself never goes online)</span></dd>
     <dt>Privacy</dt>
     <dd>
       No accounts, no servers, no tracking. Your household’s records live in an encrypted database on this computer,
