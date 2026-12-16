@@ -1,0 +1,29 @@
+{
+  "adjuvandum_pack": 1,
+  "kind": "stove-rows",
+  "id": "example-reactor",
+  "name": "Example: one canister stove",
+  "version": "1.0",
+  "author": "Adjuvandum (example for pack makers)",
+  "about": "A one-row example of a stove-row pack. Its figures are the ones the built-in table already quotes from MSR and the CPSC, so it adds nothing new: copy it and replace the row with your own.",
+  "sources": {
+    "msr_guide": { "title": "A Guide to MSR Backpacking Stoves (August 19, 2024)", "publisher": "Cascade Designs (MSR)", "url": "https://cascadedesigns.com/blog/msr-backpacking-stoves-guide/", "read": "2026-12-05" },
+    "cpsc_fact": { "title": "Carbon Monoxide Fact Sheet", "publisher": "U.S. Consumer Product Safety Commission", "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet", "read": "2026-12-05" },
+    "cpsc_portable": { "title": "Portable Heaters & Camping Equipment", "publisher": "U.S. Consumer Product Safety Commission", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment", "read": "2026-12-05" }
+  },
+  "rows": [
+    {
+      "id": "reactor-17",
+      "group": "standard",
+      "name": "MSR Reactor 1.7L (isobutane-propane canister)",
+      "fuel_type": "Isobutane blend",
+      "stoves": "An all-in-one canister stove with its own pot and heat exchanger.",
+      "unit_family": "weight",
+      "boil": [{ "text": "Reactor 1.7L: 1 liter in 3 minutes; 2.8 liters per oz", "source": "msr_guide" }],
+      "per_liter": { "amount": 0.357, "unit": "oz", "text": "Reactor 1.7L: 2.8 liters per oz", "source": "msr_guide" },
+      "cold": { "text": "Canister stoves don't perform well in extreme cold.", "source": "msr_guide" },
+      "indoor": { "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space.", "source": "cpsc_fact" },
+      "hazards": [{ "text": "Carbon monoxide risk is greater at high altitude.", "source": "cpsc_portable" }]
+    }
+  ]
+}

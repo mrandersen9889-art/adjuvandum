@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<!--
+  The Adjuvandum download page (author, 2026-12-04), published by GitHub Pages from this folder
+  (.github/workflows/pages.yml). One self-contained file: no fonts, scripts or trackers from elsewhere.
+  The download links follow the address the page is served from (<name>.github.io/adjuvandum), so the
+  page needs no editing when the GitHub account is made; the fingerprints block is written by
+  `npm run site:fingerprints` after the final files are built.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adjuvandum</title>
+<meta name="description" content="A free, offline Windows app that helps a household make ready for hard times: supplies, skills, plans, and neighbors.">
+<style>
+  :root {
+    --bg: #f6f3ec; --card: #fffdf8; --ink: #1f1d1a; --muted: #5a554c;
+    --accent: #7a3b12; --accent-ink: #ffffff; --rule: #d9d1c2; --code: #efe9dd;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513; --card: #201e1b; --ink: #ece7dc; --muted: #b3ab9c;
+      --accent: #e0a66b; --accent-ink: #1a1410; --rule: #3a362f; --code: #2a2723;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 1.0625rem/1.6 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; }
+  .skip { position: absolute; left: -999rem; }
+  .skip:focus { left: 1rem; top: 1rem; background: var(--accent); color: var(--accent-ink); padding: .5rem 1rem; }
+  header, main, footer { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+  header { padding-top: 2.5rem; padding-bottom: 1rem; }
+  h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 .25rem; letter-spacing: .02em; }
+  .verse { color: var(--muted); font-style: italic; margin: 0 0 1rem; }
+  .lead { font-size: 1.15rem; margin: 0; }
+  section { background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 1.25rem 1.5rem; margin: 1.25rem 0; }
+  h2 { font-size: 1.35rem; margin: 0 0 .5rem; }
+  h3 { font-size: 1.05rem; margin: 1.25rem 0 .25rem; }
+  p, li { margin: 0 0 .6rem; }
+  ol, ul { padding-left: 1.4rem; margin: 0 0 .6rem; }
+  a { color: var(--accent); }
+  .button { display: inline-block; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; padding: .75rem 1.25rem; border-radius: 8px; margin: .25rem .5rem .25rem 0; }
+  .button.quiet { background: transparent; color: var(--accent); border: 2px solid var(--accent); }
+  .button:focus-visible, a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  .note { color: var(--muted); font-size: .95rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .4rem .5rem; border-bottom: 1px solid var(--rule); }
+  th { width: 34%; }
+  code, pre { font-family: Consolas, "Cascadia Mono", monospace; background: var(--code); border-radius: 4px; }
+  code { padding: .05rem .3rem; }
+  pre { padding: .75rem; overflow-x: auto; font-size: .85rem; white-space: pre; }
+  footer { color: var(--muted); font-size: .9rem; padding-bottom: 3rem; }
+  @media (forced-colors: active) { .button { border: 2px solid ButtonText; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the download</a>
+<header>
+  <h1>Adjuvandum</h1>
+  <p class="verse">Deus, in adiutorium meum intende; Domine, ad adiuvandum me festina. (Psalm 69:2)</p>
+  <p class="lead">
+    A free Windows app that helps a household make ready for hard times: what you have and how long it lasts, who
+    you are and what you can do, plans for each kind of emergency, and the neighbors you can count on. It works
+    without the internet, and your records stay on your own computer, encrypted.
+  </p>
+</header>
+
+<main id="main">
+  <section aria-labelledby="dl-h">
+    <h2 id="dl-h">Download</h2>
+    <p>Adjuvandum comes as seven files: the installer, and the six parts of its Library of books (too big to fit inside the installer).</p>
+    <p>
+      <a class="button" data-file="Installer-Final.exe" href="#">Download the installer</a>
+      <a class="button quiet" data-release href="#">All seven files</a>
+    </p>
+    <h3>How to install</h3>
+    <ol>
+      <li>Open the <a data-release href="#">download page</a> and download <strong>all seven files</strong>: <code>Installer-Final.exe</code> and the six files whose names start with <code>Adjuvandum-Library</code>. The six are large (about 7 GB together), so give them time.</li>
+      <li>Put all seven together in <strong>one folder</strong>, such as Downloads, or on one USB stick.</li>
+      <li>Double-click <code>Installer-Final.exe</code>. If Windows shows a blue box saying <em>“Windows protected your PC,”</em> see below; it is expected.</li>
+      <li>Open Adjuvandum and choose a PIN. Print or write down the recovery key it gives you and keep it safe.</li>
+      <li>At the top of the screen the app says <em>“The Library's books are waiting beside the installer.”</em> Click <strong>Open the Library to add them</strong>, then <strong>Add the books from there</strong>. The app checks every book before copying it in; this takes a few minutes.</li>
+    </ol>
+    <h3>Already installed? Adding the Library later</h3>
+    <ol>
+      <li>Download the six <code>Adjuvandum-Library</code> files into one folder (or get them on a stick from someone who has them).</li>
+      <li>In Adjuvandum: <strong>Library</strong> › <strong>Manuals</strong> › <strong>Books on this computer</strong> › <strong>Add the Library's books</strong>, and choose that folder.</li>
+    </ol>
+    <p class="note">No internet at home? Anyone who has the seven files can copy them to a USB stick for you (16 GB or larger). Inside the app, “Copy the books to a stick” passes the Library on.</p>
+  </section>
+
+  <section aria-labelledby="warn-h">
+    <h2 id="warn-h">“Windows protected your PC”</h2>
+    <p>
+      Windows shows this warning for programs it has not yet seen downloaded many times, and for programs not signed
+      with a paid certificate. Adjuvandum is new and free, so for now Windows does not know it.
+    </p>
+    <ol>
+      <li>Click <strong>More info</strong>.</li>
+      <li>Check that it says <strong>App: Installer-Final.exe</strong>.</li>
+      <li>Click <strong>Run anyway</strong>.</li>
+    </ol>
+    <p>
+      To be sure your copy is the real one, compare its fingerprint with the list below. In Windows PowerShell, in the
+      folder with the files, type <code>Get-FileHash Installer-Final.exe</code>. The long code it shows must match.
+    </p>
+    <!-- FINGERPRINTS (written by npm run site:fingerprints) -->
+    <pre aria-label="SHA-256 fingerprints">DBCA8406DC24A035C61B3B17124839AF193A46BFF871D559DF95F3717DD9C3C8  Installer-Final.exe
+CE4D7AF717B3649E9ECF64979B37DF1EF41230D40F5D6239ED505CDB1C6B9748  Adjuvandum-Library-1-Sacred-Theology.zip
+C404D8574160757809FB48337BE0B0120363B6ED7AD6A04D61E8DDA7D0822059  Adjuvandum-Library-2-Arts-of-Learning.zip
+566968D61E29AE32483D42B9BD1F4EEE85B5944B52E70ED80B30376A37508850  Adjuvandum-Library-3-Theoretical-Knowledge.zip
+850138E088A2D0A7A8C3C965911FC0A15E9E555163E3FE62DBF22F560375FE00  Adjuvandum-Library-4-Practical-Knowledge.zip
+D6229B0317FE50A508D8447CB784FDEA3503CC317F48911E235840AD7755BE32  Adjuvandum-Library-5-Farm-Table-Medicine-Cloth.zip
+5A4FDCCA03840376577C9954013DBC70DCE3D317F659D2C97CF9F1B5D0AC20DE  Adjuvandum-Library-6-Building-Tools-Travel.zip</pre>
+    <!-- /FINGERPRINTS -->
+  </section>
+
+  <section aria-labelledby="req-h">
+    <h2 id="req-h">What your computer needs</h2>
+    <table>
+      <tbody>
+        <tr><th scope="row">Windows</th><td>Windows 10 or 11, 64-bit. Tested on Windows 11. (Not Windows 7 or 8, not macOS or Linux.)</td></tr>
+        <tr><th scope="row">Processor</th><td>Any 64-bit processor from about 2015 on. The app works on one core at a time, so the speed of one core matters, not how many there are.</td></tr>
+        <tr><th scope="row">Memory</th><td>4 GB at the least, 8 GB recommended. The app itself uses about 250 to 350 MB.</td></tr>
+        <tr><th scope="row">Disk space</th><td>About 1 GB for the app; about 8 GB with the Library's books. Your own records stay small (a few MB).</td></tr>
+        <tr><th scope="row">Screen</th><td>1280 × 720 or larger.</td></tr>
+        <tr><th scope="row">Speed</th><td>On the laptop it was built on (a 2023 Core i5, 32 GB), opening it takes half a second and the heaviest step, a two-week Hunker-Down Test, under two seconds. On a budget laptop with a quarter of that power, expect those to take 2 to 4 times as long; ordinary screens stay quick. At rest it uses under 1% of the processor.</td></tr>
+        <tr><th scope="row">Everything it runs on</th><td>Included in the installer: Microsoft Edge WebView2, the part of Windows that draws the app's screens and shows the Library's PDF books. Nothing else needs installing: no .NET, no Java, no Visual C++ package, no account.</td></tr>
+        <tr><th scope="row">Internet</th><td>Only to download it, and only if you choose to press <em>Download radio data</em> or <em>Check for newer data</em>.</td></tr>
+        <tr><th scope="row">Power</th><td>The app lives on your computer, so it is out of reach when the battery runs down. Keep a robust way to charge it (a solar panel, power station or generator), and the printed binder for when it can't be used.</td></tr>
+        <tr><th scope="row">Helpful, not required</th><td>
+          A USB stick (backups, and sharing with neighbors);
+          Wi-Fi or Bluetooth (trading with a household you have met, with no internet);
+          a printer (the recovery key, one-page plans, the binder);
+          a camera (QR codes).
+        </td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section aria-labelledby="priv-h">
+    <h2 id="priv-h">Your privacy</h2>
+    <p>
+      No accounts, no servers, no tracking. Your household's records live in an encrypted database on your computer,
+      opened only with your PIN or recovery key. Adjuvandum goes on the internet only when you press one of a few
+      clearly marked buttons, and information leaves your computer only for households you have met in person, sealed
+      so only they can read it, and only what you choose to share.
+    </p>
+  </section>
+
+  <section aria-labelledby="give-h">
+    <h2 id="give-h">Free, and open</h2>
+    <p>
+      Every feature is free for every household. Adjuvandum is free software under the GNU General Public License,
+      version 3 or any later version: you may use it, study it, change it and share it.
+      <a data-repo href="#">The source code is here.</a>
+    </p>
+    <p>
+      <strong>Add-ons.</strong> Households can add packs of data, made by anyone: the first kind adds stoves and fuels to
+      the app's sourced table. Packs are data only, checked by the app, and kept in your encrypted records.
+      <a data-repo-path="docs/add-ons.md" href="#">How to make and share a pack.</a>
+    </p>
+    <p>If it has helped your household, a gift helps keep the work going:</p>
+    <p><a class="button" href="https://www.buymeacoffee.com/peterlongo">Buy me a coffee</a></p>
+  </section>
+</main>
+
+<footer>
+  <p>Made by Brother Peter Longo, T.O.P. Copyright © 2026. Adjuvandum is a tool for making ready; it is not medical, legal or professional advice.</p>
+</footer>
+
+<script>
+  // The links follow where this page lives: <name>.github.io/<repo> → github.com/<name>/<repo>.
+  (function () {
+    var owner = location.hostname.split('.')[0];
+    var repo = location.pathname.split('/').filter(Boolean)[0] || 'adjuvandum';
+    if (!/\.github\.io$/.test(location.hostname)) return;
+    var base = 'https://github.com/' + owner + '/' + repo;
+    document.querySelectorAll('[data-release]').forEach(function (a) { a.href = base + '/releases/latest'; });
+    document.querySelectorAll('[data-repo]').forEach(function (a) { a.href = base; });
+    document.querySelectorAll('[data-repo-path]').forEach(function (a) { a.href = base + '/blob/main/' + a.getAttribute('data-repo-path'); });
+    document.querySelectorAll('[data-file]').forEach(function (a) { a.href = base + '/releases/latest/download/' + a.getAttribute('data-file'); });
+  })();
+</script>
+</body>
+</html>

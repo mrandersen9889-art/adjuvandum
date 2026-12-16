@@ -1,0 +1,98 @@
+{
+ "type": "flowchart",
+ "motion": "trace",
+ "title": "Backups and moving to a new computer",
+ "subtitle": "Settings on the old device; Upload Data on the new one",
+ "nodes": [
+  {
+   "id": "set",
+   "label": "Settings",
+   "row": 0,
+   "col": 1,
+   "icon": "gear"
+  },
+  {
+   "id": "bk",
+   "label": "Make a backup",
+   "row": 1,
+   "col": 0,
+   "sub": "encrypted file"
+  },
+  {
+   "id": "send",
+   "label": "Send to new device",
+   "row": 1,
+   "col": 2,
+   "sub": "Wi-Fi, Bluetooth, USB stick"
+  },
+  {
+   "id": "code",
+   "label": "6-digit code",
+   "row": 2,
+   "col": 2,
+   "sub": "both screens"
+  },
+  {
+   "id": "rest",
+   "label": "Restore from a backup",
+   "row": 2,
+   "col": 0,
+   "sub": "sign-in screen"
+  },
+  {
+   "id": "up",
+   "label": "Upload Data from Old Device",
+   "row": 3,
+   "col": 2,
+   "sub": "new device sign-in",
+   "focal": true
+  },
+  {
+   "id": "keep",
+   "label": "Household added",
+   "row": 4,
+   "col": 1,
+   "shape": "terminal",
+   "sub": "old copy kept by default"
+  }
+ ],
+ "edges": [
+  [
+   "set",
+   "bk"
+  ],
+  [
+   "set",
+   "send",
+   "",
+   "primary"
+  ],
+  [
+   "send",
+   "code",
+   "",
+   "primary"
+  ],
+  [
+   "code",
+   "up",
+   "",
+   "primary"
+  ],
+  [
+   "bk",
+   "rest",
+   "later"
+  ],
+  [
+   "rest",
+   "keep"
+  ],
+  [
+   "up",
+   "keep",
+   "",
+   "primary"
+  ]
+ ]
+}

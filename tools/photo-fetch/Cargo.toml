@@ -1,0 +1,12 @@
+[package]
+name = "photo-fetch"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Build-time tool: downloads openly licensed species photos for Adjuvandum's photo library"
+
+[dependencies]
+ureq = { version = "2", features = ["json"] }
+serde_json = "1"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+webp = "0.3"

@@ -1,0 +1,48 @@
+THE ADJUVANDUM LIBRARY: HOW TO ADD THESE BOOKS
+
+These six files are the books for the Library in the Adjuvandum app.
+They are part of the app, but they are too big to fit inside the installer,
+so they come beside it. Keep all of them. You do not need to unzip them.
+
+
+IF YOU HAVE NOT INSTALLED ADJUVANDUM YET
+
+1. Put Installer-Final.exe and the six files whose names start with
+   "Adjuvandum-Library" together in ONE folder (or on one USB stick).
+   Do not put them in separate folders.
+2. Double-click Installer-Final.exe and follow its steps.
+3. Open Adjuvandum and set up your PIN.
+4. At the top of the screen the app says:
+   "The Library's books are waiting beside the installer."
+   Click "Open the Library to add them."
+5. Click "Add the books from there."
+6. Wait. The app checks every book to make sure it is whole, then copies
+   it in. This can take a few minutes. Keep the stick in until it is done.
+7. When it is done, the app tells you how many books it added.
+
+
+IF ADJUVANDUM IS ALREADY INSTALLED ON THIS COMPUTER
+
+1. Put the six files whose names start with "Adjuvandum-Library" together
+   in ONE folder you can find again, such as Downloads, or on a USB stick.
+2. Open the Adjuvandum app and unlock it with your PIN.
+3. Click Library in the menu on the left.
+4. Click the Manuals tab.
+5. Find the box called "Books on this computer."
+6. Click the button "Add the Library's books."
+7. A window opens. Find the folder or stick that holds the six files.
+   Click it once, then click "Select Folder."
+8. Wait. The app checks every book, then copies the good ones in.
+   This can take a few minutes.
+9. When it is done, the app tells you how many books it added.
+
+
+GOOD TO KNOW
+
+- You can add the books in parts, one file at a time, if you like.
+  The box "Books on this computer" shows which of the six are still missing.
+- The app never copies a damaged book. If one is damaged, it tells you which.
+  Download that file again, or ask for a new copy.
+- When it is done, you may delete the six files. The app keeps its own copy.
+- To pass the books on to a neighbor, use "Copy the books to a stick"
+  in the same box.

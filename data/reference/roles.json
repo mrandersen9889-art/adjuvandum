@@ -1,0 +1,317 @@
+{
+  "_about": "Survival roles for Careers and Welcome and Orientation (2026-11-23). Each role: the skill families it draws on (data/reference/skills.json), the O*NET elements and keywords that point to it from a career (data/reference/onet-occupations.tsv), the interest types it suits (Holland's six: R I A S E C), the settings it is needed in (1-6), how physical it is, and the youngest age that can take it. Historical names live in the description. Goals are new ground (strategic, finite); tasks keep up what is already within reach (tactical, recurring).",
+  "status": "draft, needs review",
+  "sources": [
+    "O*NET 30.3 Database, U.S. Department of Labor, Employment and Training Administration (CC BY 4.0).",
+    "The Rule of St. Benedict, ch. 31 (the cellarer), ch. 36 (the sick), ch. 66 (the porter).",
+    "Xenophon, Oeconomicus (the household manager).",
+    "Genesis 41 (Joseph over the storehouses of Egypt)."
+  ],
+  "rungs": [
+    { "n": 1, "key": "inconvenience", "name": "Inconvenience", "what": "Hours to a few days, such as a storm outage. Life mostly goes on." },
+    { "n": 2, "key": "disruption", "name": "Disruption", "what": "Days to weeks. Services stop, then come back." },
+    { "n": 3, "key": "grid_down", "name": "Grid-down", "what": "Months without power, water service or phones." },
+    { "n": 4, "key": "displacement", "name": "Displacement", "what": "Bugged out: living from the kits, away from home." },
+    { "n": 5, "key": "collapse", "name": "Collapse", "what": "The old systems don't return. A local economy of trades and barter." },
+    { "n": 6, "key": "starting_over", "name": "Starting over", "what": "Rebuilding a household and community: land, shelter, trades and order." }
+  ],
+  "chores": [
+    "Set and clear the table",
+    "Sort and put away clean laundry",
+    "Feed the animals with a grown-up",
+    "Carry light things (a roll of paper, a cup of water)",
+    "Pick up toys and tidy one space",
+    "Water the garden with a small can",
+    "Fetch an item on request",
+    "Help sort the pantry by kind"
+  ],
+  "roles": [
+    {
+      "key": "steward", "name": "Steward and coordinator",
+      "what": "Keeps the whole household in view: who does what, what comes next, and what the plan says. Historically the steward or seneschal ran a lord's household and estates and answered for every account; Xenophon's household manager (oikonomos) and the reeve, a manor's working foreman, did the same work at different scales.",
+      "riasec": "EC", "families": ["Leadership, Planning and Community", "Thinking and Problem Solving"],
+      "elements": ["4.A.4.b.1", "4.A.2.b.6", "4.A.2.b.4", "2.B.1.b", "2.B.5.d", "2.C.1.a", "4.A.4.b.4", "2.B.4.e"],
+      "keywords": ["manage", "coordinate", "supervise", "direct", "plan", "schedule", "administrator", "manager", "director", "superintendent", "foreman", "chief"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "none", "min_age": 14,
+      "goals": ["Write the household's plan for the first 72 hours", "Hold a family planning meeting each season"],
+      "tasks": [{ "name": "Weekly: review the plan and who does what", "every_days": 7, "kind": "routine" }]
+    },
+    {
+      "key": "quartermaster", "name": "Quartermaster and record-keeper",
+      "what": "Knows what the household has, where, and how fast it is used; keeps honest accounts of stores, gifts and barter. Historically the monastic cellarer kept a community's stores (Rule of St. Benedict, ch. 31); the chamberlain, bursar and comptroller (the keeper of the counter-roll that checked the accounts) kept treasure and books; Joseph was set over Egypt's storehouses for seven lean years (Genesis 41).",
+      "riasec": "CE", "families": ["Money, Records and Trade", "Food Preservation"],
+      "elements": ["2.C.1.c", "2.B.5.b", "4.A.3.b.6", "4.A.4.c.3", "4.A.2.a.2", "4.A.4.c.1", "2.C.1.b", "2.A.1.e"],
+      "keywords": ["account", "accounting", "audit", "inventory", "financial", "budget", "bookkeeping", "ledger", "stock", "warehouse", "purchasing", "procurement", "logistic", "clerk", "payroll", "tax", "bank", "fiduciary", "treasurer", "supply"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "none", "min_age": 14,
+      "goals": ["Keep a running count of every critical item for one season", "Set up a barter ledger the household trusts"],
+      "tasks": [{ "name": "Weekly: count the critical stores and log what was used", "every_days": 7, "kind": "routine" }]
+    },
+    {
+      "key": "medic", "name": "Medic",
+      "what": "First aid, wound care, medicines and the sick room. Historically the monastic infirmarian cared for the sick brothers (the Rule asks a servant who fears God for them, ch. 36); the barber-surgeon set bones and dressed wounds.",
+      "riasec": "SI", "families": ["First Aid and Medicine", "Hygiene and Sanitation"],
+      "elements": ["2.C.5.a", "4.A.4.a.5", "2.C.4.d", "2.C.4.c", "2.C.5.b"],
+      "keywords": ["patient", "medical", "nursing", "nurse", "health", "clinical", "wound", "treatment", "diagnose", "physician", "paramedic", "emergency", "therapy", "pharmacy", "medication", "dental", "veterinary"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "light", "min_age": 14,
+      "goals": ["Earn or renew a first aid and CPR certificate", "Build a sick-room kit and a written care routine"],
+      "tasks": [{ "name": "Monthly: check the first-aid kits and expiry dates", "every_days": 30, "kind": "maintenance" }]
+    },
+    {
+      "key": "midwife", "name": "Midwife and apothecary",
+      "what": "Births, women's and children's health, and remedies from the garden and the wild, with their warnings. Historically the midwife and the apothecary, who kept and compounded remedies, served every village and town.",
+      "riasec": "SI", "families": ["Herbal Apothecary", "First Aid and Medicine", "Caregiving"],
+      "elements": ["2.C.5.a", "2.C.4.c", "2.C.4.d", "4.A.4.a.5"],
+      "keywords": ["midwife", "obstetric", "childbirth", "pharmacist", "pharmacy", "herb", "botanical", "compound", "prenatal", "lactation", "pediatric"],
+      "rungs": [3, 5, 6], "physical": "light", "min_age": 14,
+      "goals": ["Learn the household's herb safety rules and look-alikes", "Study an emergency childbirth guide"],
+      "tasks": [{ "name": "Seasonal: tend and label the herb garden", "every_days": 90, "kind": "routine" }]
+    },
+    {
+      "key": "caregiver", "name": "Caregiver",
+      "what": "Care for the young, the old and the sick: meals, washing, company and calm. Historically the nurse of a household and the almshouse keeper; every household's care of its own.",
+      "riasec": "S", "families": ["Caregiving", "Mind and Wellbeing"],
+      "elements": ["4.A.4.a.5", "2.B.1.f", "2.B.1.a", "2.C.5.b"],
+      "keywords": ["care", "child", "childcare", "elderly", "aide", "attendant", "caregiver", "nanny", "disabled", "personal", "companion", "home", "residential"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "light", "min_age": 6,
+      "goals": ["Write a care routine for each person who needs one"],
+      "tasks": [{ "name": "Daily: check on each person who needs care", "every_days": 1, "kind": "routine" }]
+    },
+    {
+      "key": "water", "name": "Water steward",
+      "what": "Stored water, filters, rain barrels and the well: enough, and clean. Historically the water-carrier and the keeper of the village well or cistern.",
+      "riasec": "RI", "families": ["Water", "Plumbing"],
+      "elements": ["2.C.4.c", "2.C.4.d", "4.A.1.a.2", "2.B.3.g"],
+      "keywords": ["water", "wastewater", "plumb", "pipe", "pump", "treatment", "irrigation", "well", "sanitation", "utility", "plant", "hydrologist"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "normal", "min_age": 6,
+      "goals": ["Store two weeks of water for everyone", "Learn to purify water by the crudest means"],
+      "tasks": [{ "name": "Monthly: rotate stored water and check the filters", "every_days": 30, "kind": "maintenance" }]
+    },
+    {
+      "key": "power", "name": "Power and heat steward",
+      "what": "Generators, solar, batteries, fuel and the fire that keeps the house warm. Historically the hearth-keeper and the charcoal burner, who made the fuel the smiths and households burned.",
+      "riasec": "RI", "families": ["Power and Energy", "Electrical", "Fire, Heat and Light"],
+      "elements": ["2.C.3.b", "2.C.4.b", "2.B.3.d", "4.A.3.b.5", "2.B.3.h"],
+      "keywords": ["electrical", "electrician", "wiring", "circuit", "power", "solar", "generator", "battery", "energy", "lineman", "line", "hvac", "heating", "boiler", "fuel", "furnace"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "normal", "min_age": 14,
+      "goals": ["Run the household's backup power safely for a weekend", "Lay in a season of firewood or fuel"],
+      "tasks": [{ "name": "Monthly: run the generator 20 minutes and check the fuel", "every_days": 30, "kind": "maintenance" }]
+    },
+    {
+      "key": "builder", "name": "Builder and repairer",
+      "what": "Roofs, walls, doors, shelters and every fix in between. Historically the carpenter and joiner, the mason, and the thatcher who kept the roofs.",
+      "riasec": "R", "families": ["Carpentry", "Masonry", "General Workshop"],
+      "elements": ["2.C.3.d", "2.B.3.l", "2.B.3.d", "4.A.3.a.2", "4.A.3.a.1", "4.A.1.b.2"],
+      "keywords": ["construction", "carpenter", "build", "framing", "roof", "masonry", "concrete", "drywall", "structure", "repair", "maintenance", "remodel", "contractor", "laborer", "install"],
+      "rungs": [2, 3, 4, 5, 6], "physical": "strong", "min_age": 14,
+      "goals": ["Board and secure the house after storm damage, as a drill", "Build a raised bed, a shed or a shelter"],
+      "tasks": [{ "name": "Seasonal: walk the house and list what needs fixing", "every_days": 90, "kind": "maintenance" }]
+    },
+    {
+      "key": "mechanic", "name": "Mechanic",
+      "what": "Engines, vehicles, pumps and tools kept running. Historically the wheelwright, who made and mended wheels and carts, and the millwright, who kept the mill turning.",
+      "riasec": "R", "families": ["Small Engines", "Vehicles and Transport", "Metalworking"],
+      "elements": ["2.C.3.e", "4.A.3.b.4", "2.B.3.k", "2.B.3.j", "2.B.3.l"],
+      "keywords": ["mechanic", "engine", "vehicle", "automotive", "diesel", "repair", "maintenance", "machinery", "technician", "hydraulic", "motor", "aircraft", "equipment"],
+      "rungs": [2, 3, 4, 5, 6], "physical": "normal", "min_age": 14,
+      "goals": ["Learn to service the household's vehicles and small engines"],
+      "tasks": [{ "name": "Monthly: check oil, tires and belts on each vehicle", "every_days": 30, "kind": "maintenance" }]
+    },
+    {
+      "key": "grower", "name": "Grower",
+      "what": "Gardens, seed saving, orchards and fields. Historically the husbandman and ploughman, and the hayward who kept the hedges and fences.",
+      "riasec": "R", "families": ["Gardening and Seed", "Farming and Animal Care"],
+      "elements": ["2.C.2.b", "2.C.4.d", "4.A.3.a.1"],
+      "keywords": ["farm", "agricultural", "crop", "plant", "soil", "garden", "nursery", "greenhouse", "horticulture", "landscape", "grow", "harvest", "seed", "orchard", "forest"],
+      "rungs": [3, 5, 6], "physical": "normal", "min_age": 6,
+      "goals": ["Grow one season's worth of a staple crop", "Save seed from five vegetables"],
+      "tasks": [{ "name": "Weekly in season: weed, water and record the garden", "every_days": 7, "kind": "routine" }]
+    },
+    {
+      "key": "herdsman", "name": "Herdsman and beekeeper",
+      "what": "Chickens, goats, rabbits, bees and the animals that feed and help the household. Historically the shepherd and herdsman, and the beekeeper whose wax made candles and whose honey sweetened and healed.",
+      "riasec": "R", "families": ["Farming and Animal Care"],
+      "elements": ["2.C.4.d", "2.C.2.b", "4.A.3.a.1"],
+      "keywords": ["animal", "livestock", "veterinary", "breeding", "poultry", "dairy", "rancher", "kennel", "groom", "feed", "herd", "bee", "apiary"],
+      "rungs": [5, 6], "physical": "normal", "min_age": 6,
+      "goals": ["Keep a small flock or hive for one year"],
+      "tasks": [{ "name": "Daily: feed, water and check the animals", "every_days": 1, "kind": "routine" }]
+    },
+    {
+      "key": "cook", "name": "Cook and preserver",
+      "what": "Meals from stores and the garden, and putting food by: canning, drying, smoking and salting. Historically the household cook, the baker and the butcher.",
+      "riasec": "RA", "families": ["Cooking", "Food Preservation", "Butchery"],
+      "elements": ["2.C.2.b", "2.C.2.a", "4.A.3.a.2"],
+      "keywords": ["food", "cook", "chef", "baker", "bake", "kitchen", "meat", "butcher", "cater", "meal", "restaurant", "dietitian", "nutrition", "preserv", "canning"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "light", "min_age": 6,
+      "goals": ["Cook a week of meals from storage alone", "Learn safe pressure canning"],
+      "tasks": [{ "name": "Weekly: cook one meal from the oldest stores", "every_days": 7, "kind": "meal" }]
+    },
+    {
+      "key": "miller", "name": "Miller, baker and brewer",
+      "what": "Grain to flour to bread, and the brewing and fermenting that keep food and drink safe. Historically the miller, the baker and the brewer were each a trade of their own.",
+      "riasec": "RC", "families": ["Milling and Baking", "Brewing"],
+      "elements": ["2.C.2.a", "2.C.2.b", "2.B.3.h"],
+      "keywords": ["bake", "baker", "bread", "flour", "grain", "mill", "brew", "ferment", "distill", "food", "process"],
+      "rungs": [5, 6], "physical": "normal", "min_age": 14,
+      "goals": ["Bake bread from whole grain by hand"],
+      "tasks": [{ "name": "Weekly: bake the household's bread", "every_days": 7, "kind": "meal" }]
+    },
+    {
+      "key": "forager", "name": "Forager, hunter and fisher",
+      "what": "Wild food, game and fish, taken lawfully and safely. Historically the forester, the fowler and the fisherman.",
+      "riasec": "R", "families": ["Foraging and Wild Food", "Hunting, Trapping and Fishing", "Butchery"],
+      "elements": ["2.C.4.d", "4.A.3.a.1", "4.A.1.b.1"],
+      "keywords": ["fish", "hunt", "wildlife", "game", "trap", "forest", "conservation", "ranger", "outdoor", "guide"],
+      "rungs": [3, 4, 5, 6], "physical": "strong", "min_age": 14,
+      "goals": ["Learn five wild foods and their look-alikes", "Take and process a deer or a day's catch"],
+      "tasks": [{ "name": "Seasonal: a foraging or fishing outing, logged", "every_days": 90, "kind": "project" }]
+    },
+    {
+      "key": "teacher", "name": "Teacher",
+      "what": "Teaches the children their lessons and teaches everyone the skills that keep them safe. Historically the schoolmaster and the monastic novice master; every master who took an apprentice.",
+      "riasec": "SA", "families": ["Teaching and Learning", "Books and Manuals"],
+      "elements": ["4.A.4.b.3", "2.B.1.e", "2.C.6", "2.A.2.c", "4.A.4.b.5"],
+      "keywords": ["teach", "teacher", "instruct", "student", "school", "education", "curriculum", "tutor", "trainer", "training", "lesson", "professor", "coach"],
+      "rungs": [2, 3, 4, 5, 6], "physical": "none", "min_age": 14,
+      "goals": ["Plan a month of lessons the household can keep up without power"],
+      "tasks": [{ "name": "Weekly: a skill lesson for the household", "every_days": 7, "kind": "routine" }]
+    },
+    {
+      "key": "communicator", "name": "Communicator and radio operator",
+      "what": "Radios, the calling tree, messages to and from the outside, and news checked before it is passed on. Historically the herald and the messenger, and the bell-ringer who called the parish together.",
+      "riasec": "RC", "families": ["Radio and Communications Technology", "Communication and Languages"],
+      "elements": ["2.C.9.a", "2.C.9.b", "4.A.4.a.3", "2.C.3.a"],
+      "keywords": ["radio", "telecommunication", "dispatcher", "broadcast", "communication", "network", "antenna", "signal", "operator", "journalist", "reporter", "media"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "none", "min_age": 14,
+      "goals": ["Earn an amateur radio license", "Test the calling tree with everyone on it"],
+      "tasks": [{ "name": "Weekly: a radio check-in on the household frequency", "every_days": 7, "kind": "routine" }]
+    },
+    {
+      "key": "watch", "name": "Watch and protector",
+      "what": "Keeps the household safe: locks, lights, who comes and goes, and a calm plan if trouble comes. Historically the porter at the gate (Rule of St. Benedict, ch. 66), the watchman and the constable.",
+      "riasec": "RE", "families": ["Security and Protection"],
+      "elements": ["2.C.8.a", "2.C.8.b", "4.A.1.b.1", "4.A.1.a.2"],
+      "keywords": ["police", "security", "guard", "patrol", "law", "enforcement", "officer", "corrections", "military", "firefighter", "protect", "investigat", "detective"],
+      "rungs": [2, 3, 4, 5, 6], "physical": "strong", "min_age": 14,
+      "goals": ["Walk the house at night and fix what a stranger could use", "Take a firearms safety or self-defense course"],
+      "tasks": [{ "name": "Nightly in an emergency: lock up and check the doors", "every_days": 1, "kind": "routine" }]
+    },
+    {
+      "key": "navigator", "name": "Navigator and scout",
+      "what": "Maps, routes, the way out and the way back, and what lies ahead. Historically the scout, the pilot and the surveyor.",
+      "riasec": "RI", "families": ["Navigation and Outdoor Skills", "Vehicles and Transport"],
+      "elements": ["2.C.4.g", "2.C.10", "4.A.3.a.4"],
+      "keywords": ["driver", "pilot", "navigation", "survey", "map", "geographic", "transport", "truck", "route", "delivery", "dispatch", "logistic", "ship", "captain"],
+      "rungs": [3, 4, 5, 6], "physical": "normal", "min_age": 14,
+      "goals": ["Walk the evacuation routes and mark them on a paper map", "Learn to navigate by map and compass"],
+      "tasks": [{ "name": "Seasonal: drive or walk the routes and note changes", "every_days": 90, "kind": "routine" }]
+    },
+    {
+      "key": "trader", "name": "Trader and negotiator",
+      "what": "Fair exchange with neighbors and markets, and settling disputes before they grow. Historically the merchant, the moneychanger and the guild warden who kept a guild's funds and settled its quarrels.",
+      "riasec": "EC", "families": ["Money, Records and Trade", "Communication and Languages"],
+      "elements": ["2.B.1.d", "2.B.1.c", "2.C.1.d", "4.A.4.a.6", "4.A.4.a.7", "2.C.1.c"],
+      "keywords": ["sale", "sell", "purchas", "buyer", "negotiat", "broker", "agent", "merchant", "trade", "retail", "market", "contract", "real", "estate", "insurance", "bank", "lawyer", "mediator"],
+      "rungs": [3, 5, 6], "physical": "none", "min_age": 14,
+      "goals": ["Learn the barter value of the household's surplus"],
+      "tasks": [{ "name": "Monthly: list what the household could trade or give", "every_days": 30, "kind": "routine" }]
+    },
+    {
+      "key": "chaplain", "name": "Chaplain and keeper of morale",
+      "what": "Prayer, hope, comfort for the grieving, and the feasts and songs that keep a household's heart. Historically the chaplain and the almoner, who gave a house's alms to the poor, and the minstrel and storyteller.",
+      "riasec": "SA", "families": ["Faith and Contemplation", "Music", "Mind and Wellbeing", "Writing and Storytelling"],
+      "elements": ["2.C.7.e", "2.C.5.b", "2.B.1.a", "2.C.4.e", "2.C.7.c"],
+      "keywords": ["clergy", "pastor", "minister", "religious", "chaplain", "counsel", "counselor", "therapist", "social", "music", "musician", "artist", "performer", "writer", "psychologist"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "none", "min_age": 6,
+      "goals": ["Keep the household's prayer and feast days through a hard season"],
+      "tasks": [{ "name": "Daily: a time of prayer or quiet together", "every_days": 1, "kind": "routine" }]
+    },
+    {
+      "key": "scribe", "name": "Scribe and archivist",
+      "what": "Writes down what happened, what was learned, and what must not be lost; keeps the binder and the papers. Historically the scribe, the notary and the scrivener who wrote and witnessed records.",
+      "riasec": "CA", "families": ["Writing and Storytelling", "Books and Manuals", "Money, Records and Trade"],
+      "elements": ["2.A.1.c", "4.A.3.b.6", "2.C.7.a", "2.C.1.b"],
+      "keywords": ["writer", "editor", "librarian", "archivist", "record", "clerk", "secretary", "paralegal", "legal", "document", "transcription", "historian"],
+      "rungs": [3, 4, 5, 6], "physical": "none", "min_age": 6,
+      "goals": ["Keep the printed binder current and its papers in order"],
+      "tasks": [{ "name": "Weekly in an emergency: write the household's log", "every_days": 7, "kind": "routine" }]
+    },
+    {
+      "key": "smith", "name": "Smith and metalworker",
+      "what": "Tools, hinges, nails and blades made and mended. Historically the blacksmith, the farrier who shod horses, and the tinker who mended pots.",
+      "riasec": "R", "families": ["Blacksmithing", "Metalworking"],
+      "elements": ["2.C.3.e", "2.C.2.a", "4.A.3.a.3"],
+      "keywords": ["weld", "welder", "metal", "machinist", "fabricat", "forge", "steel", "iron", "sheet", "tool", "die"],
+      "rungs": [5, 6], "physical": "strong", "min_age": 14,
+      "goals": ["Forge or weld a simple tool"],
+      "tasks": [{ "name": "Seasonal: sharpen and oil the household's tools", "every_days": 90, "kind": "maintenance" }]
+    },
+    {
+      "key": "weaver", "name": "Weaver, tailor and leatherworker",
+      "what": "Clothes, blankets, mending, shoes and harness. Historically the spinner and weaver, the tailor, the tanner and the cordwainer who made shoes.",
+      "riasec": "RA", "families": ["Textiles and Sewing", "Leather and Shoemaking"],
+      "elements": ["2.C.2.a", "2.C.3.c"],
+      "keywords": ["sew", "tailor", "textile", "fabric", "garment", "upholster", "leather", "shoe", "weav", "knit", "pattern", "fashion"],
+      "rungs": [3, 5, 6], "physical": "light", "min_age": 6,
+      "goals": ["Mend, patch and darn everything that needs it", "Make a garment from cloth"],
+      "tasks": [{ "name": "Monthly: a mending evening", "every_days": 30, "kind": "routine" }]
+    },
+    {
+      "key": "chandler", "name": "Chandler, potter and cooper",
+      "what": "Candles and soap, pots and crocks, and barrels that hold water and food. Historically the chandler, the potter and the cooper were each a trade of their own.",
+      "riasec": "RA", "families": ["Candle and Soap", "Pottery", "Barrel-making"],
+      "elements": ["2.C.2.a", "2.C.4.c"],
+      "keywords": ["chemical", "candle", "soap", "ceramic", "pottery", "kiln", "barrel", "cooper", "craft", "artisan"],
+      "rungs": [5, 6], "physical": "normal", "min_age": 14,
+      "goals": ["Make a season's soap and candles"],
+      "tasks": [{ "name": "Seasonal: a batch of soap or candles", "every_days": 90, "kind": "project" }]
+    },
+    {
+      "key": "sanitation", "name": "Sanitation keeper",
+      "what": "Toilets without water, waste, washing and the habits that keep sickness away. Historically the gong farmer who emptied the privies, and the laundress.",
+      "riasec": "R", "families": ["Hygiene and Sanitation", "Plumbing"],
+      "elements": ["2.C.4.d", "2.C.4.c", "4.A.3.a.1"],
+      "keywords": ["sanitation", "waste", "janitor", "custodian", "cleaning", "housekeep", "laundry", "hazardous", "environmental", "pest", "refuse"],
+      "rungs": [2, 3, 4, 5, 6], "physical": "normal", "min_age": 6,
+      "goals": ["Set up a working toilet for a grid-down month"],
+      "tasks": [{ "name": "Daily in an emergency: handwashing station and waste check", "every_days": 1, "kind": "routine" }]
+    },
+    {
+      "key": "technician", "name": "Technician and tinkerer",
+      "what": "Computers, phones, electronics and the clever fixes that make a part do another job. Historically the clockmaker and instrument-maker.",
+      "riasec": "IR", "families": ["Computers and Electronics", "Science and Nature Study"],
+      "elements": ["2.C.3.a", "2.B.3.e", "2.B.3.k", "4.A.3.b.1", "4.A.3.b.5", "2.C.3.b"],
+      "keywords": ["computer", "software", "network", "electronic", "technician", "engineer", "programmer", "developer", "database", "telecommunication", "instrument"],
+      "rungs": [1, 2, 3, 4], "physical": "none", "min_age": 14,
+      "goals": ["Keep this app, its backups and a laptop powered through an outage"],
+      "tasks": [{ "name": "Monthly: back up the household's records", "every_days": 30, "kind": "maintenance" }]
+    },
+    {
+      "key": "organizer", "name": "Neighborhood organizer",
+      "what": "Brings neighbors together: who has what, who needs what, and who checks on whom. Historically the reeve and the parish churchwardens, and the guild that bound a town's craftsmen together.",
+      "riasec": "SE", "families": ["Leadership, Planning and Community", "Communication and Languages"],
+      "elements": ["4.A.4.a.4", "2.B.1.b", "4.A.4.b.2", "2.B.1.c", "2.C.8.b", "2.C.4.f"],
+      "keywords": ["community", "social", "outreach", "volunteer", "nonprofit", "fundraising", "public", "government", "relations", "event", "organizer", "church", "parish"],
+      "rungs": [2, 3, 5, 6], "physical": "none", "min_age": 14,
+      "goals": ["Meet every neighbor on the street and record who has what to share"],
+      "tasks": [{ "name": "Monthly: a neighbor check-in or gathering", "every_days": 30, "kind": "routine" }]
+    },
+    {
+      "key": "runner", "name": "Runner and helper",
+      "what": "Fetches, carries, delivers messages and lends a hand wherever it's needed: the first role of every apprentice. Historically the page and the apprentice, who learned a trade by serving in it.",
+      "riasec": "RS", "families": ["Games, Sport and Fitness", "Navigation and Outdoor Skills"],
+      "elements": ["4.A.3.a.1", "4.A.3.a.2"],
+      "keywords": ["helper", "laborer", "mover", "courier", "messenger", "runner", "stock", "assistant", "attendant"],
+      "rungs": [1, 2, 3, 4, 5, 6], "physical": "light", "min_age": 6,
+      "goals": ["Learn the route to each meeting point on foot"],
+      "tasks": [{ "name": "Daily in an emergency: fetch water and carry messages", "every_days": 1, "kind": "routine" }]
+    }
+  ],
+  "careers": [
+    { "code": "x-homemaker", "title": "Homemaker or parent at home", "riasec": "SR", "elements": ["4.A.4.a.5", "4.A.4.c.3", "2.B.5.a", "2.C.2.b", "4.A.2.b.6"], "keywords": ["care", "child", "cook", "meal", "home", "household", "garden", "budget", "teach", "clean", "laundry"] },
+    { "code": "x-student", "title": "Student", "riasec": "I", "elements": ["2.A.2.b", "2.A.1.a", "2.A.2.c"], "keywords": ["student", "learn", "study"] },
+    { "code": "x-retired", "title": "Retired", "riasec": "S", "elements": ["4.A.4.b.5", "4.A.4.b.6"], "keywords": ["mentor", "advice", "teach"] },
+    { "code": "x-volunteer", "title": "Volunteer", "riasec": "SE", "elements": ["4.A.4.a.5", "4.A.4.a.4", "2.B.1.f"], "keywords": ["volunteer", "community", "outreach", "care"] },
+    { "code": "x-religious", "title": "Religious life (priest, religious sister or brother, deacon)", "riasec": "SA", "elements": ["2.C.7.e", "2.C.5.b", "4.A.4.a.5", "4.A.4.b.3"], "keywords": ["religious", "clergy", "pastor", "counsel", "prayer", "teach", "parish", "church"] }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "_about": "Starting Emergency Plans (spec, Emergency Plans). Each becomes the household's own plan on first use and can be changed. Steps are short lines from the cited Ready.gov pages, read 2026-11-20. drill_every_days: fire is Ready.gov's 'twice each year'; the others have no agency interval and match it (draft, household can change). after_steps (\"Afterward\") come from each page's after section, read 2026-11-20; shelter in place uses the chemical page (source 5) since the shelter page has none. Winter storm and Extended power outage added 2026-12-09 (walk-through F22, author approved 2026-12-08), read 2026-12-09; the Winter Weather page has no after section, so the winter plan's Afterward steps come from the Power Outages page's \"Returning After A Power Outage\" (source 7), as a winter storm brings outages.",
+  "sources": [
+    {
+      "n": 1,
+      "title": "Ready.gov, \"Tornadoes\" (updated 2026-06-02)",
+      "url": "https://www.ready.gov/tornadoes"
+    },
+    {
+      "n": 2,
+      "title": "Ready.gov, \"Home Fires\" (updated 2026-02-26)",
+      "url": "https://www.ready.gov/home-fires"
+    },
+    {
+      "n": 3,
+      "title": "Ready.gov, \"Shelter\" (updated 2026-09-24)",
+      "url": "https://www.ready.gov/shelter"
+    },
+    {
+      "n": 4,
+      "title": "Ready.gov, \"Evacuation\" (updated 2026-03-20)",
+      "url": "https://www.ready.gov/evacuating-yourself-and-your-family"
+    },
+    {
+      "n": 5,
+      "title": "Ready.gov, \"Chemicals and Hazardous Materials Incidents\" (updated 2023-04-24)",
+      "url": "https://www.ready.gov/chemical"
+    },
+    {
+      "n": 6,
+      "title": "Ready.gov, \"Winter Weather\" (updated 2026-11-03)",
+      "url": "https://www.ready.gov/winter-weather"
+    },
+    {
+      "n": 7,
+      "title": "Ready.gov, \"Power Outages\" (updated 2026-06-04)",
+      "url": "https://www.ready.gov/power-outages"
+    }
+  ],
+  "plans": [
+    {
+      "event": "tornado",
+      "title": "Tornado",
+      "scenarios": [
+        "tornado"
+      ],
+      "drill_every_days": 182,
+      "source": 1,
+      "steps": [
+        "Go at once to the shelter spot named in this plan.",
+        "Listen to NOAA Weather Radio or local alerts.",
+        "Stay away from windows, doors and outside walls.",
+        "Cover your head and neck with your arms; use blankets or furniture over you.",
+        "In a car: stay buckled, head below the windows and covered. Never shelter under a bridge.",
+        "Go to a public shelter if you can't stay at home."
+      ],
+      "after_source": 1,
+      "after_steps": [
+        "Listen to NOAA Weather Radio and local authorities for updates.",
+        "Check everyone for injuries; get medical help for anyone hurt.",
+        "Stay clear of fallen power lines and broken utility lines.",
+        "Text, don't call: save phone calls for emergencies.",
+        "Wear thick-soled shoes, long pants and work gloves for clean-up.",
+        "Wear a mask when cleaning mold or debris."
+      ]
+    },
+    {
+      "event": "fire",
+      "title": "Home fire",
+      "scenarios": [],
+      "drill_every_days": 182,
+      "source": 2,
+      "steps": [
+        "Get out using the first way out of the room; if blocked, use the second.",
+        "Crawl low under smoke to the exit.",
+        "Feel the doorknob and door before opening; if hot or smoky, use the second way out.",
+        "If trapped: close the door, cover vents and cracks, call 9-1-1, signal at the window.",
+        "Meet at the outside meeting spot. Never go back inside.",
+        "Clothes on fire: stop, drop and roll."
+      ],
+      "after_source": 2,
+      "after_steps": [
+        "Check with the fire department that the home is safe to enter.",
+        "Do not reconnect utilities yourself.",
+        "Contact the Red Cross or local relief for housing, food and medicine.",
+        "Inventory damaged property before throwing anything away.",
+        "Save receipts for every expense from the fire.",
+        "Notify the mortgage company."
+      ]
+    },
+    {
+      "event": "evacuation",
+      "title": "Evacuation",
+      "scenarios": [
+        "flood",
+        "hazmat"
+      ],
+      "drill_every_days": 182,
+      "source": 4,
+      "steps": [
+        "Take the go-bags and the emergency supply kit.",
+        "Listen to a battery radio and follow official instructions and routes. No shortcuts.",
+        "Close and lock doors and windows; unplug electrical equipment.",
+        "Leave the freezer and fridge plugged in unless flooding is a risk.",
+        "Shut off water, gas and electricity only if damaged or told to.",
+        "Leave a note: when you left and where you are going.",
+        "Call or message the out-of-town contact.",
+        "Check on neighbors who may need a ride."
+      ],
+      "after_source": 4,
+      "after_steps": [
+        "Check with officials, where you are and back home, before you travel.",
+        "Don't return before debris is cleared.",
+        "Avoid downed power or utility lines: they may be live.",
+        "Run a generator only outside, away from the home. Never inside or in a garage.",
+        "Charge devices and back-up batteries in case outages continue.",
+        "Tell family and friends when you leave and when you arrive.",
+        "Fill the gas tank before setting out."
+      ]
+    },
+    {
+      "event": "shelter_in_place",
+      "title": "Shelter in place",
+      "scenarios": [
+        "hazmat",
+        "nuclear"
+      ],
+      "drill_every_days": 182,
+      "source": 3,
+      "steps": [
+        "Bring everyone inside.",
+        "Lock doors; close windows, air vents and fireplace dampers.",
+        "Turn off fans, air conditioning and forced-air heat.",
+        "Take the emergency supply kit to the interior room in this plan.",
+        "Seal windows, doors and vents with plastic sheeting and duct tape: corners first, then edges.",
+        "Listen to local media for official instructions."
+      ],
+      "after_source": 5,
+      "after_steps": [
+        "Stay inside until authorities say it is safe, even to help others.",
+        "If evacuated, return home only when authorities say it is safe.",
+        "If exposed: remove all clothing and items that touched the body.",
+        "Wash hands, face and hair with soap and water; flush eyes with water.",
+        "Go for medical screening as soon as it is safe."
+      ]
+    },
+    {
+      "event": "winter_storm",
+      "title": "Winter storm",
+      "scenarios": [
+        "winter_storm"
+      ],
+      "drill_every_days": 182,
+      "source": 6,
+      "steps": [
+        "Under a winter storm warning, find shelter right away.",
+        "Stay off the roads if at all possible. If trapped in a car, stay inside it.",
+        "Limit time outside; wear layers of warm clothing. Watch for signs of frostbite and hypothermia.",
+        "Avoid overexertion when shoveling snow or walking in it.",
+        "Never heat the home with a gas stovetop or oven.",
+        "Run generators and grills only outdoors, at least 20 feet from windows, doors and attached garages.",
+        "Hypothermia (below 95 °F) is an emergency: get to a warm room, warm the chest, neck, head and groin first, and keep dry in warm blankets.",
+        "Frostbite: get to a warm room and soak in warm water; don't massage it or use a heating pad."
+      ],
+      "after_source": 7,
+      "after_steps": [
+        "When in doubt, throw it out: food kept at 40 °F or warmer for two hours or more, or with an unusual odor, color or texture.",
+        "If the power was out more than a day, throw out medicine that must be kept cold unless its label says otherwise, and ask the doctor or pharmacist for a new supply at once."
+      ]
+    },
+    {
+      "event": "power_outage",
+      "title": "Extended power outage",
+      "scenarios": [
+        "power_outage",
+        "grid_down"
+      ],
+      "drill_every_days": 182,
+      "source": 7,
+      "steps": [
+        "Keep freezers and refrigerators closed.",
+        "Run a generator only outdoors, at least 20 feet from windows, doors and attached garages; let it cool before refueling.",
+        "Never heat the home with a gas stove or oven.",
+        "Disconnect appliances and electronics to avoid damage from surges when the power returns.",
+        "Use the plan for medicines that must be kept cold and medical devices that need power.",
+        "If heat or cold is extreme, go to a community location with power; ask local officials which are open."
+      ],
+      "after_source": 7,
+      "after_steps": [
+        "When in doubt, throw it out: food kept at 40 °F or warmer for two hours or more, or with an unusual odor, color or texture.",
+        "If the power was out more than a day, throw out medicine that must be kept cold unless its label says otherwise, and ask the doctor or pharmacist for a new supply at once."
+      ]
+    }
+  ]
+}

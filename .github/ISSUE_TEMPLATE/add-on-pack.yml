@@ -1,0 +1,34 @@
+name: Add-on pack
+description: Share an add-on pack (for now, stove and fuel rows), or propose a new kind of pack.
+title: "Add-on pack: "
+labels: ["add-on pack"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Packs are data only, never code. How to make one: docs/add-ons.md. Every figure needs a named source.
+  - type: dropdown
+    id: what
+    attributes:
+      label: What is this?
+      options:
+        - A stove-rows pack to share
+        - An idea for a new kind of pack
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What it adds, and where its figures come from
+    validations:
+      required: true
+  - type: input
+    id: sha
+    attributes:
+      label: SHA-256 of the pack file (if sharing one)
+      description: "Windows: certutil -hashfile my-pack.json SHA256"
+  - type: textarea
+    id: file
+    attributes:
+      label: The pack
+      description: Attach the .json file here (drag it in).

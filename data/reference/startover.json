@@ -1,0 +1,17 @@
+{
+  "_about": "The start-over essentials (docs/bugout-design.md, approved 2026-11-20): what lets a family rebuild with nothing else. Each line lists recommended items, its sources (numbers in the design's source list: 1 Ready.gov Build A Kit, 5 FM 21-76 Survival) or the user's own decision, and the inventory functions (bugout::check::function_of) that count toward it. Lines marked draft have no agency source.",
+  "lines": [
+    { "n": 1, "title": "Documents and cash", "functions": ["documents"], "items": "IDs, insurance, bank records in a waterproof pouch; cash; deeds, birth and baptismal certificates, medical records (draft).", "source": "Ready.gov Build A Kit; draft" },
+    { "n": 2, "title": "Water", "functions": ["water"], "items": "Containers, a filter, a way to boil; FM 21-76 water procurement.", "source": "Ready.gov Build A Kit; FM 21-76" },
+    { "n": 3, "title": "Fire and warmth", "functions": ["warmth"], "items": "Matches in a waterproof container, a ferro rod (draft), a sleeping bag or warm blanket per person, a change of clothes and sturdy shoes.", "source": "Ready.gov Build A Kit; draft" },
+    { "n": 4, "title": "Shelter", "functions": ["warmth", "tools"], "items": "A tarp or plastic sheeting, cordage, duct tape; FM 21-76 shelters.", "source": "Ready.gov Build A Kit; FM 21-76" },
+    { "n": 5, "title": "Food production", "functions": ["food_production"], "items": "Open-pollinated seed (draft), garden hand tools, a fishing and snare kit. Counts only growing, fishing and trapping gear, not food itself.", "source": "Ready.gov Build A Kit; FM 21-76; draft" },
+    { "n": 6, "title": "Tools", "functions": ["tools"], "items": "Wrench or pliers, a fixed-blade knife, an axe or saw, a shovel, a multitool (draft), a manual can opener and a mess kit. Every go-bag: a multitool or folding knife, a small folding saw, cordage, duct tape.", "source": "Ready.gov Build A Kit; the user's decision; draft" },
+    { "n": 7, "title": "Light and communications", "functions": ["light", "communications"], "items": "Flashlight, extra batteries, a whistle; a hand-crank or battery radio with NOAA alerts; a phone with charger and backup battery; local maps; paper and pencil.", "source": "Ready.gov Build A Kit" },
+    { "n": 8, "title": "Defense", "functions": ["defense"], "items": "Firearms and ammunition, with the child-safety links kept. Lawful transport is the household's responsibility; the app records only what is packed and where.", "source": "The user's decision" },
+    { "n": 9, "title": "Knowledge", "functions": ["knowledge"], "items": "The laptop with this app, its charger and a power bank; the printed binder and quick cards; Beard and FM 21-76 from the Library (draft picks).", "source": "The user's decision; draft" },
+    { "n": 10, "title": "Medicine and first aid", "functions": ["medicine"], "items": "As in the medical kit: first aid kit, prescriptions, pain relievers, anti-diarrhea medicine, antacids, glasses.", "source": "Ready.gov Build A Kit" },
+    { "n": 11, "title": "Hygiene and sanitation", "functions": ["hygiene"], "items": "As in the hygiene kit: moist towelettes, garbage bags and ties, soap, sanitizer, feminine and personal hygiene items.", "source": "Ready.gov Build A Kit" },
+    { "n": 12, "title": "Faith and morale", "functions": ["morale"], "items": "A rosary, a breviary for the Divine Office, books and games for the children (draft).", "source": "Ready.gov Build A Kit (books and games); draft" }
+  ]
+}

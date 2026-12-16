@@ -1,0 +1,65 @@
+{
+  "_about": "Seasonal reviews (spec: Reminder cadence), shown in the opening digest on top of the weekly category rotation. A review is due from its start date; after its end date it stays as an overdue warning for 'overdue_days', then lapses until next year. Fixed windows use month-day ('10-01'). Daylight-saving dates follow the U.S. rule (second Sunday of March, first Sunday of November) and open 'before_days' ahead. Dates are chosen for the central U.S. (Omaha, NE); edit freely and rebuild, no code changes needed.",
+  "overdue_days": 30,
+  "reviews": [
+    {
+      "id": "fall",
+      "title": "Fall heating and winter prep",
+      "start": "10-01",
+      "end": "10-31",
+      "checklist": [
+        "Firewood: split, stacked, and dry (under 20% moisture)",
+        "Heating fuel stored, stabilized and rotated",
+        "Generator test run under load",
+        "Cold-weather gear by size for each person: coats, boots, gloves, hats",
+        "Bedding and sleeping bags rated for an unheated house",
+        "Backup drill: make a backup to a USB stick, then check it with the printed recovery key (Settings › Backups)"
+      ]
+    },
+    {
+      "id": "spring",
+      "title": "Spring water and garden",
+      "start": "03-20",
+      "end": "04-30",
+      "checklist": [
+        "Rotate stored water and sanitize containers",
+        "Seed inventory: count, check dates, plan what to save",
+        "Foraging calendar for the season ahead",
+        "Storm and tornado kit: shelter spot, shoes, helmets, radio, lights",
+        "Backup drill: make a backup to a USB stick, then check it with the printed recovery key (Settings › Backups)"
+      ]
+    },
+    {
+      "id": "dst_spring",
+      "title": "Daylight-saving change (spring)",
+      "rule": "second_sunday_march",
+      "before_days": 3,
+      "after_days": 14,
+      "checklist": [
+        "Test every smoke and carbon monoxide detector",
+        "Replace batteries in flashlights and radios",
+        "Bug-out documents and cash: copies current, cash in small bills, the pouch sealed (Kits)"
+      ]
+    },
+    {
+      "id": "dst_fall",
+      "title": "Daylight-saving change (fall)",
+      "rule": "first_sunday_november",
+      "before_days": 3,
+      "after_days": 14,
+      "checklist": [
+        "Test every smoke and carbon monoxide detector",
+        "Replace batteries in flashlights and radios",
+        "Bug-out documents and cash: copies current, cash in small bills, the pouch sealed (Kits)"
+      ]
+    }
+  ],
+  "birthday": {
+    "after_days": 14,
+    "checklist": [
+      "Update weight and height, so calories and nutrient needs recalculate",
+      "Clothing and shoe sizes for the next season",
+      "Skills the person is now old enough to learn"
+    ]
+  }
+}

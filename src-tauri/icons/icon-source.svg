@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- Adjuvandum app icon: stencil "A" in amber on dark slate. Source for `tauri icon`. -->
+  <rect x="32" y="32" width="960" height="960" rx="180" fill="#13171c"/>
+  <rect x="72" y="72" width="880" height="880" rx="150" fill="none" stroke="#f0a73a" stroke-width="20"/>
+  <!-- The letter: outer shape with the triangular counter cut out -->
+  <path fill="#f0a73a" fill-rule="evenodd"
+        d="M512 190 L770 830 L636 830 L590 700 L434 700 L388 830 L254 830 Z
+           M512 400 L558 590 L466 590 Z"/>
+  <!-- Stencil bridges: gaps painted in the background color -->
+  <rect x="498" y="590" width="28" height="112" fill="#13171c"/>
+  <rect x="440" y="330" width="144" height="26" fill="#13171c"/>
+</svg>

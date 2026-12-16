@@ -1,0 +1,60 @@
+{
+  "_about": "FEMA's seven Community Lifelines (https://www.fema.gov/emergency-managers/practitioners/lifelines) and which inventory serves each. A product belongs to a lifeline when its category matches and, if 'sub' is given, its subcategory is listed; 'field' narrows further by a template field's value. A product may serve more than one lifeline (gasoline runs the generator and the car). A lifeline's days covered = the fewest days among its CRITICAL products that have a use rate, plus the computed figures named in 'computed'. Non-critical products are listed but never set the figure. Edit freely; no code changes needed.",
+  "lifelines": [
+    {
+      "id": "safety",
+      "name": "Safety and Security",
+      "maslow_tier": 2,
+      "match": [{ "category": 5 }]
+    },
+    {
+      "id": "food_water_shelter",
+      "name": "Food, Water, Shelter",
+      "maslow_tier": 1,
+      "computed": ["food", "water"],
+      "match": [
+        { "category": 1 },
+        { "category": 7, "sub": ["Feeding gear", "Clothing and outerwear", "Shoes", "Sleep and travel gear"] },
+        { "category": 8, "sub": ["Bedding and sleeping bags", "Adult clothing and footwear", "Kitchen consumables"] }
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health and Medical",
+      "maslow_tier": 2,
+      "match": [
+        { "category": 2 },
+        { "category": 7, "sub": ["Diapers and wipes", "Hygiene and skin care"] },
+        { "category": 8, "sub": ["Personal hygiene", "Paper goods", "Laundry"] }
+      ]
+    },
+    {
+      "id": "energy",
+      "name": "Energy",
+      "maslow_tier": 1,
+      "computed": ["cooking_fuel", "heating_fuel", "lighting_fuel"],
+      "match": [{ "category": 3, "sub": ["Power", "Fuel", "Firewood", "Heating and cooling", "Lighting", "Cooking"] }]
+    },
+    {
+      "id": "communications",
+      "name": "Communications",
+      "maslow_tier": 2,
+      "match": [{ "category": 6 }]
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation",
+      "maslow_tier": 2,
+      "match": [{ "category": 3, "sub": ["Fuel"], "field": { "key": "fuel_type", "in": ["Gasoline", "Diesel"] } }]
+    },
+    {
+      "id": "hazmat",
+      "name": "Hazardous Materials",
+      "maslow_tier": 1,
+      "match": [
+        { "category": 3, "sub": ["Sanitation"] },
+        { "category": 8, "sub": ["Cleaning and disinfection"] }
+      ]
+    }
+  ]
+}

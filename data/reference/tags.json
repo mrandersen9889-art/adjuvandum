@@ -1,0 +1,17 @@
+{
+  "_about": "Starting suggestions for the tag fields on household profiles. Tags the household has already used are suggested first; these fill in the rest. Allergies start with the 9 major food allergens named by U.S. law (FDA: Food Allergen Labeling and Consumer Protection Act of 2004, with sesame added by the FASTER Act of 2021), then common non-food allergies. Hobbies come from data/reference/skills.json. Edit freely and rebuild.",
+  "allergies": [
+    "Milk", "Eggs", "Fish", "Crustacean shellfish", "Tree nuts", "Peanuts", "Wheat", "Soybeans", "Sesame",
+    "Penicillin", "Sulfa drugs", "Aspirin", "NSAIDs (ibuprofen, naproxen)", "Latex", "Insect stings", "Pollen", "Dust mites", "Mold", "Pet dander"
+  ],
+  "diet": [
+    "Vegetarian", "Vegan", "Gluten-free", "Dairy-free", "Low sodium", "Low sugar", "Diabetic", "Low FODMAP", "Kosher", "Halal",
+    "Friday abstinence (Catholic)", "Lenten fasting", "Soft foods", "Pureed foods", "Picky eater", "Formula-fed infant"
+  ],
+  "medical": [
+    "Asthma", "Type 1 diabetes", "Type 2 diabetes", "High blood pressure", "Heart disease", "Epilepsy", "Autism", "ADHD",
+    "Anxiety", "Depression", "COPD", "Kidney disease", "Celiac disease", "Thyroid condition", "Arthritis", "Dementia",
+    "Severe allergy (carries epinephrine)", "Sleep apnea (uses CPAP)", "Uses home oxygen", "Uses a wheelchair or walker",
+    "Hearing impairment", "Vision impairment", "Pregnancy", "Recovering from surgery", "Chronic pain", "Migraines"
+  ]
+}

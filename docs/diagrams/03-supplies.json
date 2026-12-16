@@ -1,0 +1,131 @@
+{
+ "type": "flowchart",
+ "motion": "trace",
+ "title": "Supplies: what you have",
+ "subtitle": "Inventory = hunkering down; Kits = bugging out",
+ "nodes": [
+  {
+   "id": "need",
+   "label": "Need more?",
+   "row": 0,
+   "col": 1,
+   "shape": "decision"
+  },
+  {
+   "id": "shop",
+   "label": "Shopping trip",
+   "row": 1,
+   "col": 0,
+   "sub": "list by store and need tier",
+   "icon": "cart"
+  },
+  {
+   "id": "add",
+   "label": "Create new entry",
+   "row": 1,
+   "col": 1,
+   "sub": "product + lot + place",
+   "focal": true
+  },
+  {
+   "id": "loc",
+   "label": "Locations",
+   "row": 2,
+   "col": 0,
+   "sub": "hunker, bug out, or both",
+   "icon": "pin"
+  },
+  {
+   "id": "inv",
+   "label": "Inventory",
+   "row": 2,
+   "col": 1,
+   "sub": "every product and lot"
+  },
+  {
+   "id": "fuel",
+   "label": "Fuel & Heating",
+   "row": 2,
+   "col": 2,
+   "sub": "fuel, burners, stock and use"
+  },
+  {
+   "id": "kits",
+   "label": "Kits",
+   "row": 3,
+   "col": 0,
+   "sub": "what goes, who carries"
+  },
+  {
+   "id": "take",
+   "label": "Take stock",
+   "row": 3,
+   "col": 1,
+   "sub": "asks which place; gives a reason"
+  },
+  {
+   "id": "rdy",
+   "label": "Readiness",
+   "row": 4,
+   "col": 1,
+   "shape": "terminal",
+   "sub": "days of supply"
+  }
+ ],
+ "edges": [
+  [
+   "need",
+   "shop",
+   "yes"
+  ],
+  [
+   "need",
+   "add",
+   "have it",
+   "primary"
+  ],
+  [
+   "shop",
+   "add",
+   "put away"
+  ],
+  [
+   "add",
+   "inv",
+   "",
+   "primary"
+  ],
+  [
+   "loc",
+   "inv",
+   "where"
+  ],
+  [
+   "inv",
+   "fuel",
+   "fuel items"
+  ],
+  [
+   "inv",
+   "kits",
+   "pack"
+  ],
+  [
+   "inv",
+   "take",
+   "use",
+   "primary"
+  ],
+  [
+   "take",
+   "rdy",
+   "",
+   "primary"
+  ],
+  [
+   "fuel",
+   "rdy",
+   "days of fuel"
+  ]
+ ]
+}

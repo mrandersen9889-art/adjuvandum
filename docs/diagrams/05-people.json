@@ -1,0 +1,41 @@
+{
+  "type": "flowchart",
+  "motion": "trace",
+  "title": "People: who is in it",
+  "subtitle": "Household drives every need; ties outside it come next",
+  "nodes": [
+    {
+      "id": "hh",
+      "label": "Household",
+      "row": 0,
+      "col": 1,
+      "sub": "profiles: calories, needs",
+      "focal": true,
+      "icon": "people"
+    },
+    {"id":"med","label":"Medicines","row":1,"col":0,"sub":"doses, days left"},
+    {"id":"sk","label":"Skills","row":1,"col":2,"sub":"four levels"},
+    {"id":"rel","label":"Relationships","row":2,"col":1,"sub":"family, friends, trades","icon":"person"},
+    {"id":"map","label":"Social Map","row":3,"col":0,"sub":"rings, trust"},
+    {"id":"net","label":"Network","row":3,"col":2,"sub":"weak points, bridges"},
+    {
+      "id": "vil",
+      "label": "Village and Barter",
+      "row": 4,
+      "col": 1,
+      "sub": "met in person; Table trades",
+      "icon": "chat"
+    },
+    {"id":"fel","label":"Fellowship","row":5,"col":1,"sub":"checked twice a year"}
+  ],
+  "edges": [
+    ["hh","sk"],
+    ["hh","rel","","primary"],
+    ["rel","map"],
+    ["map","net"],
+    ["rel","vil","meet in person","primary"],
+    ["vil","fel","closest","primary"],
+    ["net","rel","fix gaps"],
+    ["hh","med","Medicines link"]
+  ]
+}

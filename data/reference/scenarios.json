@@ -1,0 +1,175 @@
+{
+  "_about": "The Test Run scenario library (spec, 'Scenario library for Test Run'), in the Omaha order: the most likely local hazards first. The household can change only the duration (short, likely, long); 'estimate' marks a length no agency gives. Effects: 'grid_lost_day' and 'water_lost_day' are the run day the grid or municipal water goes (null: it holds); 'cold' is 'always', 'season' (November to March) or 'never', and sets whether heat is needed once the grid is gone; 'water_factor' multiplies the 1 gallon per person per day (Ready.gov) when heat or work raises drinking needs (CERT: they can double). Every run assumes no resupply: the household relies on what it holds (CERT: plan for at least 3 days, longer is better). 'availability_hint' is the spec's example of who may be unavailable. Edit durations and texts freely; effects are drawn from the cited agencies. impact (2026-11-20, user): sudden events have a When-it-hits phase, drawn from each scenario's facts; aftermath_lengths marks lengths that count only the aftermath.",
+  "scenarios": [
+    {
+      "id": "winter_storm", "name": "Winter storm or blizzard",
+      "durations": { "short": { "days": 2, "label": "2 days" }, "likely": { "days": 4, "label": "4 days" }, "long": { "days": 14, "label": "2 weeks (ice-storm outage)" } },
+      "grid_lost_day": 1, "water_lost_day": null, "cold": "always", "water_factor": 1.0,
+      "removes": ["Grid power", "Safe road travel"],
+      "tried_first": "Heat, carbon monoxide safety, power, frozen pipes.", "then": "Food, medications, vehicle travel.",
+      "facts": "Storms last hours to several days and can knock out heat, power and communications. Risks: hypothermia, frostbite, carbon monoxide poisoning, heart attacks, car crashes. Run generators at least 20 ft from windows.",
+      "sources": "Ready.gov; FEMA",
+      "threats": ["Carbon monoxide from heaters and generators run indoors or near windows", "Frozen pipes once the house cools", "Roads impassable: help across town may not arrive"],
+      "availability_hint": "Roads may be impassable; people across town may be cut off."
+    },
+    {
+      "id": "tornado", "name": "Tornado",
+      "impact": "Under 10 minutes: the tornado passes. Then the aftermath: power out, damage.", "aftermath_lengths": true,
+      "durations": { "short": { "days": 3, "label": "3 days" }, "likely": { "days": 7, "label": "1 week" }, "long": { "days": 28, "label": "4 weeks (home damaged)" } },
+      "grid_lost_day": 1, "water_lost_day": null, "cold": "season", "water_factor": 1.0,
+      "removes": ["Grid power", "Stores nearby", "Parts of the home (in the long case)"],
+      "tried_first": "Safe room, first aid, lighting, radio.", "then": "Power loss, cold chain, shelter repair, documents.",
+      "facts": "Most tornadoes last under 10 minutes, but high winds cut power. Plan to use supplies for at least 3 days.",
+      "sources": "Ready.gov; FEMA alert guide",
+      "threats": ["Injuries in the first minutes: first aid before anything else", "Damage to the home and its stores", "Neighbors have damage of their own"],
+      "availability_hint": "Neighbors may have damage of their own; first responders will be on duty."
+    },
+    {
+      "id": "power_outage", "name": "Extended power outage",
+      "durations": { "short": { "days": 1, "label": "1 day" }, "likely": { "days": 3, "label": "3 days" }, "long": { "days": 14, "label": "2 weeks" } },
+      "grid_lost_day": 1, "water_lost_day": null, "cold": "season", "water_factor": 1.0,
+      "removes": ["Grid power", "Card payments and ATMs", "Gas station pumps"],
+      "tried_first": "Refrigerator at hour 4, medical devices, lighting, phone charging, cash.", "then": "Freezer at hour 24 to 48, water if pumps fail.",
+      "facts": "Outages can last days or weeks and disrupt water, communications, transport, stores, gas stations, ATMs and banks. FEMA treats any outage of 72 hours or more as long-term.",
+      "sources": "Ready.gov; FoodSafety.gov; EIA; FEMA Power Outage Incident Annex",
+      "threats": ["Municipal water pressure if pumping stations lose backup power", "Phones die once towers and home chargers run down"],
+      "availability_hint": "Phones may die; utility and medical workers may be called in."
+    },
+    {
+      "id": "flood", "name": "Flood and water-system loss",
+      "impact": "While the water rises: get to high ground or evacuate. Then the aftermath: unsafe water, cleanup.", "aftermath_lengths": true,
+      "durations": { "short": { "days": 3, "label": "3 days (boil order)" }, "likely": { "days": 14, "label": "2 weeks" }, "long": { "days": 90, "label": "3 months" } },
+      "grid_lost_day": null, "water_lost_day": 1, "cold": "never", "water_factor": 1.0,
+      "removes": ["Safe tap water", "Private wells (treat as contaminated)", "Low-lying routes"],
+      "tried_first": "Safe drinking water, sanitation, evacuation kit, documents.", "then": "Well testing, mold, displacement costs.",
+      "facts": "In the 2019 Nebraska flooding, six public water systems went offline, private wells were treated as possibly contaminated (boil or bleach), and flooding lasted months.",
+      "sources": "Nebraska DEE; Lincoln health department; NWS",
+      "threats": ["Contaminated wells and floodwater", "Mold after the water recedes", "Evacuation on short notice"],
+      "availability_hint": "Low-lying routes may be closed; some may evacuate."
+    },
+    {
+      "id": "extreme_heat", "name": "Extreme heat",
+      "durations": { "short": { "days": 3, "label": "3 days" }, "likely": { "days": 7, "label": "1 week" }, "long": { "days": 21, "label": "3 weeks" } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.5,
+      "removes": ["Safe outdoor work in the heat of the day"],
+      "tried_first": "Cooling, drinking water (doubled), power for air conditioning.", "then": "Food spoilage, outdoor work limits, vulnerable members.",
+      "facts": "Heat waves are 90°F or above for 2 to 3 days or more; heat is the deadliest weather hazard. Fans are not enough at high heat.",
+      "sources": "Ready.gov; CERT",
+      "threats": ["A heat-driven power outage takes away air conditioning", "Older, frail and very young members overheat first"],
+      "availability_hint": "Older and frail people need help rather than give it."
+    },
+    {
+      "id": "grid_down", "name": "Catastrophic grid-down or cyberattack",
+      "durations": { "short": { "days": 14, "label": "2 weeks" }, "likely": { "days": 60, "label": "2 months" }, "long": { "days": 180, "label": "6 months" } },
+      "grid_lost_day": 1, "water_lost_day": 3, "cold": "season", "water_factor": 1.0,
+      "removes": ["Grid power", "Municipal water (from day 3)", "Communications", "Fuel pumps", "Stores", "Banking and card payments"],
+      "tried_first": "Everything in the outage row, plus municipal water and fuel.", "then": "Food stores, cash, medical resupply, food production.",
+      "facts": "Beyond modern experience, likely with little or no warning, possibly cyber-physical, lasting weeks to months. It cascades into water, communications, transport, healthcare and finance.",
+      "sources": "CISA / NIAC catastrophic power outage study; FEMA Power Outage Incident Annex",
+      "threats": ["Pharmacy and medical resupply stop", "Fuel runs out across the region", "Neighbors in need: the compassion reserve is drawn on"],
+      "availability_hint": "Only people within walking distance can be counted on."
+    },
+    {
+      "id": "hazmat", "name": "Hazardous materials release",
+      "impact": "2 to 3 hours in a sealed room; officials rarely advise longer.", "aftermath_lengths": false,
+      "durations": { "short": { "days": 1, "label": "3 hours (sealed room)" }, "likely": { "days": 1, "label": "1 day" }, "long": { "days": 3, "label": "3 days (evacuated)" } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Outdoor air", "Travel"],
+      "tried_first": "Clean air (tape, plastic, HVAC off), radio.", "then": "Go-bag if told to evacuate.",
+      "facts": "Seal an interior room with tape and plastic. Officials rarely advise a sealed room for more than 2 to 3 hours, because outside air slowly seeps in.",
+      "sources": "Ready.gov",
+      "threats": ["Outside air seeps into a sealed room after 2 to 3 hours", "An evacuation order with little warning"],
+      "availability_hint": "Everyone shelters in place or evacuates; no one travels."
+    },
+    {
+      "id": "nuclear", "name": "Nuclear or radiological event",
+      "impact": "The first 24 hours: get inside, stay inside, stay tuned.", "aftermath_lengths": false,
+      "durations": { "short": { "days": 1, "label": "24 hours" }, "likely": { "days": 3, "label": "3 days" }, "long": { "days": 14, "label": "2 weeks" } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Outdoor air and travel", "Garden and uncovered outdoor food"],
+      "tried_first": "Best shelter spot, stored water, radio.", "then": "Garden food is off-limits, decontamination.",
+      "facts": "Get inside, stay inside, stay tuned; stay sheltered at least 24 hours unless told otherwise. Do not eat food that was outside and uncovered.",
+      "sources": "Ready.gov; FEMA alert guide",
+      "threats": ["Fallout on anything left outside", "No travel for at least 24 hours"],
+      "availability_hint": "Everyone stays sheltered for at least 24 hours."
+    },
+    {
+      "id": "pandemic", "name": "Pandemic",
+      "durations": { "short": { "days": 56, "label": "8 weeks" }, "likely": { "days": 90, "label": "3 months" }, "long": { "days": 540, "label": "18 months" } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Schools (closed up to 4 to 12 weeks)", "Safe shopping and gatherings"],
+      "tried_first": "Medicines, hygiene supplies, childcare during school closures, income.", "then": "Supply gaps from absenteeism.",
+      "facts": "A community outbreak lasts about 6 to 8 weeks; multiple waves of 2 to 3 months are likely; the whole event can run more than a year. School closures run up to 4 weeks (moderate) or 12 weeks (severe).",
+      "sources": "CDC / HHS pandemic planning",
+      "threats": ["Illness in the household: someone must care for the sick apart", "Income loss", "Shortages from absenteeism"],
+      "availability_hint": "A nurse or doctor may be on hospital duty; the sick and exposed stay apart."
+    },
+    {
+      "id": "job_loss", "name": "Job loss",
+      "durations": { "short": { "days": 84, "label": "12 weeks" }, "likely": { "days": 182, "label": "26 weeks" }, "long": { "days": 365, "label": "1 year" } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Income (utilities are assumed to keep working)"],
+      "tried_first": "Cash flow, fixed bills, insurance.", "then": "Pantry draw-down (stores become the buffer); compassion surplus paused.",
+      "facts": "Median unemployment is about 12 weeks; the mean is about 23 to 26 weeks; about 27% are out of work 27 weeks or more. Agencies advise savings of 3 to 6 months of expenses.",
+      "sources": "BLS; CFPB",
+      "threats": ["Cash and bills (not tracked in inventory)", "Insurance lapses", "The compassion surplus pauses (the 10% reserve stays)"],
+      "availability_hint": "Most people stay available; tradespeople may be busy with paid work.",
+      "only": ["1/Canned", "1/Dry goods", "1/Ready-to-eat meals", "1/Beverages", "1/Baby food and formula", "2", "7/Diapers and wipes", "7/Hygiene and skin care", "8/Personal hygiene", "8/Paper goods"]
+    },
+    {
+      "id": "economic_panic", "name": "Economic panic or supply shock",
+      "durations": { "short": { "days": 7, "label": "1 week" }, "likely": { "days": 90, "label": "3 months", "estimate": true }, "long": { "days": 365, "label": "1 year", "estimate": true } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Fuel at the pump", "Whatever goods are being hoarded"],
+      "tried_first": "Fuel, cash, whatever goods are being hoarded, price spikes.", "then": "Rotation stalls, substitutes needed, more requests on the compassion surplus.",
+      "facts": "Colonial Pipeline, 2021: a 5 to 6 day shutdown. More than 1,000 stations ran dry, mostly from panic buying rather than a real shortage, and supply took several more days to recover. The panic empties shelves before the event does.",
+      "sources": "AP; NPR (May 2021)",
+      "threats": ["Panic buying empties shelves first", "Price spikes", "More requests on the compassion surplus"],
+      "availability_hint": "People may be stretched; fuel limits travel."
+    },
+    {
+      "id": "unrest_1", "name": "Civil unrest 1: local state of emergency and curfew",
+      "durations": { "short": { "days": 3, "label": "3 days" }, "likely": { "days": 10, "label": "10 days" }, "long": { "days": 30, "label": "1 month", "estimate": true } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Travel after curfew (8 p.m. to 6 a.m.)", "Gatherings"],
+      "tried_first": "Home before curfew, shopping and fuel by daylight only, communications, stores closed early or boarded.", "then": "Medication refills, work and school travel.",
+      "facts": "Omaha, 2020: a 72-hour, 8 p.m. to 6 a.m. curfew with the National Guard; lifted, then reinstated for a weekend; the state of emergency stayed in force another week; about 10 days of protests in all.",
+      "sources": "Nebraska Public Media; KMTV; The Reader",
+      "threats": ["Curfew hours cut shopping and travel", "Stores close early or board up"],
+      "availability_hint": "Someone across town may be unreachable after curfew."
+    },
+    {
+      "id": "unrest_2", "name": "Civil unrest 2: National Guard under the governor",
+      "durations": { "short": { "days": 3, "label": "3 days" }, "likely": { "days": 10, "label": "10 days" }, "long": { "days": 30, "label": "1 month", "estimate": true } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Travel after curfew", "Gatherings", "Some roads (Guard posts)"],
+      "tried_first": "Home before curfew, daylight errands, communications.", "then": "Medication refills, work and school travel.",
+      "facts": "The Guard assists police under the governor's command. Shopping windows narrow and some routes close.",
+      "sources": "Brennan Center; Omaha 2020 record",
+      "threats": ["Guard members in the circle are called up", "Narrower shopping windows"],
+      "availability_hint": "A Guard member may be called up; police and medics on duty."
+    },
+    {
+      "id": "unrest_3", "name": "Civil unrest 3: federal troops under the Insurrection Act",
+      "durations": { "short": { "days": 3, "label": "3 days" }, "likely": { "days": 10, "label": "10 days" }, "long": { "days": 30, "label": "1 month", "estimate": true } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Travel (checkpoints)", "Gatherings", "Most stores"],
+      "tried_first": "Stay home, communications, medication on hand.", "then": "Checkpoints and travel limits for work, school and refills.",
+      "facts": "The Insurrection Act does not impose martial law: troops assist civil authorities rather than replace them. Expect checkpoints and travel limits.",
+      "sources": "Brennan Center",
+      "threats": ["Checkpoints and travel limits", "Guard and reserve members deployed", "Few stores open"],
+      "availability_hint": "Checkpoints and travel limits; Guard and reserve members deployed."
+    },
+    {
+      "id": "unrest_4", "name": "Civil unrest 4: martial law",
+      "durations": { "short": { "days": 3, "label": "3 days" }, "likely": { "days": 10, "label": "10 days" }, "long": { "days": 30, "label": "1 month", "estimate": true } },
+      "grid_lost_day": null, "water_lost_day": null, "cold": "never", "water_factor": 1.0,
+      "removes": ["Travel", "Gatherings", "Stores", "Possibly communications"],
+      "tried_first": "Stay home, offline communications, everything on hand.", "then": "Whatever the household lacks must come from within walking distance.",
+      "facts": "The military takes the place of civil government. Rare in U.S. history; Hawaii after Pearl Harbor is the main modern case. Martial law has no definition in federal law.",
+      "sources": "Brennan Center",
+      "threats": ["Communications may be limited", "No travel beyond walking distance"],
+      "availability_hint": "Travel and communications may be limited; count only those close by."
+    }
+  ]
+}

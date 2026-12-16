@@ -1,0 +1,64 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "Adjuvandum",
+  "version": "0.1.0",
+  "identifier": "org.adjuvandum.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "title": "Adjuvandum",
+        "width": 1200,
+        "height": 800,
+        "minWidth": 720,
+        "minHeight": 520,
+        "center": true,
+        "additionalBrowserArgs": "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --disable-background-networking --disable-component-update --disable-domain-reliability --no-pings"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: asset:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src blob:"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "publisher": "Brother Peter Longo, T.O.P.",
+    "copyright": "Copyright 2026 Brother Peter Longo, T.O.P. Licensed under GPL-3.0-or-later.",
+    "license": "GPL-3.0-or-later",
+    "licenseFile": "../LICENSE",
+    "targets": [
+      "nsis"
+    ],
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ],
+    "windows": {
+      "webviewInstallMode": {
+        "type": "offlineInstaller"
+      },
+      "nsis": {
+        "installerHooks": "./windows/hooks.nsh"
+      }
+    },
+    "resources": {
+      "../data/photos/": "photos/",
+      "../data/manuals/": "manuals/",
+      "../data/reference/scenarios.json": "reference/scenarios.json",
+      "../data/reference/seasonal.json": "reference/seasonal.json",
+      "../data/reference/skills.json": "reference/skills.json",
+      "../data/reference/plans.json": "reference/plans.json",
+      "../data/reference/lifelines.json": "reference/lifelines.json",
+      "../data/installer/Donations Welcome.html": "Donations Welcome.html"
+    }
+  },
+  "plugins": {}
+}

@@ -1,0 +1,288 @@
+{
+  "_about": "Category templates (spec: 'Category templates are data, not code'). Each category lists its subcategories and fields. A field with 'sub' applies only to those subcategories; without it, to the whole category. 'use' pulls in a shared group. Units are U.S. customary as the household sees them; label nutrient keys match data/reference/dri-rda-ai.tsv. Kinds: text, number, integer, date, choice, yesno. Edit freely; the app re-syncs on the next unlock.",
+  "revision": 3,
+  "groups": {
+    "micros": [
+      { "key": "sodium_mg", "label": "Sodium", "kind": "number", "unit": "mg", "section": "Micronutrients: electrolytes" },
+      { "key": "potassium_mg", "label": "Potassium", "kind": "number", "unit": "mg", "section": "Micronutrients: electrolytes" },
+      { "key": "chloride_mg", "label": "Chloride", "kind": "number", "unit": "mg", "section": "Micronutrients: electrolytes", "help": "Rarely on food labels; USDA doesn't measure it. Electrolyte drinks and supplements list it." },
+      { "key": "magnesium_mg", "label": "Magnesium", "kind": "number", "unit": "mg", "section": "Micronutrients: electrolytes" },
+      { "key": "calcium_mg", "label": "Calcium", "kind": "number", "unit": "mg", "section": "Micronutrients: electrolytes" },
+      { "key": "phosphorus_mg", "label": "Phosphorus", "kind": "number", "unit": "mg", "section": "Micronutrients: electrolytes" },
+      { "key": "vitamin_a_ug", "label": "Vitamin A", "kind": "number", "unit": "mcg", "section": "Micronutrients: immune", "help": "mcg RAE, as on current labels. Older labels in IU: not convertible exactly; leave it to the USDA estimate." },
+      { "key": "vitamin_c_mg", "label": "Vitamin C", "kind": "number", "unit": "mg", "section": "Micronutrients: immune" },
+      { "key": "vitamin_e_mg", "label": "Vitamin E", "kind": "number", "unit": "mg", "section": "Micronutrients: immune", "help": "mg alpha-tocopherol, as on current labels." },
+      { "key": "zinc_mg", "label": "Zinc", "kind": "number", "unit": "mg", "section": "Micronutrients: immune" },
+      { "key": "selenium_ug", "label": "Selenium", "kind": "number", "unit": "mcg", "section": "Micronutrients: immune" },
+      { "key": "thiamin_mg", "label": "B1 thiamin", "kind": "number", "unit": "mg", "section": "Micronutrients: B vitamins" },
+      { "key": "riboflavin_mg", "label": "B2 riboflavin", "kind": "number", "unit": "mg", "section": "Micronutrients: B vitamins" },
+      { "key": "niacin_mg", "label": "B3 niacin", "kind": "number", "unit": "mg", "section": "Micronutrients: B vitamins" },
+      { "key": "pantothenic_acid_mg", "label": "B5 pantothenic acid", "kind": "number", "unit": "mg", "section": "Micronutrients: B vitamins" },
+      { "key": "vitamin_b6_mg", "label": "B6", "kind": "number", "unit": "mg", "section": "Micronutrients: B vitamins" },
+      { "key": "biotin_ug", "label": "B7 biotin", "kind": "number", "unit": "mcg", "section": "Micronutrients: B vitamins" },
+      { "key": "folate_food_ug", "label": "B9 natural folate", "kind": "number", "unit": "mcg", "section": "Micronutrients: B vitamins", "help": "Folate that occurs naturally in the food." },
+      { "key": "folic_acid_ug", "label": "B9 folic acid", "kind": "number", "unit": "mcg", "section": "Micronutrients: B vitamins", "help": "Added folic acid (fortified foods, supplements). Kept apart from natural folate because of the upper limit." },
+      { "key": "vitamin_b12_ug", "label": "B12", "kind": "number", "unit": "mcg", "section": "Micronutrients: B vitamins" },
+      { "key": "choline_mg", "label": "Choline", "kind": "number", "unit": "mg", "section": "Micronutrients: B vitamins", "help": "Not a B vitamin, but works alongside them; important in pregnancy." },
+      { "key": "iron_mg", "label": "Iron", "kind": "number", "unit": "mg", "section": "Micronutrients: other" },
+      { "key": "vitamin_d_ug", "label": "Vitamin D", "kind": "number", "unit": "mcg", "section": "Micronutrients: other", "help": "Labels in IU: divide by 40." },
+      { "key": "vitamin_k_ug", "label": "Vitamin K", "kind": "number", "unit": "mcg", "section": "Micronutrients: other" },
+      { "key": "copper_ug", "label": "Copper", "kind": "number", "unit": "mcg", "section": "Micronutrients: other", "help": "Labels give mg: multiply by 1,000." },
+      { "key": "manganese_mg", "label": "Manganese", "kind": "number", "unit": "mg", "section": "Micronutrients: other" },
+      { "key": "iodine_ug", "label": "Iodine", "kind": "number", "unit": "mcg", "section": "Micronutrients: other", "help": "USDA measures it for few foods. Iodized salt and supplements are the usual sources." },
+      { "key": "molybdenum_ug", "label": "Molybdenum", "kind": "number", "unit": "mcg", "section": "Micronutrients: other" },
+      { "key": "chromium_ug", "label": "Chromium", "kind": "number", "unit": "mcg", "section": "Micronutrients: other", "help": "USDA doesn't measure it; label values only." },
+      { "key": "fluoride_mg", "label": "Fluoride", "kind": "number", "unit": "mg", "section": "Micronutrients: other", "help": "Mostly from water; bottled water labels may list it." }
+    ],
+    "power": [
+      { "key": "power_source", "label": "Power source", "kind": "choice", "options": ["None (manual)", "Batteries", "Rechargeable", "Mains", "Mains and battery", "Solar", "Fuel"] },
+      { "key": "battery_type", "label": "Battery type", "kind": "text", "help": "AA, AAA, 18650, 12 V lead-acid... Links to Utilities." }
+    ]
+  },
+  "_catalog_subcategories": "How the curated catalog's own subcategory names (left) map onto the spec's subcategories (right), so catalog entries get the right template fields. The catalog's name is kept on each entry as its group. Names not listed keep their catalog subcategory. The household can change a product's subcategory at any time.",
+  "catalog_subcategories": {
+    "1": {
+      "Beverages": "Beverages", "Canned proteins": "Canned", "Comfort": "Ready-to-eat meals", "Dairy and eggs": "Dry goods",
+      "Fats and oils": "Dry goods", "Grains": "Dry goods", "Infant": "Baby food and formula", "Legumes": "Dry goods",
+      "Produce": "Canned", "Ready to eat": "Ready-to-eat meals", "Seasonings": "Dry goods", "Sweeteners": "Dry goods",
+      "Water storage": "Water", "Water treatment": "Filters"
+    },
+    "2": {
+      "Dental": "Dental", "Diagnostics": "Medical equipment", "First aid and trauma": "First aid and trauma", "Herbs and teas": "Herbs and teas",
+      "Medical equipment": "Medical equipment", "Over-the-counter": "Over-the-counter medications", "PPE": "Medical equipment",
+      "Prescriptions": "Prescription medications", "Supplements": "Supplements", "Topicals": "Over-the-counter medications", "Vision": "Vision",
+      "Antimicrobial": "Herbs and teas", "Circulation and heart": "Herbs and teas", "Dangerous plants (never use)": "Herbs and teas",
+      "Dental and mouth": "Herbs and teas", "Digestive": "Herbs and teas", "Fungi: deadly (never eat)": "Herbs and teas",
+      "Fungi: edible (expert ID required)": "Herbs and teas", "Fungi: medicinal": "Herbs and teas", "Pain and inflammation": "Herbs and teas",
+      "Reference only": "Herbs and teas", "Respiratory and cold": "Herbs and teas", "Skin and wound": "Herbs and teas",
+      "Sleep and calm": "Herbs and teas", "Spices and kitchen medicine": "Herbs and teas", "Urinary": "Herbs and teas",
+      "Wild and yard plants": "Herbs and teas"
+    },
+    "3": {
+      "Cooking": "Cooking", "Cooling": "Heating and cooling", "Fuel": "Fuel", "Heating": "Heating and cooling",
+      "Lighting": "Lighting", "Power": "Power", "Sanitation": "Sanitation"
+    },
+    "5": {
+      "Accessories": "Firearms", "Ammunition": "Ammunition", "Archery": "Archery", "Edged tools": "Knives and edged tools",
+      "Firearms": "Firearms", "Home security": "Home security", "Non-lethal": "Non-lethal defense", "Protective gear": "Protective gear",
+      "Storage and child safety": "Home security"
+    },
+    "6": {
+      "Mesh": "Two-way radios", "Paper": "Printed contact lists and maps", "Phones": "Phones and chargers", "Power": "Phones and chargers",
+      "Receivers": "Receivers", "Satellite": "Satellite communicators", "Signaling": "Signaling", "Two-way radio": "Two-way radios"
+    },
+    "7": {
+      "Clothing": "Clothing and outerwear", "Comfort": "Comfort items", "Diapering": "Diapers and wipes", "Feeding": "Feeding gear",
+      "Health": "Hygiene and skin care", "Hygiene": "Hygiene and skin care", "Sleep": "Sleep and travel gear", "Travel": "Sleep and travel gear"
+    },
+    "8": {
+      "Adult clothing": "Adult clothing and footwear", "Bedding": "Bedding and sleeping bags", "Cleaning": "Cleaning and disinfection",
+      "Kitchen": "Kitchen consumables", "Laundry": "Laundry", "Paper goods": "Paper goods", "Personal hygiene": "Personal hygiene"
+    },
+    "9": {
+      "Arts and crafts": "Arts and crafts", "Books": "Books", "Education: Classical": "Education", "Education: STEM": "Education",
+      "Games": "Games", "Journals": "Journals and writing", "Music": "Music", "School supplies": "Education",
+      "Sports and physical education": "Sports and physical education"
+    }
+  },
+  "collapsed_sections": ["Fatty acids (rarely on labels)", "Micronutrients: electrolytes", "Micronutrients: immune", "Micronutrients: B vitamins", "Micronutrients: other"],
+  "categories": [
+    {
+      "code": 1,
+      "subcategories": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula", "Water", "Filters"],
+      "fields": [
+        { "key": "servings_per_container", "label": "Servings per container", "kind": "number", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "serving_size_measure", "label": "Serving size, household measure", "kind": "text", "section": "Nutrition Facts", "help": "For example 1/2 cup or 6 crackers. Meals uses it to measure portions in cups, spoons or pieces.", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "serving_size_g", "label": "Serving size, grams", "kind": "number", "unit": "g", "section": "Nutrition Facts", "help": "For example 130. With a USDA reference food, it lets the app estimate any values the label doesn't give.", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "calories", "label": "Calories", "kind": "number", "unit": "kcal", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "total_fat_g", "label": "Total fat", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "saturated_fat_g", "label": "Saturated fat", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "trans_fat_g", "label": "Trans fat", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "poly_fat_g", "label": "Polyunsaturated fat", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "mono_fat_g", "label": "Monounsaturated fat", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "cholesterol_mg", "label": "Cholesterol", "kind": "number", "unit": "mg", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "sodium_mg", "label": "Sodium", "kind": "number", "unit": "mg", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "carbs_g", "label": "Total carbohydrate", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "fiber_g", "label": "Dietary fiber", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "total_sugars_g", "label": "Total sugars", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "added_sugars_g", "label": "Includes added sugars", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "protein_g", "label": "Protein", "kind": "number", "unit": "g", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "vitamin_d_ug", "label": "Vitamin D", "kind": "number", "unit": "mcg", "section": "Nutrition Facts", "help": "Labels in IU: divide by 40.", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "calcium_mg", "label": "Calcium", "kind": "number", "unit": "mg", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "iron_mg", "label": "Iron", "kind": "number", "unit": "mg", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "potassium_mg", "label": "Potassium", "kind": "number", "unit": "mg", "section": "Nutrition Facts", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "omega3_ala_g", "label": "Omega-3 ALA", "kind": "number", "unit": "g", "section": "Fatty acids (rarely on labels)", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "omega3_epa_mg", "label": "Omega-3 EPA", "kind": "number", "unit": "mg", "section": "Fatty acids (rarely on labels)", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "omega3_dha_mg", "label": "Omega-3 DHA", "kind": "number", "unit": "mg", "section": "Fatty acids (rarely on labels)", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "omega6_la_g", "label": "Omega-6 linoleic acid", "kind": "number", "unit": "g", "section": "Fatty acids (rarely on labels)", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "use": "micros", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+
+        { "key": "storage_type", "label": "Storage", "kind": "choice", "options": ["Shelf-stable", "Refrigerated", "Frozen"], "section": "Food", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "water_per_serving_floz", "label": "Water to prepare, per serving", "kind": "number", "unit": "fl oz", "section": "Food", "sub": ["Dry goods", "Ready-to-eat meals", "Baby food and formula"] },
+        { "key": "needs_heat", "label": "Needs heat to prepare", "kind": "yesno", "section": "Food", "help": "Yes links this food to cooking fuel in Utilities.", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Baby food and formula"] },
+        { "key": "allergens", "label": "Allergens", "kind": "text", "section": "Food", "help": "Milk, egg, wheat, soy, peanut, tree nut, fish, shellfish, sesame...", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "diet_flags", "label": "Diet flags", "kind": "text", "section": "Food", "help": "Gluten-free, vegetarian, low sodium...", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+        { "key": "kid_suitable", "label": "Suitable for kids", "kind": "yesno", "section": "Food", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages"] },
+        { "key": "grace_days", "label": "Grace period after best-by", "kind": "integer", "unit": "days", "section": "Food", "help": "How long past a best-by date it is still good. Never applies to use-by dates.", "sub": ["Canned", "Dry goods", "Ready-to-eat meals", "Beverages", "Baby food and formula"] },
+
+        { "key": "capacity_gal", "label": "Container capacity", "kind": "number", "unit": "gal", "section": "Water", "sub": ["Water"] },
+        { "key": "filled_gal", "label": "Currently filled", "kind": "number", "unit": "gal", "section": "Water", "help": "Only filled water counts as available; empty capacity counts as capacity.", "sub": ["Water"] },
+        { "key": "container_type", "label": "Container type", "kind": "text", "section": "Water", "help": "Jug, drum, bottle case, bathtub bladder...", "sub": ["Water"] },
+        { "key": "treated", "label": "Treated", "kind": "choice", "options": ["Treated", "Untreated"], "section": "Water", "sub": ["Water"] },
+        { "key": "last_refilled", "label": "Last refilled", "kind": "date", "section": "Water", "sub": ["Water"] },
+
+        { "key": "rated_gal", "label": "Rated capacity", "kind": "number", "unit": "gal", "section": "Filter", "sub": ["Filters"] },
+        { "key": "used_gal", "label": "Used so far", "kind": "number", "unit": "gal", "section": "Filter", "sub": ["Filters"] }
+      ]
+    },
+    {
+      "code": 2,
+      "subcategories": ["Prescription medications", "Over-the-counter medications", "Supplements", "Herbs and teas", "First aid and trauma", "Medical equipment", "Dental", "Vision"],
+      "fields": [
+        { "key": "purpose", "label": "Purpose", "kind": "text", "section": "Medicine", "help": "For example, ibuprofen: pain reliever / fever reducer." },
+        { "key": "active_ingredient", "label": "Active ingredient", "kind": "text", "section": "Medicine", "help": "Matched against drug allergies; store and name brands with the same ingredient count as the same medicine.", "sub": ["Prescription medications", "Over-the-counter medications", "Supplements", "Herbs and teas"] },
+        { "key": "strength", "label": "Strength", "kind": "text", "section": "Medicine", "help": "200 mg, 160 mg per 5 mL...", "sub": ["Prescription medications", "Over-the-counter medications", "Supplements", "Herbs and teas"] },
+        { "key": "form", "label": "Form", "kind": "choice", "options": ["Tablet", "Capsule", "Liquid", "Cream or ointment", "Injection", "Inhaler", "Drops", "Patch", "Powder", "Dried herb or tea", "Other"], "section": "Medicine", "sub": ["Prescription medications", "Over-the-counter medications", "Supplements", "Herbs and teas"] },
+        { "key": "adult_dose", "label": "Adult dose (from label)", "kind": "text", "section": "Dosing", "sub": ["Prescription medications", "Over-the-counter medications", "Supplements", "Herbs and teas"] },
+        { "key": "child_dose", "label": "Child dose (from label)", "kind": "text", "section": "Dosing", "help": "By weight where the label gives it.", "sub": ["Over-the-counter medications", "Supplements", "Herbs and teas"] },
+        { "key": "storage", "label": "Storage", "kind": "choice", "options": ["Room temperature", "Refrigerated"], "section": "Medicine", "help": "Refrigerated items depend on power.", "sub": ["Prescription medications", "Over-the-counter medications", "Supplements", "Herbs and teas", "First aid and trauma"] },
+
+        { "key": "for_person", "label": "For", "kind": "text", "section": "Prescription", "sub": ["Prescription medications"] },
+        { "key": "last_fill", "label": "Last filled", "kind": "date", "section": "Prescription", "sub": ["Prescription medications"] },
+
+        { "use": "micros", "sub": ["Supplements"] },
+
+        { "key": "evidence", "label": "Evidence strength", "kind": "choice", "options": ["Strong", "Moderate", "Limited", "Insufficient", "Not rated"], "section": "Herb", "help": "From the NIH herb reference pages. Herbs never substitute for a prescription.", "sub": ["Herbs and teas"] },
+        { "key": "interactions", "label": "Cautions and interactions", "kind": "text", "section": "Herb", "sub": ["Herbs and teas"] },
+
+        { "key": "power_watts", "label": "Power draw", "kind": "number", "unit": "W", "section": "Device", "sub": ["Medical equipment"] },
+        { "key": "hours_per_day", "label": "Hours used per day", "kind": "number", "unit": "hr", "section": "Device", "sub": ["Medical equipment"] },
+        { "use": "power", "sub": ["Medical equipment"] }
+      ]
+    },
+    {
+      "code": 3,
+      "subcategories": ["Power", "Fuel", "Firewood", "Heating and cooling", "Lighting", "Cooking", "Sanitation"],
+      "fields": [
+        { "key": "battery_wh", "label": "Battery capacity", "kind": "number", "unit": "Wh", "section": "Power", "sub": ["Power"] },
+        { "key": "output_watts", "label": "Output", "kind": "number", "unit": "W", "section": "Power", "sub": ["Power"] },
+        { "key": "fuel_per_hour_gal", "label": "Fuel burned per hour", "kind": "number", "unit": "gal/hr", "section": "Power", "sub": ["Power"] },
+        { "key": "solar_watts", "label": "Solar panel rating", "kind": "number", "unit": "W", "section": "Power", "sub": ["Power"] },
+
+        { "key": "fuel_type", "label": "Fuel type", "kind": "choice", "options": ["Gasoline", "Diesel", "Propane", "Kerosene", "Butane", "Isobutane blend", "White gas", "Charcoal", "Alcohol", "Solid fuel tablets", "Wood", "Wood pellets", "Corn", "Coal", "Biodiesel", "Heating oil", "Vegetable oil", "Biogas", "Other"], "section": "Fuel", "help": "For a heater or light that burns fuel, Readiness counts the days of this fuel it has.", "sub": ["Fuel", "Cooking", "Heating and cooling", "Lighting", "Power"] },
+        { "key": "shelf_life_months", "label": "Shelf life", "kind": "integer", "unit": "months", "section": "Fuel", "sub": ["Fuel"] },
+        { "key": "stabilizer_added", "label": "Stabilizer added", "kind": "date", "section": "Fuel", "sub": ["Fuel"] },
+
+        { "key": "species", "label": "Species", "kind": "text", "section": "Firewood", "help": "Heat value fills in from the built-in species table.", "sub": ["Firewood"] },
+        { "key": "moisture", "label": "Moisture", "kind": "choice", "options": ["Dry", "Semi-dry", "Damp"], "section": "Firewood", "help": "Damp wood gives less heat and raises creosote risk.", "sub": ["Firewood"] },
+        { "key": "wood_measure", "label": "Measured in", "kind": "choice", "options": ["Cord", "Face cord", "Rick"], "section": "Firewood", "sub": ["Firewood"] },
+
+        { "key": "watts", "label": "Watts", "kind": "number", "unit": "W", "section": "Heating and cooling", "sub": ["Heating and cooling"] },
+        { "key": "btu_per_hour", "label": "Output", "kind": "number", "unit": "BTU/hr", "section": "Heating and cooling", "help": "Only for a heater not on the list of common heaters above: the Btu an hour on its label.", "sub": ["Heating and cooling"] },
+        { "key": "hours_per_day", "label": "Hours a day you would run it", "kind": "number", "unit": "hr", "section": "Fuel use", "help": "In an outage. Readiness works out the days of fuel from this.", "sub": ["Heating and cooling", "Lighting"] },
+        { "key": "thermal_storage", "label": "Thermal storage (sand and heating element)", "kind": "yesno", "section": "Heating and cooling", "sub": ["Heating and cooling"] },
+
+        { "key": "lumens", "label": "Brightness", "kind": "number", "unit": "lumens", "section": "Lighting", "sub": ["Lighting"] },
+        { "key": "hours_per_battery_set", "label": "Hours per battery set or candle", "kind": "number", "unit": "hr", "section": "Lighting", "sub": ["Lighting"] },
+
+        { "key": "hours_per_canister", "label": "Hours per canister", "kind": "number", "unit": "hr", "section": "Cooking", "sub": ["Cooking"] },
+        { "key": "meals_per_canister", "label": "Meals per canister", "kind": "number", "section": "Cooking", "help": "Your own count wins. Left blank, the app works it out from the fuel in each container and your stove (Inventory › Stoves and fuel).", "sub": ["Cooking"] },
+        { "key": "fuel_amount", "label": "Fuel in each container", "kind": "number", "section": "Fuel", "help": "As printed on it: 16.4 for a 16.4-oz propane cylinder, 8 for an 8-oz canister, 5 for a 5-gallon can.", "sub": ["Cooking", "Fuel"] },
+        { "key": "fuel_amount_unit", "label": "Measured in", "kind": "choice", "options": ["oz", "lb", "g", "kg", "fl oz", "ml", "L", "gal"], "section": "Fuel", "sub": ["Cooking", "Fuel"] },
+
+        { "key": "burns_fuel", "label": "Burns fuel", "kind": "yesno", "section": "Safety", "help": "Fuel-burning heating, cooking and lighting needs a tracked CO detector.", "sub": ["Heating and cooling", "Lighting", "Cooking", "Power"] },
+        { "key": "indoor_safe", "label": "Rated safe for indoor use", "kind": "yesno", "section": "Safety", "sub": ["Heating and cooling", "Lighting", "Cooking", "Power"] },
+
+        { "key": "uses_per_unit", "label": "Uses per unit", "kind": "number", "section": "Sanitation", "sub": ["Sanitation"] },
+
+        { "use": "power", "sub": ["Power", "Lighting", "Heating and cooling"] }
+      ]
+    },
+    {
+      "code": 4,
+      "subcategories": ["Books and manuals", "Hand tools", "Power tools", "Repair supplies", "Gardening and food production"],
+      "fields": [
+        { "key": "trade_tags", "label": "Trades", "kind": "text", "section": "Tool", "help": "Every trade it serves: carpentry, plumbing, electrical, metalworking, blacksmithing, masonry, leatherworking, textiles, pottery, barrel-making, milling and baking, brewing, candle and soap, farming and animal care, butchery." },
+        { "key": "skill_required", "label": "Skill it requires", "kind": "text", "section": "Tool", "sub": ["Hand tools", "Power tools", "Repair supplies", "Gardening and food production"] },
+        { "use": "power", "sub": ["Power tools"] },
+        { "key": "fuel_type", "label": "Fuel type", "kind": "choice", "options": ["Gasoline", "Diesel", "Propane", "Two-stroke mix", "Other"], "section": "Fuel", "help": "For a small engine (a chainsaw, tiller or pump): it is listed with that fuel in Inventory › Stoves and fuel, so every use of the fuel is in one place.", "sub": ["Power tools"] },
+        { "key": "fuel_per_hour_gal", "label": "Fuel burned per hour", "kind": "number", "unit": "gal/hr", "section": "Fuel", "help": "From its manual, if it gives one.", "sub": ["Power tools"] },
+        { "key": "author", "label": "Author", "kind": "text", "section": "Book", "sub": ["Books and manuals"] },
+        { "key": "topic", "label": "Topic", "kind": "text", "section": "Book", "sub": ["Books and manuals"] },
+        { "key": "seed_year", "label": "Seeds packed for year", "kind": "integer", "section": "Seeds", "sub": ["Gardening and food production"] },
+        { "key": "viability_years", "label": "Seed viability", "kind": "integer", "unit": "years", "section": "Seeds", "sub": ["Gardening and food production"] }
+      ]
+    },
+    {
+      "code": 5,
+      "subcategories": ["Firearms", "Ammunition", "Archery", "Knives and edged tools", "Non-lethal defense", "Home security", "Protective gear"],
+      "fields": [
+        { "key": "secured_how", "label": "How it is secured", "kind": "choice", "options": ["Safe", "Lockbox", "Trigger lock", "Cable lock", "Locked room or cabinet", "Not secured"], "section": "Child safety", "help": "Children live in this home. 'Not secured' is flagged every time the app opens.", "sub": ["Firearms", "Ammunition", "Archery", "Knives and edged tools", "Non-lethal defense"] },
+        { "key": "firearm_type", "label": "Type", "kind": "choice", "options": ["Handgun", "Rifle", "Shotgun", "Air gun", "Other"], "section": "Firearm", "sub": ["Firearms"] },
+        { "key": "make_model", "label": "Make and model", "kind": "text", "section": "Firearm", "sub": ["Firearms"] },
+        { "key": "caliber", "label": "Caliber or gauge", "kind": "text", "section": "Firearm", "help": "Matches ammunition to firearms.", "sub": ["Firearms", "Ammunition"] },
+        { "key": "action", "label": "Action", "kind": "choice", "options": ["Semi-automatic", "Revolver", "Bolt", "Pump", "Lever", "Break", "Single shot", "Other"], "section": "Firearm", "sub": ["Firearms"] },
+        { "key": "serial_number", "label": "Serial number", "kind": "text", "section": "Firearm", "sub": ["Firearms"] },
+        { "key": "last_cleaned", "label": "Last cleaned or maintained", "kind": "date", "section": "Firearm", "sub": ["Firearms", "Archery"] },
+        { "key": "load_type", "label": "Load type", "kind": "choice", "options": ["FMJ", "Hollow point", "Soft point", "Birdshot", "Buckshot", "Slug", "Other"], "section": "Ammunition", "sub": ["Ammunition"] },
+        { "key": "bullet_weight_gr", "label": "Bullet weight", "kind": "number", "unit": "grains", "section": "Ammunition", "help": "Round count is the quantity on hand.", "sub": ["Ammunition"] },
+        { "key": "coverage_area", "label": "Coverage area", "kind": "text", "section": "Home security", "sub": ["Home security"] },
+        { "use": "power", "sub": ["Home security"] },
+        { "key": "last_tested", "label": "Last tested", "kind": "date", "section": "Home security", "sub": ["Home security"] }
+      ]
+    },
+    {
+      "code": 6,
+      "subcategories": ["Two-way radios", "Receivers", "Satellite communicators", "Phones and chargers", "Signaling", "Printed contact lists and maps"],
+      "fields": [
+        { "key": "device_type", "label": "Type", "kind": "text", "section": "Device", "help": "FRS/GMRS, ham, CB, NOAA weather radio, shortwave...", "sub": ["Two-way radios", "Receivers", "Satellite communicators", "Phones and chargers"] },
+        { "key": "band_channels", "label": "Frequency band and channels", "kind": "text", "section": "Device", "sub": ["Two-way radios", "Receivers"] },
+        { "key": "range_mi", "label": "Typical range", "kind": "number", "unit": "mi", "section": "Device", "sub": ["Two-way radios", "Receivers", "Signaling"] },
+        { "key": "license_required", "label": "License required", "kind": "choice", "options": ["None", "GMRS", "Amateur (ham)", "Other"], "section": "Device", "sub": ["Two-way radios"] },
+        { "use": "power", "sub": ["Two-way radios", "Receivers", "Satellite communicators", "Phones and chargers", "Signaling"] },
+        { "key": "hours_per_charge", "label": "Hours per charge", "kind": "number", "unit": "hr", "section": "Device", "sub": ["Two-way radios", "Receivers", "Satellite communicators", "Phones and chargers"] }
+      ]
+    },
+    {
+      "code": 7,
+      "subcategories": ["Diapers and wipes", "Clothing and outerwear", "Shoes", "Feeding gear", "Sleep and travel gear", "Hygiene and skin care", "Comfort items"],
+      "fields": [
+        { "key": "size", "label": "Size", "kind": "text", "section": "Fit", "sub": ["Diapers and wipes", "Clothing and outerwear", "Shoes"] },
+        { "key": "age_range", "label": "Age range", "kind": "text", "section": "Fit" },
+        { "key": "weight_range", "label": "Weight range", "kind": "text", "unit": "lb", "section": "Fit", "sub": ["Diapers and wipes", "Sleep and travel gear"] },
+        { "key": "season", "label": "Season", "kind": "choice", "options": ["All year", "Spring", "Summer", "Fall", "Winter"], "section": "Fit", "sub": ["Clothing and outerwear", "Shoes"] },
+        { "key": "daily_usage", "label": "Used per day", "kind": "number", "section": "Use", "help": "Defaults by each child's age; adjust to your household.", "sub": ["Diapers and wipes", "Hygiene and skin care", "Feeding gear"] },
+        { "key": "label_expiration", "label": "Expiration printed on label", "kind": "date", "section": "Safety", "help": "Car seats expire.", "sub": ["Sleep and travel gear"] }
+      ]
+    },
+    {
+      "code": 8,
+      "subcategories": ["Cleaning and disinfection", "Paper goods", "Personal hygiene", "Laundry", "Kitchen consumables", "Adult clothing and footwear", "Bedding and sleeping bags"],
+      "fields": [
+        { "key": "usage_per_person", "label": "Used per person", "kind": "number", "section": "Use", "sub": ["Cleaning and disinfection", "Paper goods", "Personal hygiene", "Laundry", "Kitchen consumables"] },
+        { "key": "usage_period", "label": "Per", "kind": "choice", "options": ["Day", "Week", "Month"], "section": "Use", "sub": ["Cleaning and disinfection", "Paper goods", "Personal hygiene", "Laundry", "Kitchen consumables"] },
+        { "key": "shelf_life_months", "label": "Shelf life", "kind": "integer", "unit": "months", "section": "Use", "help": "Plain unscented bleach loses strength; it also counts toward water purification.", "sub": ["Cleaning and disinfection", "Personal hygiene", "Laundry", "Kitchen consumables"] },
+        { "key": "size", "label": "Size", "kind": "text", "section": "Clothing", "sub": ["Adult clothing and footwear"] },
+        { "key": "fiber_content", "label": "Fiber content", "kind": "text", "section": "Clothing", "help": "Wool, cotton, polyester... Fabric decides durability and warmth.", "sub": ["Adult clothing and footwear", "Bedding and sleeping bags"] },
+        { "key": "warm_when_wet", "label": "Warm when wet", "kind": "yesno", "section": "Clothing", "sub": ["Adult clothing and footwear", "Bedding and sleeping bags"] },
+        { "key": "temperature_rating_f", "label": "Temperature rating", "kind": "number", "unit": "°F", "section": "Bedding", "sub": ["Bedding and sleeping bags"] }
+      ]
+    },
+    {
+      "code": 9,
+      "subcategories": ["Books", "Games", "Sports and physical education", "Music", "Arts and crafts", "Education", "Journals and writing"],
+      "fields": [
+        { "key": "age_suitability", "label": "Suitable ages", "kind": "text", "section": "Enrichment" },
+        { "key": "players_min", "label": "Players, fewest", "kind": "integer", "section": "Enrichment", "sub": ["Games", "Sports and physical education"] },
+        { "key": "players_max", "label": "Players, most", "kind": "integer", "section": "Enrichment", "sub": ["Games", "Sports and physical education"] },
+        { "key": "power_needed", "label": "Needs power", "kind": "yesno", "section": "Enrichment" },
+        { "key": "durability", "label": "Consumable or durable", "kind": "choice", "options": ["Consumable", "Durable"], "section": "Enrichment" },
+        { "key": "genre_tags", "label": "Genres", "kind": "text", "section": "Enrichment", "help": "Strategy, creativity, resource management, nation-building...", "sub": ["Books", "Games"] },
+        { "key": "book_kind", "label": "Kind of book", "kind": "choice", "options": ["Fiction", "Nonfiction", "Philosophy and faith", "Children's"], "section": "Enrichment", "sub": ["Books"] },
+        { "key": "skill_taught", "label": "Skill it teaches", "kind": "text", "section": "Enrichment" },
+        { "key": "track", "label": "Education track", "kind": "choice", "options": ["STEM", "Classical liberal arts", "Other"], "section": "Education", "sub": ["Education"] },
+        { "key": "grade", "label": "Grade or level", "kind": "text", "section": "Education", "sub": ["Education"] }
+      ]
+    }
+  ]
+}

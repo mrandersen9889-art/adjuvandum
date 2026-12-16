@@ -1,0 +1,21 @@
+{
+  "about": "Kinds of vendor, each with well-known national and regional chains that usually carry these goods (examples only, current as of 2026-11; stores open and close). Local stores are entered by the household. Built for Adjuvandum batch C.",
+  "kinds": [
+    { "kind": "Grocery store", "carries": "Food, water, basic medicine and household goods.", "examples": ["Walmart", "Kroger and its banners", "Hy-Vee", "Aldi", "Target", "Albertsons and Safeway", "Publix", "H-E-B", "Meijer", "Whole Foods Market"] },
+    { "kind": "Warehouse club", "carries": "Food, water, paper goods and batteries in bulk.", "examples": ["Costco", "Sam's Club", "BJ's Wholesale Club"] },
+    { "kind": "Pharmacy", "carries": "Prescriptions, over-the-counter medicine, first aid and supplements.", "examples": ["CVS Pharmacy", "Walgreens", "Walmart Pharmacy", "Hy-Vee Pharmacy", "Kroger Pharmacy", "Costco Pharmacy", "an independent pharmacy"] },
+    { "kind": "Hardware and home improvement", "carries": "Tools, building supplies, plumbing, electrical, generators and fuel cans.", "examples": ["The Home Depot", "Lowe's", "Menards", "Ace Hardware", "True Value", "Do it Best"] },
+    { "kind": "Farm and ranch supply", "carries": "Feed, seed, fencing, animal care, fuel storage, work clothes and canning supplies.", "examples": ["Tractor Supply", "Rural King", "Atwoods", "Blain's Farm & Fleet", "a local co-op or feed store"] },
+    { "kind": "Outdoor and sporting goods", "carries": "Camping, cold-weather gear, water filters, hunting, fishing and ammunition.", "examples": ["Bass Pro Shops and Cabela's", "Scheels", "Dick's Sporting Goods", "Academy Sports + Outdoors", "REI"] },
+    { "kind": "Auto parts", "carries": "Batteries, oil, filters, fluids, jumper cables and fuel additives.", "examples": ["AutoZone", "O'Reilly Auto Parts", "NAPA Auto Parts", "Advance Auto Parts"] },
+    { "kind": "Dollar and discount store", "carries": "Small household goods, hygiene items, candles and batteries at low prices.", "examples": ["Dollar General", "Dollar Tree", "Family Dollar", "Five Below"] },
+    { "kind": "Long-term food storage", "carries": "Freeze-dried and bulk dry foods packed for long storage.", "examples": ["Home Storage Centers of The Church of Jesus Christ of Latter-day Saints", "Augason Farms", "Mountain House", "Valley Food Storage", "Thrive Life"] },
+    { "kind": "Bulk and restaurant supply", "carries": "Rice, beans, flour, oil and food-grade containers by the case.", "examples": ["Restaurant Depot", "WebstaurantStore", "a local restaurant supply"] },
+    { "kind": "Electronics and radio", "carries": "Radios, antennas, power banks, solar panels and cables.", "examples": ["Ham Radio Outlet", "DX Engineering", "Micro Center", "Best Buy"] },
+    { "kind": "Baby and child", "carries": "Formula, diapers, wipes and children's medicine.", "examples": ["Target", "Walmart", "a pharmacy", "a grocery store"] },
+    { "kind": "Medical supply", "carries": "Durable medical equipment, wound care and mobility aids.", "examples": ["a medical supply store", "a pharmacy's home health aisle"] },
+    { "kind": "Online retailer", "carries": "Almost anything, delivered; not to be counted on in an emergency.", "examples": ["Amazon", "Walmart.com", "Chewy (pets)", "manufacturers' own stores"] },
+    { "kind": "Local producer or market", "carries": "Meat, eggs, produce, honey, seed and firewood from people nearby.", "examples": ["a farmers' market", "a butcher or locker plant", "a CSA farm share", "a beekeeper", "a firewood seller"] },
+    { "kind": "Other", "carries": "Anything else.", "examples": [] }
+  ]
+}

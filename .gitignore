@@ -1,0 +1,44 @@
+# Build output and dependencies (recreated by npm install / cargo build)
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+tools/*/target/
+
+# Never commit household data. The real database lives in %APPDATA%\Adjuvandum,
+# but guard against stray copies anyway.
+*.db
+*.db-wal
+*.db-shm
+keys.json
+
+# Never commit PINs or recovery keys saved as text.
+master key.txt
+*recovery key*
+*recovery-key*
+
+# Bundled manuals and photos are downloaded by scripts (see their READMEs), not committed
+data/manuals/*.pdf
+data/manuals/*.txt
+!data/manuals/read-me-first.txt
+data/source/*.pdf
+data/photos/*.webp
+
+# Exports saved while hand-testing (household data): never commit.
+tests/*.csv
+tests/*.pdf
+Adjuvandum binder.html
+
+# The beta installer for a second computer (npm run installer:beta)
+Installer-beta.exe
+Installer-Final.exe
+
+# Layout reference for the Table: a commercial game screenshot, kept locally only
+docs/features/exchange-table-reference.png
+
+# The six Library downloads (npm run pack:library): release files, not committed
+dist-library/
+
+# Office lock files
+~$*
+graphify-out/

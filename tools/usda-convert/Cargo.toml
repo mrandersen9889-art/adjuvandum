@@ -1,0 +1,11 @@
+[package]
+name = "usda-convert"
+version = "0.1.0"
+edition = "2021"
+publish = false
+description = "Builds data/reference/usda-foods.tsv from USDA FoodData Central CSV downloads"
+
+[dependencies]
+csv = "1"
+
+[workspace]

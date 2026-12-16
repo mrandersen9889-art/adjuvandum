@@ -1,0 +1,66 @@
+[package]
+name = "adjuvandum"
+version = "0.1.0"
+description = "Adjuvandum: offline household inventory and disaster preparedness"
+edition = "2021"
+license = "GPL-3.0-or-later"
+authors = ["Brother Peter Longo, T.O.P."]
+publish = false
+
+[lib]
+name = "adjuvandum_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2.7", features = [] }
+# Reads the seed workbooks in data/seed/ at build time (see build.rs).
+calamine = "0.30"
+serde_json = "1"
+
+[dependencies]
+tauri = { version = "2.12", features = [] }
+tauri-plugin-dialog = "2.8"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+# SQLite with SQLCipher whole-file encryption. OpenSSL is compiled into the app
+# ("vendored") so nothing extra needs installing on the household's computer.
+rusqlite = { version = "0.41", features = ["bundled-sqlcipher-vendored-openssl"] }
+# Key derivation (PIN -> key) and key wrapping.
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+getrandom = "0.2"
+zeroize = { version = "1", features = ["derive"] }
+data-encoding = "2"
+csv = "1"
+# North America postal codes are bundled gzipped and read on demand (batch W).
+flate2 = "1"
+time = { version = "0.3", features = ["formatting", "parsing", "macros"] }
+uuid = { version = "1", features = ["v4", "v5"] }
+ed25519-dalek = { version = "2", features = ["rand_core", "zeroize"] }
+x25519-dalek = { version = "2", features = ["static_secrets", "zeroize"] }
+sha2 = "0.10"
+hkdf = "0.12"
+# Swap news nearby: a local multicast note several copies of the app can share (reuse_address).
+socket2 = { version = "0.6", features = ["all"] }
+# The computer's own network addresses, so the nearby search goes out on every real adapter (not a virtual one).
+if-addrs = "0.13"
+# The radio download only (Inventory › Radio): fetched when the household presses the button, never otherwise.
+ureq = "2"
+# The USDA update only (Settings › Newer public data): reads the Foundation Foods zip in memory.
+zip = { version = "4.6", default-features = false, features = ["deflate"] }
+
+# Bluetooth at the Table and Meet nearby (Windows RFCOMM), only while those windows are open.
+[target.'cfg(windows)'.dependencies]
+windows-future = "0.3"
+windows = { version = "0.62", features = ["Devices_Bluetooth", "Devices_Bluetooth_Rfcomm", "Devices_Enumeration", "Devices_Radios", "Networking", "Networking_Sockets", "Storage_Streams", "Foundation", "Foundation_Collections", "Win32_System_Power", "Win32_System_RemoteDesktop", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+panic = "abort"
+strip = true

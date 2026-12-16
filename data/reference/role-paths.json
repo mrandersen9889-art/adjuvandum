@@ -1,0 +1,174 @@
+{
+  "_about": "The ladder of each survival role (author, 2026-11-30: 'succinct but cover just enough to know the expectations', 'Beginner level that can promote to a higher tier of responsibilities'). Four steps, one per skill level: Novice, Practiced, Proficient, Can teach. Each step: a title, what is expected of the person at that step (one line), and the skills it calls for, by their names in skills.json (a person moves up when they hold those skills at that level). Written for this app; the role descriptions are in roles.json. Draft for the household's review.",
+  "levels": ["Novice", "Practiced", "Proficient", "Can teach"],
+  "paths": {
+    "steward": [
+      ["Helper to the steward", "Keeps the household calendar and checklists; reports what is low or late.", ["Emergency planning", "Running a meeting"]],
+      ["Steward", "Runs the weekly review of the plan and who does what; keeps tasks moving.", ["Problem solving and decision making", "Project management", "Checking information and rumors"]],
+      ["Head steward", "Leads the household through an emergency: decides, assigns, adjusts the plan.", ["Leading a team", "Systems thinking", "Mediation"]],
+      ["Master steward", "Trains the next steward and helps other households write their plans.", ["Homestead systems design", "Mutual aid organizing"]]
+    ],
+    "quartermaster": [
+      ["Stock clerk", "Counts and records what comes in and goes out; rotates the oldest first.", ["Inventory keeping", "Thrift and making do"]],
+      ["Quartermaster", "Keeps the inventory true, sets reorder points, guards the records.", ["Budgeting", "Document and records protection", "Root cellaring"]],
+      ["Chief quartermaster", "Plans stores for the long setting; rations fairly; trades surplus.", ["Bookkeeping", "Bartering and negotiating", "Food preservation and canning"]],
+      ["Master quartermaster", "Teaches record-keeping and stores planning to the household and neighbors.", ["Small business running", "Pressure canning"]]
+    ],
+    "medic": [
+      ["First-aider", "Handles cuts, burns and sprains; knows when and how to call for help.", ["First aid", "CPR and AED", "Cleaning and disinfecting"]],
+      ["Medic", "Stops serious bleeding, splints, checks vital signs, keeps the medical kit stocked.", ["Bleeding control (tourniquet, wound packing, pressure)", "Splinting and fracture care", "Taking vital signs", "Medication management"]],
+      ["Senior medic", "Leads care when help is far: triage, wound care, nursing the sick, infection control.", ["Triage", "Wound care and suturing", "Wilderness first aid", "Infection control"]],
+      ["Medical instructor", "Teaches first aid and CPR to the household and the village; keeps their certificates current.", ["Nursing care", "Mental health first aid"]]
+    ],
+    "midwife": [
+      ["Apothecary's helper", "Grows and dries the household's herbs; keeps them labeled and dated.", ["Medicinal herb growing", "Herbal teas and infusions"]],
+      ["Apothecary", "Makes salves and tinctures; checks every herb against its cautions and the household's medicines.", ["Making salves and balms", "Making tinctures", "Herbal medicine"]],
+      ["Midwife's assistant", "Supports a birth and the first weeks after under a trained midwife's lead.", ["Midwifery and childbirth support", "Infant care", "Breastfeeding support"]],
+      ["Midwife and herbalist", "Trains others; works with clinicians, never in place of them.", ["Nursing care", "Infection control"]]
+    ],
+    "caregiver": [
+      ["Sitter", "Watches the children or an elder for a few hours, safely.", ["Babysitting", "Keeping sleep and routine in hard times"]],
+      ["Caregiver", "Gives daily care: meals, hygiene, medicines on time, a calm routine.", ["Childcare", "Elder care", "Stress management and relaxation"]],
+      ["Lead caregiver", "Cares for someone bedbound or with special needs; helps children through fear.", ["Caring for someone bedbound", "Special-needs care", "Helping children through fear and trauma"]],
+      ["Care mentor", "Trains other caregivers and supports families through grief.", ["Supporting someone through grief and loss", "Homeschooling"]]
+    ],
+    "water": [
+      ["Water helper", "Fills, labels and rotates stored water; knows how to boil and bleach it.", ["Water storage and rotation", "Water purification"]],
+      ["Water keeper", "Keeps two weeks stored, shuts off the water main, runs filters and rain barrels.", ["Shutting off water and gas", "Building water filters", "Rainwater harvesting"]],
+      ["Water steward", "Finds and treats wild water; maintains the well or spring; winterizes pipes.", ["Finding and assessing wild water", "Well and pump maintenance", "Winterizing pipes"]],
+      ["Water master", "Designs the household's water system and teaches purification to neighbors.", ["Spring development and gravity water", "Gray-water reuse", "Pipe fitting (PEX, copper, PVC)"]]
+    ],
+    "power": [
+      ["Fire tender", "Builds and keeps a safe fire; keeps lamps, batteries and CO alarms working.", ["Fire starting", "Carbon monoxide safety", "Battery care and charging"]],
+      ["Power keeper", "Runs the generator and wood stove safely; stores and rotates fuel; splits wood.", ["Generator operation", "Wood stove and fireplace use", "Fuel storage and stabilizing", "Ax and splitting maul use"]],
+      ["Power and heat steward", "Plans the loads, runs solar and batteries, insulates the house for winter.", ["Load planning (what can run on what)", "Solar and battery systems", "Insulating and winterizing a home"]],
+      ["Master of power and heat", "Builds and repairs off-grid systems and teaches their safe use.", ["Low-voltage and 12-volt systems", "Electrical safety and lockout", "Chainsaw use and care"]]
+    ],
+    "builder": [
+      ["Builder's helper", "Measures, carries, holds and fastens; keeps tools clean and put away.", ["Measuring and layout", "Tool maintenance", "Rope work and knots"]],
+      ["Builder", "Makes everyday repairs: doors, windows, drywall, roof leaks; boards up for storms.", ["Home repair", "Door and window repair", "Boarding up and storm prep"]],
+      ["Master builder", "Frames, roofs and lays masonry; leads a work crew safely.", ["Framing", "Roofing repair", "Masonry", "Rigging and moving heavy loads"]],
+      ["Builder and teacher", "Plans larger builds and trains apprentices.", ["Timber framing", "Building an oven or rocket stove"]]
+    ],
+    "mechanic": [
+      ["Mechanic's helper", "Checks fluids and tires, jump-starts, changes a tire.", ["Changing tires and jump-starting", "Bicycle repair"]],
+      ["Mechanic", "Services cars and small engines; cleans carburetors; keeps them running.", ["Auto maintenance and repair", "Small engine repair", "Carburetor cleaning"]],
+      ["Master mechanic", "Diagnoses and repairs; welds and fabricates what cannot be bought.", ["Welding", "Brazing and soldering", "Two-stroke engines"]],
+      ["Mechanic and teacher", "Trains others and keeps the village's machines going.", ["Machining and lathe work", "Tool making and repair"]]
+    ],
+    "grower": [
+      ["Garden helper", "Waters, weeds, harvests and composts.", ["Gardening", "Composting"]],
+      ["Grower", "Plans the beds, starts seed, builds the soil, keeps pests down without poisons.", ["Seed starting", "Soil building", "Pest control without chemicals"]],
+      ["Head grower", "Grows a large share of the household's food through the seasons; saves seed.", ["Seed saving", "Season extension (cold frames, row covers)", "Orchard and fruit tree care"]],
+      ["Master grower", "Designs the land as one system and teaches others to grow.", ["Permaculture design", "Grafting and pruning", "Greenhouse growing"]]
+    ],
+    "herdsman": [
+      ["Animal helper", "Feeds, waters and cleans; collects eggs.", ["Raising chickens"]],
+      ["Herdsman", "Keeps animals healthy, fenced and fed; milks; keeps the records.", ["Fencing and paddocks", "Goat keeping and milking", "Breeding and record-keeping"]],
+      ["Head herdsman", "Treats injuries and sickness, breeds, stores hay and feed for winter.", ["Animal first aid", "Haymaking and feed storage", "Beekeeping"]],
+      ["Master herdsman", "Plans the herd and flock and teaches husbandry.", ["Farming and animal care", "Horse care and riding"]]
+    ],
+    "cook": [
+      ["Kitchen helper", "Prepares simple meals from storage; keeps the kitchen clean and safe.", ["Cooking from storage", "Cooking"]],
+      ["Cook", "Plans and rations meals, cooks over fire, preserves the harvest.", ["Meal planning and rationing", "Cooking over fire", "Water-bath canning", "Dehydrating"]],
+      ["Head cook", "Feeds a large group, cooks for allergies, pressure-cans, cures meat.", ["Cooking for large groups", "Cooking for allergies and special diets", "Pressure canning", "Curing and smoking meat"]],
+      ["Master cook", "Teaches preserving and cooking from stores; keeps the household's recipes.", ["Butchery", "Cheese making"]]
+    ],
+    "miller": [
+      ["Baker's helper", "Mixes and bakes simple breads; keeps the sourdough fed.", ["Bread baking", "Sourdough culture keeping"]],
+      ["Baker", "Mills grain by hand and bakes without power.", ["Grain milling by hand", "Baking without power (Dutch oven, solar oven)", "Hardtack and field bread"]],
+      ["Miller and brewer", "Makes vinegar, cider and ferments; supplies bread for many.", ["Vinegar making", "Wine and cider making", "Brewing"]],
+      ["Master miller", "Teaches milling, baking and brewing.", ["Milling and baking", "Kombucha and kefir"]]
+    ],
+    "forager": [
+      ["Forager's helper", "Picks berries and nuts with an expert; learns the dangerous look-alikes first.", ["Berry picking", "Nut gathering and processing"]],
+      ["Forager and angler", "Fishes, identifies wild edibles with an expert, keeps hunter safety.", ["Fishing", "Wild edible plant identification", "Hunter safety"]],
+      ["Hunter and trapper", "Hunts, traps, field dresses and tracks game within the law.", ["Small-game hunting", "Trapping", "Field dressing game", "Tracking"]],
+      ["Master forager", "Teaches safe identification and humane hunting.", ["Deer and big-game hunting", "Foraging (with expert identification)", "Tree identification"]]
+    ],
+    "teacher": [
+      ["Tutor", "Helps one person learn one thing, patiently.", ["Tutoring", "Memorization techniques"]],
+      ["Teacher", "Teaches a group; keeps the home library in order.", ["Teaching", "Keeping a home reference library"]],
+      ["Head teacher", "Plans what the household's children learn; writes clear instructions.", ["Writing instructions and manuals", "Research and fact-checking", "Coaching"]],
+      ["Master teacher", "Mentors other teachers; keeps the books and manuals in repair.", ["Mentoring", "Bookbinding and book repair"]]
+    ],
+    "communicator": [
+      ["Radio listener", "Monitors weather radio and scanners; uses FRS walkie-talkies.", ["Scanner and weather radio use", "FRS and walkie-talkie use"]],
+      ["Radio operator", "Holds a GMRS or ham license; makes and logs contacts; passes messages clearly.", ["GMRS radio", "Ham radio operation", "Clear writing"]],
+      ["Chief operator", "Runs the net and handles traffic; builds antennas.", ["Net control and message handling", "Antenna building", "Morse code"]],
+      ["Master communicator", "Trains operators and keeps the radios and off-grid links working.", ["Electronics repair and soldering", "Mesh and off-grid messaging"]]
+    ],
+    "watch": [
+      ["Lookout", "Watches and reports; knows fire safety and the house's weak points.", ["Situational awareness", "Fire safety and extinguishers"]],
+      ["Watchman", "Takes a turn on watch, hardens the home, de-escalates, handles firearms safely if trained.", ["Home security and hardening", "De-escalation", "Firearm safety"]],
+      ["Captain of the watch", "Organizes the watch and neighborhood patrols; trained in disaster response.", ["Neighborhood watch", "CERT disaster response", "Self-defense"]],
+      ["Master of the watch", "Trains others in safety, de-escalation and lawful defense.", ["Marksmanship", "Firearm cleaning and maintenance"]]
+    ],
+    "navigator": [
+      ["Scout's helper", "Reads a map and compass; knows the routes out.", ["Navigation and map reading", "Compass use"]],
+      ["Scout", "Finds the way in any weather; drives safely in snow; camps and shelters.", ["Orienteering", "Weather reading", "Driving in snow and bad weather", "Shelter building"]],
+      ["Navigator", "Leads groups cross-country and in search and rescue.", ["Wilderness survival", "Search and rescue", "Backpacking"]],
+      ["Master navigator", "Teaches navigation, including by the stars.", ["Celestial navigation", "Towing and trailering"]]
+    ],
+    "trader": [
+      ["Trader's helper", "Keeps the list of what we have to trade and what we need.", ["Inventory keeping", "Active listening"]],
+      ["Trader", "Barters fairly, keeps accounts, writes clear agreements.", ["Bartering and negotiating", "Bookkeeping", "Clear writing"]],
+      ["Chief trader", "Represents the household at markets and the Table; settles disputes.", ["Selling at markets", "Conflict resolution", "Public speaking"]],
+      ["Master trader", "Teaches fair trade and runs the household's small business.", ["Small business running", "Interpreting and translating"]]
+    ],
+    "chaplain": [
+      ["Prayer leader's helper", "Leads grace and a short family prayer; keeps a routine.", ["Leading family prayer", "Keeping sleep and routine in hard times"]],
+      ["Keeper of morale", "Leads prayer and song; reads aloud; visits the sick.", ["Praying the Rosary", "Song leading", "Reading aloud", "Visiting the sick and homebound"]],
+      ["Chaplain", "Comforts the grieving and frightened; leads the Office; teaches the faith.", ["Supporting someone through grief and loss", "Praying the Divine Office", "Catechesis and religious education"]],
+      ["Senior chaplain", "Trains others in prayer, music and care, in step with the parish priest.", ["Sacred music and chant", "Parish service and ministry"]]
+    ],
+    "scribe": [
+      ["Scribe's helper", "Keeps the daily journal and the household's papers in order.", ["Journaling", "Document and records protection"]],
+      ["Scribe", "Keeps accounts and records; maintains the reference library.", ["Bookkeeping", "Keeping a home reference library"]],
+      ["Archivist", "Preserves the family's history, documents and books; prints without power.", ["Genealogy", "Printing and copying without power", "Bookbinding and book repair"]],
+      ["Master archivist", "Teaches record-keeping and tells the household's story.", ["Storytelling", "Creative writing"]]
+    ],
+    "smith": [
+      ["Smith's helper", "Tends the forge, keeps tools sharp and oiled.", ["Tool making and repair"]],
+      ["Smith", "Forges and repairs simple tools and hardware.", ["Blacksmithing", "Forge building", "Brazing and soldering"]],
+      ["Master smith", "Makes knives and hardened tools; welds.", ["Knife making", "Tool hardening and tempering", "Welding"]],
+      ["Smith and teacher", "Trains apprentices in metalwork.", ["Metalworking", "Machining and lathe work"]]
+    ],
+    "weaver": [
+      ["Mender", "Sews on buttons, darns, patches.", ["Sewing and mending"]],
+      ["Tailor", "Makes and alters clothes; repairs boots and gear.", ["Machine sewing", "Pattern making and tailoring", "Shoe and boot repair"]],
+      ["Master tailor and leatherworker", "Spins, weaves, tans and works leather.", ["Spinning wool", "Weaving", "Leatherworking", "Tanning hides"]],
+      ["Master of textiles", "Teaches the whole chain from fiber to cloth.", ["Flax growing and linen", "Dyeing with plants"]]
+    ],
+    "chandler": [
+      ["Chandler's helper", "Helps make candles and soap under supervision; lye is kept locked away.", ["Candle and soap making", "Beeswax products"]],
+      ["Chandler", "Makes soap and candles safely; makes lye from ash.", ["Cold-process soap", "Lye making from ash"]],
+      ["Potter and cooper", "Throws and fires storage crocks; weaves baskets.", ["Pottery", "Kiln firing", "Basket weaving"]],
+      ["Master chandler", "Teaches these crafts and keeps their supplies.", ["Making storage crocks", "Barrel-making"]]
+    ],
+    "sanitation": [
+      ["Sanitation helper", "Keeps hands, surfaces and laundry clean.", ["Cleaning and disinfecting", "Laundry by hand"]],
+      ["Sanitation keeper", "Sets up emergency toilets and waste handling; controls pests.", ["Emergency sanitation (toilets, waste)", "Pest and rodent control"]],
+      ["Head of sanitation", "Builds composting toilets, cares for drains and septic, fixes leaks.", ["Composting toilets", "Drain and septic care", "Fixing leaks and fixtures"]],
+      ["Sanitation master", "Teaches sanitation to the village: it stops the diseases that follow disasters.", ["Plumbing", "Infection control"]]
+    ],
+    "technician": [
+      ["Technician's helper", "Backs up the computers; charges and labels devices.", ["Data backup and digital security"]],
+      ["Technician", "Repairs computers and networks; keeps the offline tools running.", ["Computer repair", "Networking and Wi-Fi", "Electronics troubleshooting (meters and schematics)"]],
+      ["Senior technician", "Builds and programs small devices; runs offline servers.", ["Microcontrollers and tinkering (Arduino, Raspberry Pi)", "Linux and offline servers", "Programming"]],
+      ["Master technician", "Teaches the household to keep its technology alive.", ["Keeping old computers running", "Computer hardware repair (parts and boards)"]]
+    ],
+    "organizer": [
+      ["Volunteer", "Shows up, helps, passes the word.", ["Active listening", "Hospitality"]],
+      ["Organizer", "Runs meetings, organizes volunteers, keeps the neighbors in touch.", ["Running a meeting", "Organizing volunteers", "Clear writing"]],
+      ["Lead organizer", "Leads mutual aid across households; mediates disputes.", ["Mutual aid organizing", "Mediation", "Public speaking"]],
+      ["Master organizer", "Trains new organizers and builds the village's plans.", ["Emergency planning", "Fundraising"]]
+    ],
+    "runner": [
+      ["Runner", "Carries messages and small loads; knows the neighborhood.", ["Running", "Hiking"]],
+      ["Courier", "Covers long distances on foot or bicycle, by map.", ["Navigation and map reading", "Physical fitness", "Cycling"]],
+      ["Senior courier", "Travels in any weather and helps in search and rescue.", ["Orienteering", "Swimming and water safety", "Search and rescue"]],
+      ["Master courier", "Trains new runners and keeps the routes.", ["Backpacking", "Wilderness survival"]]
+    ]
+  }
+}

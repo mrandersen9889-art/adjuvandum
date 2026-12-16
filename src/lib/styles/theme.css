@@ -1,0 +1,615 @@
+/*
+ * Adjuvandum theme.
+ *
+ * Every color in the app comes from these tokens. Four palettes swap the token
+ * values only, so every screen follows automatically:
+ *   html[data-theme="dark"]                       dark tactical (slate + amber)
+ *   html[data-theme="light"]                      daytime variant, same character
+ *   html[data-contrast="high"] + either theme     high contrast
+ *   @media (forced-colors: active)                Windows contrast themes take over
+ *
+ * Red is reserved for danger and alerts. Sizes are in rem, so the text-size
+ * slider (which sets the root font size) scales the whole interface.
+ */
+
+:root,
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #13171c;
+  --surface: #1b2128;
+  --surface-2: #232b34;
+  /* A USDA estimate's box (grey); a figure typed from the label stays the plain field color. */
+  --estimate-fill: #3a4048;
+  --danger-on-estimate: #ff9488; /* red text on the grey box: 4.9:1 (the plain red is 3.8:1) */
+  --border: #6f7d8b;
+  --divider: #36424f;
+  --text: #e8eaed;
+  --text-muted: #a8b2bc;
+  --accent: #f0a73a;
+  --accent-strong: #ffbf5e;
+  --on-accent: #13171c;
+  --danger: #ff6f61;
+  --ok: #74d088;
+  --focus: #ffbf5e;
+}
+
+html[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f3efe6;
+  --surface: #fffdf8;
+  --surface-2: #e9e3d6;
+  --estimate-fill: #e2e2e2;
+  --danger-on-estimate: #b0241b;
+  --border: #857a66;
+  --divider: #d2c9b7;
+  --text: #1b2026;
+  --text-muted: #4c545e;
+  --accent: #8f5300;
+  --accent-strong: #6e3f00;
+  --on-accent: #fffdf8;
+  --danger: #b0241b;
+  --ok: #24702e;
+  --focus: #8f5300;
+}
+
+html[data-theme='dark'][data-contrast='high'] {
+  --bg: #000000;
+  --surface: #000000;
+  --surface-2: #101010;
+  --estimate-fill: #333333;
+  --danger-on-estimate: #ff8a80;
+  --border: #ffffff;
+  --divider: #ffffff;
+  --text: #ffffff;
+  --text-muted: #ffffff;
+  --accent: #ffd60a;
+  --accent-strong: #ffe766;
+  --on-accent: #000000;
+  --danger: #ff8a80;
+  --ok: #7dff9b;
+  --focus: #ffd60a;
+}
+
+html[data-theme='light'][data-contrast='high'] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --surface-2: #f2f2f2;
+  --estimate-fill: #d9d9d9;
+  --danger-on-estimate: #a30000;
+  --border: #000000;
+  --divider: #000000;
+  --text: #000000;
+  --text-muted: #000000;
+  --accent: #5c2e00;
+  --accent-strong: #3d1e00;
+  --on-accent: #ffffff;
+  --danger: #a30000;
+  --ok: #005c13;
+  --focus: #000000;
+}
+
+/* ---------- Base ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%; /* set by the text-size slider */
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Atkinson Hyperlegible', 'Segoe UI', sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Big Shoulders Stencil', 'Atkinson Hyperlegible', sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.15;
+  margin: 0 0 0.75rem;
+}
+h1 {
+  font-size: 2.25rem;
+  color: var(--accent);
+}
+h2 {
+  font-size: 1.5rem;
+}
+/* A screen title with controls at its right (the "!" buttons, batch B). */
+.title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.5rem 1rem;
+}
+.title-row h1 {
+  margin-right: auto;
+}
+h3 {
+  font-size: 1.2rem;
+}
+
+p {
+  margin: 0 0 0.75rem;
+}
+/* Running text stays at a readable line length (about 70 characters). */
+main p {
+  max-width: 70ch;
+}
+
+a {
+  color: var(--accent);
+}
+
+/* One clear focus indicator everywhere, for keyboard users. */
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+[tabindex='-1']:focus {
+  outline: none;
+}
+
+/* ---------- Controls ---------- */
+
+button,
+.button {
+  font: inherit;
+  font-weight: 700;
+  min-height: 2.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 0.3rem;
+  border: 2px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  cursor: pointer;
+}
+button:hover {
+  border-color: var(--accent);
+}
+button.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+}
+button.primary:hover {
+  background: var(--accent-strong);
+}
+button.danger {
+  border-color: var(--danger);
+  color: var(--danger);
+}
+/* A button that reads as a link ("Open Kits ›"), the same on every screen (author, 2026-12-14: Inventory's link
+   should look like the one on Kits). Screens may still style their own. */
+button.linkish {
+  background: none;
+  border: none;
+  padding: 0;
+  min-height: 1.5rem; /* 24 px target at 100% text (WCAG 2.5.8) */
+  font-weight: inherit;
+  color: var(--accent);
+  text-decoration: underline;
+  text-align: left;
+  cursor: pointer;
+}
+/* Placeholders carry USDA estimates; the browser default is too faint on dark fields. */
+::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+input:not([type]),
+input[type='text'],
+input[type='tel'],
+input[type='password'],
+input[type='search'],
+input[type='number'],
+input[type='date'],
+textarea,
+select {
+  font: inherit;
+  min-height: 2.5rem;
+  padding: 0.35rem 0.6rem;
+  border-radius: 0.3rem;
+  border: 2px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  max-width: 100%; /* a long choice in a list box wraps the screen, not past it */
+}
+input[type='range'] {
+  accent-color: var(--accent);
+}
+
+label {
+  font-weight: 700;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  margin-bottom: 1rem;
+  max-width: min(28rem, 100%);
+}
+/* A fieldset is as wide as its widest content by default; this lets it shrink with the window. */
+fieldset {
+  min-width: 0;
+}
+/* At large text in a narrow window a long word in a heading or label wraps. */
+main :is(h1, h2, h3, h4, legend, label, strong, .hint) {
+  overflow-wrap: anywhere;
+}
+.hint {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+.error {
+  color: var(--danger);
+  font-weight: 700;
+}
+.error::before {
+  content: '■ ';
+}
+.success {
+  color: var(--ok);
+  font-weight: 700;
+}
+.success::before {
+  content: '● ';
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--divider);
+  border-radius: 0.4rem;
+  padding: min(1.25rem, 3vw); /* less padding in a narrow window, so large text keeps its room */
+  margin-bottom: 1.25rem;
+}
+
+.row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* Data tables (inventory, lots, nutrient needs). */
+table.data {
+  border-collapse: collapse;
+  width: 100%;
+}
+table.data th,
+table.data td {
+  text-align: left;
+  padding: 0.45rem 0.6rem;
+  border-bottom: 1px solid var(--divider);
+  vertical-align: top;
+}
+table.data thead th {
+  color: var(--text-muted);
+}
+/* At large text a long word wraps inside its cell instead of pushing the screen sideways. */
+table.data th,
+table.data td {
+  overflow-wrap: anywhere;
+}
+/* A table too wide for the screen scrolls on its own; the screen around it does not. */
+.table-scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  position: relative; /* keeps its screen-reader caption inside the scroll box */
+}
+/* Numbered source lists: a long web address wraps. */
+.sources {
+  overflow-wrap: anywhere;
+}
+table.data td.num,
+table.data th.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Status cues always combine symbol, word and color (spec: never color alone). */
+.cue {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.9rem;
+  margin-right: 0.6rem;
+}
+.cue.warn {
+  color: var(--danger);
+}
+.cue.warn::before {
+  content: '▲ ';
+}
+.cue.info {
+  color: var(--text-muted);
+}
+.cue.info::before {
+  content: '● ';
+}
+.cue.good {
+  color: var(--ok);
+}
+.cue.good::before {
+  content: '✓ ';
+}
+
+details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.3rem 0;
+}
+
+/* Visible only to screen readers such as Narrator. */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+kbd {
+  font-family: inherit;
+  font-size: 0.85em;
+  border: 1px solid var(--divider);
+  border-bottom-width: 2px;
+  border-radius: 0.25rem;
+  padding: 0 0.35em;
+  background: var(--surface-2);
+}
+
+/* Windows contrast themes: let the system colors win, keep outlines. */
+@media (forced-colors: active) {
+  button,
+  input,
+  select,
+  .card {
+    border: 2px solid CanvasText;
+  }
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
+
+/* Printing (recovery key, later reports): always light paper, ink-saving. */
+@media print {
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
+
+/* Status cues (spec): color plus symbol plus word. See components/Cue.svelte. */
+.status {
+  display: inline-block;
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.03em;
+  white-space: nowrap;
+}
+.status.ok {
+  color: var(--ok);
+}
+.status.ok::before {
+  content: '● ';
+}
+.status.low {
+  color: var(--accent);
+}
+.status.low::before {
+  content: '▲ ';
+}
+.status.out {
+  color: var(--danger);
+}
+.status.out::before {
+  content: '■ ';
+}
+.status.unmeasured,
+.status.info {
+  color: var(--text-muted);
+}
+.status.unmeasured::before {
+  content: '○ ';
+}
+.status.info::before {
+  content: '● ';
+}
+
+/*
+ * Everyday motion (spec, "Motion and sound"; Phase 10; livelier at the author's wish, 2026-12-02): a screen's
+ * heading slides in and its cards rise one after another, rows fade in, charts draw, cards lift, saved messages pop and glow, buttons
+ * press. Nothing loops (energy). All of it rests under Windows reduce motion or battery
+ * saver (data-calm, src/lib/stores/motion.svelte.ts) and in Emergency mode (below).
+ */
+@keyframes adj-rise {
+  from { opacity: 0; transform: translateY(1.1rem) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes adj-slide {
+  from { opacity: 0; transform: translateX(-1.2rem); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes adj-pop {
+  0% { opacity: 0; transform: scale(0.85); }
+  55% { opacity: 1; transform: scale(1.06); }
+  100% { transform: none; }
+}
+@keyframes adj-glow {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 55%, transparent); }
+  100% { box-shadow: 0 0 0 0.9rem transparent; }
+}
+@keyframes adj-draw {
+  from { clip-path: inset(0 100% 0 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+@keyframes adj-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* A screen arrives: the heading slides in, then its cards rise one after another. */
+main > h1 {
+  animation: adj-slide 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+main > .card,
+main > section.card,
+main > section {
+  animation: adj-rise 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+main > :nth-child(2) { animation-delay: 0.04s; }
+main > :nth-child(3) { animation-delay: 0.08s; }
+main > :nth-child(4) { animation-delay: 0.12s; }
+main > :nth-child(5) { animation-delay: 0.16s; }
+main > :nth-child(6) { animation-delay: 0.2s; }
+main > :nth-child(n + 7) { animation-delay: 0.24s; }
+/* Windows (dialogs) open with a short zoom. */
+dialog[open] {
+  animation: adj-pop 0.35s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+/* Table rows fade in. */
+tbody tr {
+  animation: adj-fade 0.4s ease-out both;
+}
+/* Saved and done messages pop and glow once. */
+.success,
+.cheer {
+  animation: adj-pop 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) both, adj-glow 0.8s ease-out 0.1s;
+  border-radius: 0.4rem;
+}
+.uplot,
+.chart svg {
+  animation: adj-draw 0.8s cubic-bezier(0.3, 0.7, 0.2, 1) both;
+}
+/* Cards lift a little under the pointer; buttons press. */
+.card {
+  transition: transform 0.18s ease-out, box-shadow 0.18s ease-out;
+}
+html:not([data-calm='on']):not([data-emergency='on']) .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.4rem 1.2rem color-mix(in srgb, var(--text) 12%, transparent);
+}
+button {
+  transition: transform 0.1s ease-out, background-color 0.15s, border-color 0.15s, box-shadow 0.15s;
+}
+html:not([data-calm='on']):not([data-emergency='on']) button.primary:hover:not(:disabled) {
+  box-shadow: 0 0 0 0.25rem color-mix(in srgb, var(--accent) 30%, transparent);
+}
+html:not([data-calm='on']):not([data-emergency='on']) button:active:not(:disabled) {
+  transform: translateY(1px) scale(0.96);
+}
+html[data-calm='on'] *,
+html[data-calm='on'] *::before,
+html[data-calm='on'] *::after {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}
+
+/* Emergency mode: dark only, and no motion at all (Phase 0 decision). */
+html[data-emergency='on'] *,
+html[data-emergency='on'] *::before,
+html[data-emergency='on'] *::after {
+  transition: none !important;
+  animation: none !important;
+  scroll-behavior: auto !important;
+}
+
+/*
+ * Narrow (split-screen) windows: a label-and-value list stops sitting side by
+ * side like a table. Each value goes under its title, in italics (batch A).
+ * !important because each screen sets its own grid in scoped styles.
+ */
+@media (max-width: 1024px) {
+  dl {
+    display: block !important;
+  }
+  dl dt {
+    font-weight: 700;
+    margin-top: 0.4rem;
+  }
+  dl dd {
+    margin: 0 0 0.2rem !important;
+    font-style: italic;
+  }
+}
+
+/* Fold-up sections (src/lib/sections.ts, 2026-12-03). Sections start open; in Emergency
+   mode every section shows and the Fold buttons step aside. */
+.card.has-fold {
+  position: relative;
+}
+.fold-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 0.85rem;
+  padding: 0.15rem 0.6rem;
+}
+.card.has-fold > h2 {
+  padding-right: 4.5rem;
+}
+html:not([data-emergency='on']) .card.folded > :not(h2):not(.fold-btn):not(.fold-head) {
+  display: none !important;
+}
+html:not([data-emergency='on']) .card.folded {
+  padding-bottom: 0.6rem;
+}
+html:not([data-emergency='on']) .card.folded > h2,
+html:not([data-emergency='on']) .card.folded > .fold-head {
+  margin-bottom: 0;
+}
+html[data-emergency='on'] .fold-btn {
+  display: none;
+}
+@media print {
+  .fold-btn,
+  .secbar {
+    display: none !important;
+  }
+  .card.folded > * {
+    display: revert !important;
+  }
+}
+/* A header row keeps its Fold button in line, at its end. */
+.fold-head > .fold-btn {
+  position: static;
+  margin-left: auto;
+  align-self: flex-start;
+}
+
+/* The Tutorial's tour pointing at one part of a screen (src/lib/tourParts.ts, author 2026-12-07). */
+.tour-spot {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 0.3rem;
+  scroll-margin-top: 16rem;
+}
+@media (forced-colors: active) {
+  .tour-spot {
+    outline-color: Highlight;
+  }
+}

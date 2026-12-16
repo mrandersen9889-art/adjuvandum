@@ -1,0 +1,952 @@
+{
+  "_about": "The Adjuvandum Longevity Standard (spec: Longevity scoring; batch F, author 2026-11-24). Each product is rated 1-5 on five dimensions and combined into one 0-100 score: each rating becomes 0, 25, 50, 75 or 100 (rating minus 1, times 25), times its weight, summed; a dimension that does not apply (a can of beans has no repairs) is left out and the other weights share its part. No recognized standard weights these five dimensions; the nearest precedents are France's repairability index (five criteria, 20% each), EN 45554 and ISO 15686. Weights here are the author's choice: dependency counts most, because in a long emergency the first thing to run out is what an item needs from outside. Food shelf life comes from USDA FoodKeeper (data/reference/foodkeeper.tsv); every other default is a reasoned ESTIMATE, marked so, and the household can change it. Matches are whole words or phrases, in any case.",
+  "weights": {
+    "dependency": 25,
+    "shelf": 20,
+    "service": 20,
+    "repair": 20,
+    "maintenance": 15
+  },
+  "dimensions": [
+    {
+      "key": "dependency",
+      "name": "Dependency",
+      "what": "What it needs to work.",
+      "levels": [
+        "Grid power or a network",
+        "A brand's own batteries, fuel or parts",
+        "Common supplies (AA batteries, propane, gasoline)",
+        "Renewable or widely found inputs (wood, sun, hand-charging)",
+        "Nothing but human effort"
+      ]
+    },
+    {
+      "key": "shelf",
+      "name": "Shelf life",
+      "what": "How long it keeps unused, in storage.",
+      "levels": [
+        "Under 6 months",
+        "6 to 12 months",
+        "1 to 3 years",
+        "3 to 10 years",
+        "Over 10 years, or indefinitely"
+      ]
+    },
+    {
+      "key": "service",
+      "name": "Service life",
+      "what": "How long it lasts in regular use.",
+      "levels": [
+        "Under 1 year",
+        "1 to 3 years",
+        "3 to 10 years",
+        "10 to 25 years",
+        "Over 25 years, or handed down"
+      ]
+    },
+    {
+      "key": "repair",
+      "name": "Repairability",
+      "what": "Whether it can be fixed when it breaks (after France's repairability index: documentation, disassembly, parts).",
+      "levels": [
+        "Sealed or throwaway",
+        "Only a specialist or the factory can fix it",
+        "Needs special tools or hard-to-find parts",
+        "Fixable at home with common tools and parts",
+        "Simple to mend with hand tools or materials at hand, or nothing to break"
+      ]
+    },
+    {
+      "key": "maintenance",
+      "name": "Maintenance",
+      "what": "The burden of keeping it working.",
+      "levels": [
+        "Frequent skilled service",
+        "Regular service with parts",
+        "Periodic simple care",
+        "Occasional cleaning",
+        "Essentially none"
+      ]
+    }
+  ],
+  "shelf_days": [
+    182,
+    365,
+    1095,
+    3650
+  ],
+  "service_years": [
+    1,
+    3,
+    10,
+    25
+  ],
+  "consumable_note": "A consumable (food, fuel, medicine, soap) is used up, not worn out: only its shelf life and what it depends on are rated.",
+  "defaults": {
+    "1": {
+      "_": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Canned": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Dry goods": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Ready-to-eat meals": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Beverages": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Baby food and formula": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Water": {
+        "shelf": 2,
+        "dependency": 5,
+        "consumable": true,
+        "note": "Ready.gov: replace water you bottle yourself every 6 months; store-bought water keeps to its date."
+      },
+      "Filters": {
+        "shelf": 5,
+        "service": 2,
+        "repair": 2,
+        "dependency": 5,
+        "maintenance": 3
+      }
+    },
+    "2": {
+      "_": {
+        "shelf": 3,
+        "dependency": 4,
+        "consumable": true
+      },
+      "Prescription medications": {
+        "shelf": 2,
+        "dependency": 3,
+        "consumable": true
+      },
+      "Over-the-counter medications": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Supplements": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Herbs and teas": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "First aid and trauma": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Medical equipment": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 3,
+        "maintenance": 3
+      },
+      "Dental": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Vision": {
+        "shelf": 5,
+        "service": 3,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 4
+      }
+    },
+    "3": {
+      "_": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 3,
+        "maintenance": 3
+      },
+      "Power": {
+        "shelf": 3,
+        "service": 3,
+        "repair": 2,
+        "dependency": 2,
+        "maintenance": 2
+      },
+      "Fuel": {
+        "shelf": 2,
+        "dependency": 3,
+        "consumable": true,
+        "note": "How long fuel keeps depends on the kind: gasoline goes stale in months, while propane in a sound cylinder does not. Each fuel's storage figure, with its source, is in Inventory › Stoves and fuel › The table."
+      },
+      "Firewood": {
+        "shelf": 5,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Heating and cooling": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 2,
+        "maintenance": 3
+      },
+      "Lighting": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 3,
+        "maintenance": 4
+      },
+      "Cooking": {
+        "shelf": 5,
+        "service": 4,
+        "repair": 3,
+        "dependency": 3,
+        "maintenance": 4
+      },
+      "Sanitation": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 4,
+        "maintenance": 3
+      }
+    },
+    "4": {
+      "_": {
+        "shelf": 5,
+        "service": 4,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Books and manuals": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Hand tools": {
+        "shelf": 5,
+        "service": 5,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Power tools": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 1,
+        "maintenance": 3
+      },
+      "Repair supplies": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Gardening and food production": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4
+      }
+    },
+    "5": {
+      "_": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 3,
+        "dependency": 4,
+        "maintenance": 3
+      },
+      "Firearms": {
+        "shelf": 5,
+        "service": 5,
+        "repair": 3,
+        "dependency": 3,
+        "maintenance": 3
+      },
+      "Ammunition": {
+        "shelf": 5,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Archery": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 3
+      },
+      "Knives and edged tools": {
+        "shelf": 5,
+        "service": 5,
+        "repair": 5,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Non-lethal defense": {
+        "shelf": 3,
+        "service": 2,
+        "repair": 1,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Home security": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 1,
+        "maintenance": 3
+      },
+      "Protective gear": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 5,
+        "maintenance": 4
+      }
+    },
+    "6": {
+      "_": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 3,
+        "maintenance": 4
+      },
+      "Two-way radios": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 3,
+        "maintenance": 4
+      },
+      "Receivers": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 2,
+        "dependency": 3,
+        "maintenance": 4
+      },
+      "Satellite communicators": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 1,
+        "dependency": 2,
+        "maintenance": 4
+      },
+      "Phones and chargers": {
+        "shelf": 4,
+        "service": 2,
+        "repair": 1,
+        "dependency": 1,
+        "maintenance": 4
+      },
+      "Signaling": {
+        "shelf": 5,
+        "service": 5,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Printed contact lists and maps": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4
+      }
+    },
+    "7": {
+      "_": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Diapers and wipes": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Clothing and outerwear": {
+        "shelf": 5,
+        "service": 2,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4,
+        "note": "Children outgrow clothing before it wears out."
+      },
+      "Shoes": {
+        "shelf": 5,
+        "service": 2,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Feeding gear": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 2,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Sleep and travel gear": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Hygiene and skin care": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Comfort items": {
+        "shelf": 5,
+        "service": 3,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 5
+      }
+    },
+    "8": {
+      "_": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Cleaning and disinfection": {
+        "shelf": 2,
+        "dependency": 5,
+        "consumable": true,
+        "note": "Household bleach loses strength within about a year; date it and rotate it."
+      },
+      "Paper goods": {
+        "shelf": 5,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Personal hygiene": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Laundry": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Kitchen consumables": {
+        "shelf": 4,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Adult clothing and footwear": {
+        "shelf": 5,
+        "service": 3,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Bedding and sleeping bags": {
+        "shelf": 5,
+        "service": 4,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 4
+      }
+    },
+    "9": {
+      "_": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Books": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Games": {
+        "shelf": 5,
+        "service": 4,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Sports and physical education": {
+        "shelf": 4,
+        "service": 3,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Music": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 3,
+        "dependency": 5,
+        "maintenance": 4
+      },
+      "Arts and crafts": {
+        "shelf": 3,
+        "dependency": 5,
+        "consumable": true
+      },
+      "Education": {
+        "shelf": 4,
+        "service": 4,
+        "repair": 4,
+        "dependency": 5,
+        "maintenance": 5
+      },
+      "Journals and writing": {
+        "shelf": 5,
+        "dependency": 5,
+        "consumable": true
+      }
+    }
+  },
+  "power_source": {
+    "None (manual)": 5,
+    "Solar": 4,
+    "Batteries": 3,
+    "Fuel": 3,
+    "Rechargeable": 2,
+    "Mains and battery": 2,
+    "Mains": 1
+  },
+  "materials": [
+    {
+      "match": [
+        "cast iron",
+        "cast-iron"
+      ],
+      "set": {
+        "service": 5,
+        "repair": 5,
+        "maintenance": 3
+      },
+      "why": "Cast iron lasts generations and can be stripped and re-seasoned."
+    },
+    {
+      "match": [
+        "carbon steel"
+      ],
+      "set": {
+        "service": 5,
+        "repair": 5,
+        "maintenance": 3
+      },
+      "why": "Carbon steel lasts generations with oil against rust."
+    },
+    {
+      "match": [
+        "stainless"
+      ],
+      "set": {
+        "service": 5,
+        "repair": 4
+      },
+      "why": "Stainless steel resists rust and wear."
+    },
+    {
+      "match": [
+        "nonstick",
+        "non-stick",
+        "teflon"
+      ],
+      "set": {
+        "service": 2,
+        "repair": 1
+      },
+      "why": "Nonstick coatings wear off in a few years and can't be renewed at home."
+    },
+    {
+      "match": [
+        "canvas",
+        "oilcloth",
+        "waxed cotton"
+      ],
+      "add": {
+        "service": 1,
+        "repair": 1
+      },
+      "why": "Canvas outlasts plastic sheeting and can be patched and re-waxed."
+    },
+    {
+      "match": [
+        "plastic tarp",
+        "poly tarp"
+      ],
+      "set": {
+        "service": 2,
+        "repair": 2
+      },
+      "why": "Plastic tarps tear and break down in sunlight."
+    },
+    {
+      "match": [
+        "hand crank",
+        "hand-crank",
+        "crank",
+        "wind-up",
+        "wind up"
+      ],
+      "set": {
+        "dependency": 4
+      },
+      "why": "Hand-cranked: it runs on effort."
+    },
+    {
+      "match": [
+        "solar"
+      ],
+      "set": {
+        "dependency": 4
+      },
+      "why": "Solar: it runs on sunlight."
+    },
+    {
+      "match": [
+        "manual",
+        "hand powered",
+        "hand-powered",
+        "non-electric"
+      ],
+      "set": {
+        "dependency": 5
+      },
+      "why": "Manual: it needs nothing but effort."
+    },
+    {
+      "match": [
+        "electric",
+        "plug-in",
+        "corded"
+      ],
+      "set": {
+        "dependency": 1
+      },
+      "why": "Electric: it needs the grid."
+    },
+    {
+      "match": [
+        "cordless",
+        "lithium",
+        "li-ion",
+        "rechargeable"
+      ],
+      "set": {
+        "dependency": 2
+      },
+      "why": "Its own rechargeable battery: when the battery fails, so does the tool."
+    },
+    {
+      "match": [
+        "led"
+      ],
+      "add": {
+        "service": 1
+      },
+      "why": "LEDs outlast bulbs many times over."
+    },
+    {
+      "match": [
+        "wool",
+        "merino"
+      ],
+      "add": {
+        "service": 1
+      },
+      "why": "Wool wears well and stays warm when wet."
+    },
+    {
+      "match": [
+        "fleece",
+        "polyester",
+        "nylon",
+        "synthetic"
+      ],
+      "add": {
+        "service": 0
+      },
+      "why": "Synthetics stay warm when wet."
+    },
+    {
+      "match": [
+        "cotton",
+        "denim",
+        "jeans"
+      ],
+      "add": {
+        "service": -1
+      },
+      "why": "Cotton holds water and chills when wet."
+    }
+  ],
+  "swaps": [
+    {
+      "match": [
+        "lighter",
+        "matches"
+      ],
+      "purpose": "Making fire",
+      "spectrum": [
+        "Butane lighter (high: fuel and a flint wheel)",
+        "Stormproof matches (middle: consumable, keep dry)",
+        "Ferro rod and striker (low: thousands of strikes, works wet)",
+        "Flint, steel and char cloth (lowest: the old way, for a lifetime)"
+      ]
+    },
+    {
+      "match": [
+        "flashlight",
+        "headlamp",
+        "lantern",
+        "torch"
+      ],
+      "purpose": "Light",
+      "spectrum": [
+        "Rechargeable LED lantern (high: needs power)",
+        "LED flashlight on AA batteries (middle: common batteries)",
+        "Hand-crank or solar LED light (low: runs on effort or sun)",
+        "Oil lamp or beeswax candles (lowest: fuel you can store or make)"
+      ]
+    },
+    {
+      "match": [
+        "nonstick",
+        "non-stick",
+        "teflon",
+        "frying pan",
+        "skillet"
+      ],
+      "purpose": "Cooking pan",
+      "spectrum": [
+        "Nonstick pan (high: a coating that wears off)",
+        "Stainless steel pan (middle: lasts decades)",
+        "Cast-iron or carbon-steel pan (low: lasts generations, re-season at home)"
+      ]
+    },
+    {
+      "match": [
+        "tarp"
+      ],
+      "purpose": "Shelter cover",
+      "spectrum": [
+        "Plastic tarp (high: cheap, tears in sun)",
+        "Ripstop nylon tarp (middle: light, can be patched)",
+        "Canvas or oilcloth tarp (low: heavy, patchable, lasts decades)"
+      ]
+    },
+    {
+      "match": [
+        "can opener"
+      ],
+      "purpose": "Opening cans",
+      "spectrum": [
+        "Electric can opener (high: needs the grid)",
+        "Manual gear can opener (middle)",
+        "P-38 or P-51 military opener, or a knife (low: nothing to break)"
+      ]
+    },
+    {
+      "match": [
+        "drill",
+        "driver"
+      ],
+      "purpose": "Boring holes",
+      "spectrum": [
+        "Cordless drill (high: its own battery)",
+        "Corded drill (middle: needs the grid)",
+        "Brace and bit, or hand drill (low: runs on effort)"
+      ]
+    },
+    {
+      "match": [
+        "chainsaw",
+        "chain saw"
+      ],
+      "purpose": "Cutting wood",
+      "spectrum": [
+        "Chainsaw (high: fuel, oil, chains, skill to service)",
+        "Bow saw (middle: blades are cheap and light)",
+        "Felling axe and crosscut saw (low: sharpen by hand for a lifetime)"
+      ]
+    },
+    {
+      "match": [
+        "stove",
+        "range",
+        "hot plate",
+        "cooktop"
+      ],
+      "purpose": "Cooking heat",
+      "spectrum": [
+        "Electric range or hot plate (high: needs the grid)",
+        "Propane or butane camp stove (middle: stored fuel)",
+        "Wood-burning or rocket stove (low: burns twigs and scrap)",
+        "Open fire with a grate (lowest)"
+      ]
+    },
+    {
+      "match": [
+        "water filter",
+        "filter pump",
+        "purifier"
+      ],
+      "purpose": "Safe water",
+      "spectrum": [
+        "Electric or UV purifier (high: needs power)",
+        "Pump or gravity filter (middle: cartridges wear out)",
+        "Bleach or tablets (low: cheap, keeps a year or more)",
+        "Boiling over a fire (lowest: needs only fuel and a pot)"
+      ]
+    },
+    {
+      "match": [
+        "phone",
+        "cell phone",
+        "smartphone"
+      ],
+      "purpose": "Reaching people",
+      "spectrum": [
+        "Cell phone (high: towers and power)",
+        "GMRS or ham radio (middle: batteries, no towers)",
+        "CB or FRS walkie-talkies (middle: short range)",
+        "Whistle, signal mirror and a set meeting point (low: nothing to fail)"
+      ]
+    },
+    {
+      "match": [
+        "gps",
+        "navigation"
+      ],
+      "purpose": "Finding the way",
+      "spectrum": [
+        "GPS unit or phone map (high: batteries and satellites)",
+        "Printed road atlas (middle)",
+        "Topographic map and baseplate compass (low: FM 21-26 in the Library)"
+      ]
+    },
+    {
+      "match": [
+        "electric blanket",
+        "space heater",
+        "heater"
+      ],
+      "purpose": "Keeping warm",
+      "spectrum": [
+        "Electric heater or blanket (high: needs the grid)",
+        "Propane or kerosene heater (middle: stored fuel, ventilation)",
+        "Wood stove (low: wood you can cut)",
+        "Wool blankets and layered clothing (lowest: nothing to run)"
+      ]
+    },
+    {
+      "match": [
+        "refrigerator",
+        "freezer",
+        "fridge"
+      ],
+      "purpose": "Keeping food",
+      "spectrum": [
+        "Refrigerator or freezer (high: needs constant power)",
+        "Cooler with ice (middle: days)",
+        "Root cellar, springhouse or ice house (low: earth and water keep it cool)",
+        "Canning, drying, salting and smoking (lowest: food keeps without cold)"
+      ]
+    },
+    {
+      "match": [
+        "generator"
+      ],
+      "purpose": "Power",
+      "spectrum": [
+        "Gas generator (high: fuel, oil, service)",
+        "Battery power station with solar panels (middle: battery wears out)",
+        "Hand-crank charger (low: small loads only)",
+        "Doing without: daylight hours, manual tools (lowest)"
+      ]
+    },
+    {
+      "match": [
+        "battery",
+        "batteries"
+      ],
+      "purpose": "Stored power",
+      "spectrum": [
+        "Single-use batteries (high: keep 5 to 10 years, then gone)",
+        "Rechargeable NiMH with a solar charger (middle: hundreds of cycles)",
+        "Devices that need no batteries (low: crank, wind-up, manual)"
+      ]
+    },
+    {
+      "match": [
+        "jacket",
+        "coat",
+        "shirt",
+        "pants",
+        "sweater",
+        "socks",
+        "sock",
+        "underwear",
+        "clothing",
+        "clothes"
+      ],
+      "purpose": "Staying warm and dry",
+      "spectrum": [
+        "Cotton (high risk: cold when wet)",
+        "Synthetic fleece and nylon (middle: warm when wet, can melt near fire)",
+        "Wool (low: warm when wet, slow to burn, mends with a needle)"
+      ]
+    },
+    {
+      "match": [
+        "sleeping bag",
+        "blanket",
+        "quilt"
+      ],
+      "purpose": "Sleeping warm",
+      "spectrum": [
+        "Down bag (high: warmest for its weight, useless when wet)",
+        "Synthetic bag (middle: warm when damp)",
+        "Wool blankets and a canvas bedroll (low: heavy, nearly indestructible)"
+      ]
+    }
+  ]
+}

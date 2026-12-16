@@ -1,0 +1,1455 @@
+{
+  "about": "Stove and fuel table (author, 2026-12-05). Every figure comes from a named source, read on the date given; a blank means no named source gave a figure. See src-tauri/src/inventory/stoves.rs.",
+  "sources": {
+    "eia_btu": {
+      "title": "British thermal units (Btu)",
+      "publisher": "U.S. Energy Information Administration",
+      "url": "https://www.eia.gov/energyexplained/units-and-calculators/british-thermal-units.php",
+      "read": "2026-12-05"
+    },
+    "etb_fossil": {
+      "title": "Fossil vs. Alternative Fuels - Energy Content",
+      "publisher": "Engineering ToolBox",
+      "url": "https://www.engineeringtoolbox.com/fossil-fuels-energy-content-d_1298.html",
+      "read": "2026-12-05"
+    },
+    "etb_hcv": {
+      "title": "Fuels - Higher and Lower Calorific Values",
+      "publisher": "Engineering ToolBox",
+      "url": "https://www.engineeringtoolbox.com/fuels-higher-calorific-values-d_169.html",
+      "read": "2026-12-05"
+    },
+    "etb_gas": {
+      "title": "Fuel Gases - Heating Values",
+      "publisher": "Engineering ToolBox",
+      "url": "https://www.engineeringtoolbox.com/heating-values-fuel-gases-d_823.html",
+      "read": "2026-12-05"
+    },
+    "fao_energy": {
+      "title": "Appendix IV, Comparison of energy values",
+      "publisher": "Food and Agriculture Organization of the United Nations",
+      "url": "https://www.fao.org/4/T0269E/t0269e0c.htm",
+      "read": "2026-12-05"
+    },
+    "psu_biomass": {
+      "title": "Characteristics of Biomass as a Heating Fuel (D. Ciolkosz, updated July 8, 2024)",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/characteristics-of-biomass-as-a-heating-fuel",
+      "read": "2026-12-05"
+    },
+    "psu_corn": {
+      "title": "Burning Shelled Corn",
+      "publisher": "Penn State Extension",
+      "url": "https://extension.psu.edu/burning-shelled-corn",
+      "read": "2026-12-05"
+    },
+    "msr_guide": {
+      "title": "A Guide to MSR Backpacking Stoves (August 19, 2024)",
+      "publisher": "Cascade Designs (MSR)",
+      "url": "https://cascadedesigns.com/blog/msr-backpacking-stoves-guide/",
+      "read": "2026-12-05"
+    },
+    "trangia_b25": {
+      "title": "Spirit burner B25",
+      "publisher": "Trangia",
+      "url": "https://trangia.se/en/shop/spirit-burner-b25/",
+      "read": "2026-12-05"
+    },
+    "esbit": {
+      "title": "Esbit Solid Fuel Tablets",
+      "publisher": "Esbit",
+      "url": "https://esbit.de/en/products/solid-fuel-tablets/",
+      "read": "2026-12-05"
+    },
+    "shen2017": {
+      "title": "Shen et al., Polycyclic Aromatic Hydrocarbons in Fine Particulate Matter Emitted from Burning Kerosene, Liquid Petroleum Gas, and Wood Fuels in Household Cookstoves, Energy & Fuels 31(3), 2017 (U.S. EPA laboratory, Water Boiling Test 4.2.2)",
+      "publisher": "American Chemical Society (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6145494",
+      "read": "2026-12-05"
+    },
+    "shen2018": {
+      "title": "Shen et al., Evaluating the Performance of Household Liquefied Petroleum Gas Cookstoves, Environmental Science & Technology 52(2), 2018 (U.S. EPA laboratory)",
+      "publisher": "American Chemical Society (PubMed Central)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7362386",
+      "read": "2026-12-05"
+    },
+    "cpsc_co": {
+      "title": "Carbon Monoxide Information Center",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center",
+      "read": "2026-12-05"
+    },
+    "cpsc_charcoal": {
+      "title": "Charcoal (Carbon Monoxide Information Center)",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Charcoal",
+      "read": "2026-12-05"
+    },
+    "cpsc_portable": {
+      "title": "Portable Heaters & Camping Equipment",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment",
+      "read": "2026-12-05"
+    },
+    "cpsc_fact": {
+      "title": "Carbon Monoxide Fact Sheet",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet",
+      "read": "2026-12-05"
+    },
+    "niosh_methanol": {
+      "title": "NIOSH Pocket Guide to Chemical Hazards: Methyl alcohol",
+      "publisher": "CDC, National Institute for Occupational Safety and Health",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0397.html",
+      "read": "2026-12-05"
+    },
+    "niosh_kerosene": {
+      "title": "NIOSH Pocket Guide to Chemical Hazards: Kerosene",
+      "publisher": "CDC, National Institute for Occupational Safety and Health",
+      "url": "https://www.cdc.gov/niosh/npg/npgd0366.html",
+      "read": "2026-12-05"
+    },
+    "energypedia_kerosene": {
+      "title": "Kerosene Stoves",
+      "publisher": "energypedia",
+      "url": "https://energypedia.info/wiki/Kerosene_Stoves",
+      "read": "2026-12-05"
+    },
+    "energypedia_dung": {
+      "title": "Cooking with Dung (citing Aprovecho Research Center, 2009)",
+      "publisher": "energypedia",
+      "url": "https://energypedia.info/wiki/Cooking_with_Dung",
+      "read": "2026-12-05"
+    },
+    "wiki_woodgas": {
+      "title": "Wood gas generator",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wood_gas_generator",
+      "read": "2026-12-05"
+    },
+    "nal_fireless": {
+      "title": "The Fireless Cooker (quoting USDA bulletins of 1917 and 1919 and USDA FSIS guidance)",
+      "publisher": "USDA National Agricultural Library",
+      "url": "https://www.nal.usda.gov/collections/stories/fireless-cooker",
+      "read": "2026-12-05"
+    },
+    "sci_intro": {
+      "title": "Intro to Solar Cooking",
+      "publisher": "Solar Cookers International",
+      "url": "https://www.solarcookers.org/intro-to-solar-cooking/",
+      "read": "2026-12-05"
+    },
+    "aaa_gas": {
+      "title": "Does Gasoline Go Bad? (M. Hill, August 30, 2024)",
+      "publisher": "AAA Club Alliance",
+      "url": "https://cluballiance.aaa.com/the-extra-mile/advice/car/how-to-keep-gas-from-going-bad",
+      "read": "2026-12-05"
+    },
+    "ferrellgas": {
+      "title": "Propane's shelf life makes it the envy of gasoline and diesel (November 8, 2022; a propane seller)",
+      "publisher": "Ferrellgas",
+      "url": "https://www.ferrellgas.com/tank-talk/blog-articles/propane-s-shelf-life-makes-it-the-envy-of-gasoline-and-diesel/",
+      "read": "2026-12-05"
+    },
+    "ready_power": {
+      "title": "Power Outages",
+      "publisher": "Ready.gov (FEMA)",
+      "url": "https://www.ready.gov/power-outages",
+      "read": "2026-12-05"
+    },
+    "mrheater_buddy": {
+      "title": "MH9BX Portable Buddy Heater (product page and specifications)",
+      "publisher": "Mr. Heater (Enerco Group)",
+      "url": "https://mrheater.com/portable-buddy-heater.html",
+      "read": "2026-12-07"
+    },
+    "kirkman_dietz80": {
+      "title": "Dietz #80 Blizzard Cold Blast Lantern",
+      "publisher": "W.T. Kirkman Lanterns (lanternnet.com), the Dietz importer",
+      "url": "https://lanternnet.com/product/dietz-80-blizzard-cold-blast-lantern/",
+      "read": "2026-12-07"
+    },
+    "cascade_fuel": {
+      "title": "Stoves 101: How Much Fuel Should I Carry?",
+      "publisher": "Cascade Designs (MSR)",
+      "url": "https://cascadedesigns.com/blog/stoves-101-how-much-fuel-should-i-carry/",
+      "read": "2026-12-07"
+    },
+    "rei_little_buddy": {
+      "title": "Mr. Heater Little Buddy Heater (product listing)",
+      "publisher": "REI",
+      "url": "https://www.rei.com/product/126250/mr-heater-little-buddy-heater",
+      "read": "2026-12-08"
+    },
+    "walmart_big_buddy": {
+      "title": "Mr. Heater Big Buddy Portable 4,000, 9,000 or 18,000 BTU Propane Heater MH18B (product listing)",
+      "publisher": "Walmart",
+      "url": "https://www.walmart.com/ip/Mr-Heater-Big-Buddy-Portable-4-000-9-000-or-18-000-BTU-Propane-Heater-MH18B/545036266",
+      "read": "2026-12-08"
+    },
+    "uhaul_buddy": {
+      "title": "Portable Buddy Heater MH9BX (product listing)",
+      "publisher": "U-Haul",
+      "url": "https://www.uhaul.com/MovingSupplies/Portable-Space-Heaters/Portable-Buddy-Heater-MH9BX/?Id=9608",
+      "read": "2026-12-08"
+    },
+    "walmart_kw24g": {
+      "title": "Duraheat World Marketing 23,000-BTU Convection Heat Indoor Kerosene Heater KW-24G (product listing)",
+      "publisher": "Walmart",
+      "url": "https://www.walmart.com/ip/Duraheat-World-Marketing-23-000-BTU-Convection-Heat-Indoor-Kerosene-Heater-KW-24G/1604697",
+      "read": "2026-12-08"
+    },
+    "coleman_classic": {
+      "title": "Classic Propane Stove (product page)",
+      "publisher": "Coleman",
+      "url": "https://www.coleman.com/stoves/camp-stoves/coleman-classic-propane-stove/SAP_2000020943.html",
+      "read": "2026-12-08"
+    },
+    "iwatani_35fw": {
+      "title": "Iwatani 35FW Portable 15,000 BTU Butane Stove with Case (product listing)",
+      "publisher": "Wasserstrom",
+      "url": "https://www.wasserstrom.com/public/restaurant-supplies-equipment/iwatani-35fw-portable-15-000btu-butane-stove-with-case-900459",
+      "read": "2026-12-08"
+    },
+    "coleman_northstar": {
+      "title": "Northstar 1500 Lumens 1-Mantle Propane Lantern (product page)",
+      "publisher": "Coleman",
+      "url": "https://www.coleman.com/camp-sports/lighting/lanterns/northstar-1500-lumens-1-mantle-propane-lantern/SP_1031263.html",
+      "read": "2026-12-08"
+    },
+    "fsis_altitude": {
+      "title": "High Altitude Cooking",
+      "publisher": "U.S. Department of Agriculture, Food Safety and Inspection Service",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/high-altitude-cooking",
+      "read": "2026-12-08"
+    },
+    "opentopodata": {
+      "title": "Open Topo Data: SRTM 90 m (NASA, public domain), ASTER 30 m where SRTM has no data (ASTER GDEM is a product of METI and NASA); read at each Census ZIP area center",
+      "publisher": "Open Topo Data (GPXZ)",
+      "url": "https://www.opentopodata.org/",
+      "read": "2026-12-08"
+    }
+  },
+  "meal": {
+    "liters_per_person": 1,
+    "text": "Multiply the number of people by the number of hot meals for the liters of water to boil; a meal that doesn’t need boiled water still counts as a liter, since the stove use time is about the same",
+    "source": "cascade_fuel"
+  },
+  "btu_definition": {
+    "text": "One Btu is the amount of heat needed to raise the temperature of one pound of water by 1° Fahrenheit (F).",
+    "source": "eia_btu"
+  },
+  "rows": [
+    {
+      "id": "propane",
+      "group": "standard",
+      "name": "Propane",
+      "fuel_type": "Propane",
+      "stoves": "Camp stoves on 1-lb cylinders, gas grills and ranges on 20-lb or larger tanks.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "91,452 Btu a gallon",
+          "source": "eia_btu"
+        },
+        {
+          "text": "50.2 MJ/kg gross, 46.3 MJ/kg net (21,597 Btu/lb gross)",
+          "source": "etb_fossil"
+        }
+      ],
+      "efficiency": [
+        {
+          "text": "LPG cookstoves 51% ± 6% (five household stoves, laboratory)",
+          "source": "shen2018"
+        },
+        {
+          "text": "LPG about 57% (60% propane, 40% butane)",
+          "source": "shen2017"
+        }
+      ],
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space. Never use gas ranges or ovens to heat the home.",
+        "source": "cpsc_fact"
+      },
+      "storage": {
+        "text": "A propane seller says propane never goes bad, and 10 to 30 years or more is no problem if the container and valve are in good shape.",
+        "source": "ferrellgas"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any flame indoors; install CO alarms on every level and outside sleeping areas.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 21597,
+          "per": "lb",
+          "text": "21,597 Btu a pound",
+          "source": "etb_fossil"
+        },
+        {
+          "btu": 91452,
+          "per": "gal",
+          "text": "91,452 Btu a gallon",
+          "source": "eia_btu"
+        }
+      ]
+    },
+    {
+      "id": "butane",
+      "group": "standard",
+      "name": "Butane (single-burner canister stoves)",
+      "fuel_type": "Butane",
+      "stoves": "Tabletop single-burner stoves on 8-oz butane canisters.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "49.2 MJ/kg gross, 45.3 MJ/kg net (103,220 Btu a gallon of liquid, gross)",
+          "source": "etb_fossil"
+        }
+      ],
+      "cold": {
+        "text": "Canister stoves don't perform well in extreme cold.",
+        "source": "msr_guide"
+      },
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide; never use while sleeping in tents, campers or vehicles.",
+          "source": "cpsc_portable"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 21152,
+          "per": "lb",
+          "text": "21,152 Btu a pound, worked out from 49.2 MJ/kg gross",
+          "source": "etb_fossil"
+        },
+        {
+          "btu": 103220,
+          "per": "gal",
+          "text": "103,220 Btu a gallon",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "isobutane",
+      "group": "standard",
+      "name": "Isobutane-propane canister (backpacking)",
+      "fuel_type": "Isobutane blend",
+      "stoves": "Backpacking canister stoves (MSR PocketRocket 2, Reactor, WindPro II).",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Isobutane 49.1 MJ/kg gross, 44.9 MJ/kg net",
+          "source": "etb_fossil"
+        }
+      ],
+      "boil": [
+        {
+          "text": "PocketRocket 2: 1 liter in 3.5 minutes; 2 liters boiled per oz of fuel",
+          "source": "msr_guide"
+        },
+        {
+          "text": "Reactor 1.7L: 1 liter in 3 minutes; 2.8 liters per oz",
+          "source": "msr_guide"
+        },
+        {
+          "text": "WindPro II: 1 liter in 3.6 minutes; 1.8 liters per oz",
+          "source": "msr_guide"
+        }
+      ],
+      "per_liter": {
+        "amount": 0.5,
+        "unit": "oz",
+        "text": "PocketRocket 2: 2 liters per oz",
+        "source": "msr_guide"
+      },
+      "cold": {
+        "text": "Canister stoves don't perform well in extreme cold. The WindPro can run with the canister turned over (liquid feed) for better cold-weather performance.",
+        "source": "msr_guide"
+      },
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Never put a windscreen around a stove whose burner sits on the canister: it can overheat the fuel.",
+          "source": "msr_guide"
+        },
+        {
+          "text": "Carbon monoxide risk is greater at high altitude.",
+          "source": "cpsc_portable"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 21109,
+          "per": "lb",
+          "text": "21,109 Btu a pound, worked out from 49.1 MJ/kg gross",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "white_gas",
+      "group": "standard",
+      "name": "White gas (liquid-fuel stoves)",
+      "fuel_type": "White gas",
+      "stoves": "Pump-and-bottle stoves (MSR WhisperLite, XGK-EX, DragonFly).",
+      "unit_family": "weight",
+      "boil": [
+        {
+          "text": "WhisperLite Universal: 1 liter in 3.5 minutes; 1.3 liters per oz",
+          "source": "msr_guide"
+        },
+        {
+          "text": "WhisperLite Classic: 3.9 minutes; 1.5 liters per oz",
+          "source": "msr_guide"
+        },
+        {
+          "text": "XGK-EX: 3.5 minutes; 1.5 liters per oz",
+          "source": "msr_guide"
+        }
+      ],
+      "per_liter": {
+        "amount": 0.77,
+        "unit": "oz",
+        "text": "WhisperLite Universal: 1.3 liters per oz",
+        "source": "msr_guide"
+      },
+      "cold": {
+        "text": "Liquid fuel stoves operate far better than canister stoves in extreme cold.",
+        "source": "msr_guide"
+      },
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide; never use while sleeping in tents, campers or vehicles.",
+          "source": "cpsc_portable"
+        }
+      ]
+    },
+    {
+      "id": "kerosene",
+      "group": "standard",
+      "name": "Kerosene",
+      "fuel_type": "Kerosene",
+      "stoves": "Wick stoves and pressurized stoves; multi-fuel backpacking stoves (MSR XGK-EX, DragonFly, WhisperLite International).",
+      "unit_family": "volume",
+      "energy": [
+        {
+          "text": "46.4 MJ/kg gross (131,675 Btu a gallon)",
+          "source": "etb_fossil"
+        }
+      ],
+      "efficiency": [
+        {
+          "text": "Wick stove about 42% (Butterfly 2668, 1-K kerosene)",
+          "source": "shen2017"
+        }
+      ],
+      "indoor": {
+        "text": "Use only water-clear 1-K grade kerosene in heaters, never gasoline. Never operate unvented fuel-burning appliances in a room where people are sleeping.",
+        "source": "cpsc_portable"
+      },
+      "hazards": [
+        {
+          "text": "A wick stove's tank can heat up in long use and explode. Spills, refilling while lit and knocking over a lit stove cause many fires.",
+          "source": "energypedia_kerosene"
+        },
+        {
+          "text": "Flash point 100 to 162 °F; harmful to breathe or swallow; swallowing can cause chemical pneumonia.",
+          "source": "niosh_kerosene"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 131675,
+          "per": "gal",
+          "text": "131,675 Btu a gallon",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "alcohol",
+      "group": "standard",
+      "name": "Alcohol: denatured alcohol or ethanol",
+      "fuel_type": "Alcohol",
+      "stoves": "Spirit burners (Trangia B25) and other alcohol stoves.",
+      "unit_family": "volume",
+      "energy": [
+        {
+          "text": "Ethanol 29.8 MJ/kg gross, 27.0 net (84,530 Btu a gallon gross)",
+          "source": "etb_fossil"
+        }
+      ],
+      "burner": {
+        "text": "Trangia B25: 1,150 W",
+        "source": "trangia_b25"
+      },
+      "fill": {
+        "amount": 100,
+        "unit": "ml",
+        "minutes": 25,
+        "text": "One 100 ml filling (at most 2/3 full) burns about 25 minutes",
+        "source": "trangia_b25"
+      },
+      "boil": [
+        {
+          "text": "Trangia B25: 1 liter in 10 minutes (varies with weather and fuel)",
+          "source": "trangia_b25"
+        }
+      ],
+      "cold": {
+        "text": "Below about +5 °C (41 °F) a winter attachment with a preheater helps.",
+        "source": "trangia_b25"
+      },
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Alcohol fuel only in a spirit burner: never gasoline or other petroleum fuels.",
+          "source": "trangia_b25"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 84530,
+          "per": "gal",
+          "text": "84,530 Btu a gallon",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "methanol",
+      "group": "lesser",
+      "name": "Methanol (for example the yellow bottle of gas-line antifreeze)",
+      "fuel_type": "Alcohol",
+      "stoves": "Burns in alcohol stoves.",
+      "unit_family": "volume",
+      "energy": [
+        {
+          "text": "23.0 MJ/kg higher, 19.9 lower (65,274 Btu a gallon higher)",
+          "source": "etb_hcv"
+        }
+      ],
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Poisonous: absorbed through the skin, breathed or swallowed; can damage the optic nerve (blindness). Flash point 52 °F.",
+          "source": "niosh_methanol"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 65274,
+          "per": "gal",
+          "text": "65,274 Btu a gallon",
+          "source": "etb_hcv"
+        }
+      ]
+    },
+    {
+      "id": "charcoal",
+      "group": "standard",
+      "name": "Charcoal (bought or made at home)",
+      "fuel_type": "Charcoal",
+      "stoves": "Grills, charcoal stoves and Dutch ovens.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "29.6 MJ/kg higher, 28.4 lower (12,726 Btu/lb higher)",
+          "source": "etb_hcv"
+        },
+        {
+          "text": "Wood charcoal 34.7 MJ/kg gross (14,918 Btu/lb)",
+          "source": "etb_fossil"
+        }
+      ],
+      "indoor": {
+        "text": "Never burn charcoal inside a home, garage, vehicle or tent; use charcoal grills outside only.",
+        "source": "cpsc_charcoal"
+      },
+      "hazards": [
+        {
+          "text": "People die every year from carbon monoxide when they burn charcoal in enclosed areas.",
+          "source": "cpsc_charcoal"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 12726,
+          "per": "lb",
+          "text": "12,726 Btu a pound",
+          "source": "etb_hcv"
+        }
+      ]
+    },
+    {
+      "id": "wood_rocket",
+      "group": "standard",
+      "name": "Wood: rocket stove (natural draft)",
+      "fuel_type": "Wood",
+      "stoves": "Rocket stoves burning sticks and split wood.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Seasoned (air-dried, 20% moisture) 15.5 MJ/kg; green (50% moisture) about 9.5 MJ/kg",
+          "source": "fao_energy"
+        },
+        {
+          "text": "1 cord = 20,000,000 Btu",
+          "source": "eia_btu"
+        }
+      ],
+      "efficiency": [
+        {
+          "text": "Natural-draft rocket stove 25% (red oak)",
+          "source": "shen2017"
+        }
+      ],
+      "indoor": {
+        "text": "Outdoors, or a stove installed and vented by the maker's instructions and local codes; have fuel-burning heating checked every year.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Wet wood gives far less heat: green wood is about half water.",
+          "source": "psu_biomass"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 6664,
+          "per": "lb",
+          "text": "6,664 Btu a pound, worked out from 15.5 MJ/kg (seasoned, 20% moisture)",
+          "source": "fao_energy"
+        }
+      ]
+    },
+    {
+      "id": "wood_fan",
+      "group": "lesser",
+      "name": "Wood: fan (forced-draft) stove",
+      "fuel_type": "Wood",
+      "stoves": "Stoves with a small fan blowing air into the fire (battery or thermoelectric).",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Seasoned wood 15.5 MJ/kg",
+          "source": "fao_energy"
+        }
+      ],
+      "efficiency": [
+        {
+          "text": "Forced-draft fan stove 31% (red oak)",
+          "source": "shen2017"
+        }
+      ],
+      "indoor": {
+        "text": "Outdoors, or a stove installed and vented by the maker's instructions and local codes.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any fire indoors.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 6664,
+          "per": "lb",
+          "text": "6,664 Btu a pound, worked out from 15.5 MJ/kg (seasoned)",
+          "source": "fao_energy"
+        }
+      ]
+    },
+    {
+      "id": "wood_gas",
+      "group": "homestead",
+      "name": "Wood gas from a homemade gasifier",
+      "fuel_type": "Wood",
+      "stoves": "Gasifier stoves and wood gas generators.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Producer gas 5.0 MJ per cubic meter",
+          "source": "fao_energy"
+        }
+      ],
+      "indoor": {
+        "text": "Proven designs are used outdoors or in a partly enclosed space.",
+        "source": "wiki_woodgas"
+      },
+      "hazards": [
+        {
+          "text": "Wood gas is largely carbon monoxide: poisonous even in small to moderate amounts; never compress it more than 1 bar (15 psi) above the air around it.",
+          "source": "wiki_woodgas"
+        }
+      ]
+    },
+    {
+      "id": "pellets",
+      "group": "homestead",
+      "name": "Wood pellets",
+      "fuel_type": "Wood pellets",
+      "stoves": "Pellet stoves and pellet-burning camp stoves.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "16.75 MJ/kg gross at 10% moisture",
+          "source": "fao_energy"
+        }
+      ],
+      "bulk": {
+        "text": "About 600 kg a cubic meter, loose",
+        "source": "psu_biomass"
+      },
+      "indoor": {
+        "text": "Only in a pellet appliance installed and vented by the maker's instructions and local codes.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Very dry fuel makes dust that fouls equipment and can be an explosion hazard.",
+          "source": "psu_biomass"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 7201,
+          "per": "lb",
+          "text": "7,201 Btu a pound, worked out from 16.75 MJ/kg gross at 10% moisture",
+          "source": "fao_energy"
+        }
+      ]
+    },
+    {
+      "id": "corn",
+      "group": "homestead",
+      "name": "Shelled corn",
+      "fuel_type": "Corn",
+      "stoves": "Corn and multi-fuel pellet stoves and boilers.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "6,970 Btu/lb (higher value) at 15.5% moisture; a 56-lb bushel at that moisture. About 90 Btu/lb less for each point of moisture above 15.5%.",
+          "source": "psu_corn"
+        }
+      ],
+      "indoor": {
+        "text": "Only in an appliance made for corn, installed and vented by the maker's instructions; some need corn as dry as 13%.",
+        "source": "psu_corn"
+      },
+      "storage": {
+        "text": "Damp corn molds; plan for ash disposal and a reliable supplier before buying a corn stove.",
+        "source": "psu_corn"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any fuel-burning appliance; CO alarms on every level.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 6970,
+          "per": "lb",
+          "text": "6,970 Btu a pound",
+          "source": "psu_corn"
+        }
+      ]
+    },
+    {
+      "id": "biomass",
+      "group": "homestead",
+      "name": "Crop residue: corn stover, straw",
+      "fuel_type": "Other",
+      "stoves": "Open fires and biomass stoves.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Corn stover (dry) 17.4 MJ/kg gross, 16.4 net",
+          "source": "etb_fossil"
+        }
+      ],
+      "bulk": {
+        "text": "Chopped straw about 60 kg a cubic meter; corn stover 5.6% ash",
+        "source": "psu_biomass"
+      },
+      "indoor": {
+        "text": "Outdoors, or a stove vented by the maker's instructions and local codes.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Much more ash than wood; silica, potassium and chlorine cause slag and fouling.",
+          "source": "psu_biomass"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 7481,
+          "per": "lb",
+          "text": "7,481 Btu a pound, worked out from 17.4 MJ/kg gross (dry corn stover)",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "paper",
+      "group": "homestead",
+      "name": "Paper and cardboard briquettes",
+      "fuel_type": "Other",
+      "stoves": "Open fires, rocket and biomass stoves.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Newsprint 18.6 MJ/kg gross",
+          "source": "etb_fossil"
+        }
+      ],
+      "bulk": {
+        "text": "Biomass briquettes about 600 kg a cubic meter",
+        "source": "psu_biomass"
+      },
+      "indoor": {
+        "text": "Outdoors, or a stove vented by the maker's instructions and local codes.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any fire indoors.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 7997,
+          "per": "lb",
+          "text": "7,997 Btu a pound, worked out from 18.6 MJ/kg gross (newsprint)",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "dung",
+      "group": "homestead",
+      "name": "Dried dung",
+      "fuel_type": "Other",
+      "stoves": "Dung cakes or balls on open fires and biomass stoves.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Cow dung 10 to 18 MJ/kg; no consistent data; less than wood",
+          "source": "energypedia_dung"
+        }
+      ],
+      "indoor": {
+        "text": "Outdoors, or a stove vented by the maker's instructions and local codes.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Burning dung gives off far more dioxins and chlorophenols than wood, which harm health; it leaves much ash. Dry it fully first.",
+          "source": "energypedia_dung"
+        }
+      ]
+    },
+    {
+      "id": "peat",
+      "group": "homestead",
+      "name": "Peat",
+      "fuel_type": "Other",
+      "unit_family": "weight",
+      "stoves": "Open fires and solid-fuel stoves.",
+      "energy": [
+        {
+          "text": "17.0 MJ/kg (7,309 Btu/lb)",
+          "source": "etb_hcv"
+        }
+      ],
+      "indoor": {
+        "text": "Only in a solid-fuel stove vented by the maker's instructions and local codes.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any fire indoors.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 7309,
+          "per": "lb",
+          "text": "7,309 Btu a pound",
+          "source": "etb_hcv"
+        }
+      ]
+    },
+    {
+      "id": "coal",
+      "group": "homestead",
+      "name": "Coal and anthracite",
+      "fuel_type": "Coal",
+      "stoves": "Coal stoves and multi-fuel solid-fuel stoves.",
+      "unit_family": "weight",
+      "energy": [
+        {
+          "text": "Anthracite 34.6 MJ/kg gross; bituminous 27.3 gross",
+          "source": "etb_fossil"
+        },
+        {
+          "text": "Lignite 14.0 MJ/kg",
+          "source": "etb_hcv"
+        },
+        {
+          "text": "Anthracite 31.4, lignite 26.7 MJ/kg (moisture-free)",
+          "source": "fao_energy"
+        }
+      ],
+      "bulk": {
+        "text": "Coal about 12% ash",
+        "source": "psu_biomass"
+      },
+      "indoor": {
+        "text": "Never operate unvented fuel-burning appliances in a room where people are sleeping; only in a stove installed and vented by the maker's instructions.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide; have fuel-burning heating inspected every year.",
+          "source": "cpsc_co"
+        }
+      ]
+    },
+    {
+      "id": "gasoline",
+      "group": "homestead",
+      "name": "Gasoline (multi-fuel stoves)",
+      "fuel_type": "Gasoline",
+      "stoves": "Multi-fuel stoves that list unleaded auto gas (MSR WhisperLite International, XGK-EX, DragonFly).",
+      "unit_family": "volume",
+      "energy": [
+        {
+          "text": "120,214 Btu a gallon",
+          "source": "eia_btu"
+        },
+        {
+          "text": "46.5 MJ/kg gross, 43.4 net",
+          "source": "etb_fossil"
+        }
+      ],
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent. Never put gasoline in a kerosene heater.",
+        "source": "cpsc_portable"
+      },
+      "storage": {
+        "text": "Gasoline lasts three to six months; ethanol blends one to three months. A stabilizer extends it but not forever. Keep it in an approved 3- to 5-gallon can, cool and dark.",
+        "source": "aaa_gas"
+      },
+      "hazards": [
+        {
+          "text": "Fuel and generators are used outdoors, at least 20 feet from windows, doors and attached garages; fuel spilled on a hot engine can ignite.",
+          "source": "ready_power"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 120214,
+          "per": "gal",
+          "text": "120,214 Btu a gallon",
+          "source": "eia_btu"
+        }
+      ]
+    },
+    {
+      "id": "diesel",
+      "group": "homestead",
+      "name": "Diesel (multi-fuel stoves)",
+      "fuel_type": "Diesel",
+      "stoves": "Multi-fuel stoves that list diesel (MSR XGK-EX, DragonFly).",
+      "unit_family": "volume",
+      "energy": [
+        {
+          "text": "137,381 Btu a gallon",
+          "source": "eia_btu"
+        },
+        {
+          "text": "45.8 MJ/kg gross, 42.8 net",
+          "source": "etb_fossil"
+        }
+      ],
+      "indoor": {
+        "text": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent.",
+        "source": "cpsc_fact"
+      },
+      "storage": {
+        "text": "Diesel can last up to a year.",
+        "source": "aaa_gas"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any flame indoors.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 137381,
+          "per": "gal",
+          "text": "137,381 Btu a gallon",
+          "source": "eia_btu"
+        }
+      ]
+    },
+    {
+      "id": "biodiesel",
+      "group": "homestead",
+      "name": "Biodiesel",
+      "fuel_type": "Biodiesel",
+      "unit_family": "volume",
+      "stoves": "Diesel-burning appliances that allow it (check the maker).",
+      "energy": [
+        {
+          "text": "40.2 MJ/kg gross, 37.5 net (127,960 Btu a gallon gross)",
+          "source": "etb_fossil"
+        }
+      ],
+      "indoor": {
+        "text": "Never operate unvented fuel-burning appliances in a room where people are sleeping.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any flame indoors.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 127960,
+          "per": "gal",
+          "text": "127,960 Btu a gallon",
+          "source": "etb_fossil"
+        }
+      ]
+    },
+    {
+      "id": "heating_oil",
+      "group": "homestead",
+      "name": "Heating oil",
+      "fuel_type": "Heating oil",
+      "unit_family": "volume",
+      "stoves": "Oil furnaces and boilers; no cooking-stove figure from a named source.",
+      "energy": [
+        {
+          "text": "138,500 Btu a gallon",
+          "source": "eia_btu"
+        }
+      ],
+      "indoor": {
+        "text": "Only in an appliance installed and vented by the maker's instructions; inspected every year.",
+        "source": "cpsc_co"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide; CO alarms on every level and outside sleeping areas.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 138500,
+          "per": "gal",
+          "text": "138,500 Btu a gallon",
+          "source": "eia_btu"
+        }
+      ]
+    },
+    {
+      "id": "veg_oil",
+      "group": "homestead",
+      "name": "Vegetable oil and used cooking oil",
+      "fuel_type": "Vegetable oil",
+      "unit_family": "volume",
+      "stoves": "Oil lamps and wick or drip burners made for it.",
+      "energy": [
+        {
+          "text": "Vegetable oils 40.5 MJ/kg higher, 37.8 lower",
+          "source": "etb_hcv"
+        }
+      ],
+      "indoor": {
+        "text": "Never operate unvented fuel-burning appliances in a room where people are sleeping.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any flame indoors.",
+          "source": "cpsc_co"
+        }
+      ]
+    },
+    {
+      "id": "wax",
+      "group": "homestead",
+      "name": "Wax: paraffin, beeswax or tallow (candle and can stoves)",
+      "fuel_type": "Other",
+      "unit_family": "weight",
+      "stoves": "Candles and wax-and-cardboard can stoves for warming food.",
+      "energy": [
+        {
+          "text": "Paraffin wax 46.0 MJ/kg higher, 41.5 lower; no figure from a named source for beeswax or tallow",
+          "source": "etb_hcv"
+        }
+      ],
+      "indoor": {
+        "text": "Never operate unvented fuel-burning appliances in a room where people are sleeping.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any flame indoors.",
+          "source": "cpsc_co"
+        }
+      ],
+      "heat": [
+        {
+          "btu": 19776,
+          "per": "lb",
+          "text": "19,776 Btu a pound, worked out from 46 MJ/kg higher (paraffin)",
+          "source": "etb_hcv"
+        }
+      ]
+    },
+    {
+      "id": "tablets",
+      "group": "lesser",
+      "name": "Solid fuel tablets (hexamine)",
+      "fuel_type": "Solid fuel tablets",
+      "stoves": "Folding pocket stoves (Esbit) and other tablet stoves.",
+      "unit_family": "weight",
+      "fill": {
+        "amount": 14,
+        "unit": "g",
+        "minutes": 12,
+        "text": "Tablets of 4, 5, 14 and 27 g burn about 5, 7, 12 and 15 minutes",
+        "source": "esbit"
+      },
+      "indoor": {
+        "text": "Do not use inside a tent or similar: outdoors only. Never leave it burning unattended.",
+        "source": "esbit"
+      },
+      "hazards": [
+        {
+          "text": "Flammable solid; may cause an allergic skin reaction; keep out of reach of children.",
+          "source": "esbit"
+        }
+      ]
+    },
+    {
+      "id": "biogas",
+      "group": "lesser",
+      "name": "Biogas (digester gas)",
+      "fuel_type": "Biogas",
+      "stoves": "Gas burners made or adjusted for biogas.",
+      "unit_family": "volume",
+      "energy": [
+        {
+          "text": "690 Btu a cubic foot gross, 621 net",
+          "source": "etb_gas"
+        }
+      ],
+      "indoor": {
+        "text": "Never operate unvented fuel-burning appliances in a room where people are sleeping.",
+        "source": "cpsc_fact"
+      },
+      "hazards": [
+        {
+          "text": "Carbon monoxide from any flame indoors.",
+          "source": "cpsc_co"
+        }
+      ]
+    },
+    {
+      "id": "solar",
+      "group": "lesser",
+      "name": "Sun: solar cookers (no fuel)",
+      "fuel_type": null,
+      "stoves": "Box cookers (insulated, with a clear lid), panel cookers (reflectors onto a pot in a heat trap), parabolic cookers (curved mirrors; cooking temperatures similar to a stovetop burner).",
+      "unit_family": null,
+      "indoor": {
+        "text": "No flame and no fumes; needs direct sun.",
+        "source": "sci_intro"
+      },
+      "hazards": [
+        {
+          "text": "A parabolic cooker's focus is intensely hot.",
+          "source": "sci_intro"
+        }
+      ]
+    },
+    {
+      "id": "haybox",
+      "group": "lesser",
+      "name": "Retained-heat cooker (hay box, fireless cooker)",
+      "fuel_type": null,
+      "stoves": "An insulated box: bring the food to a boil on any stove, then leave it in the box to finish cooking.",
+      "unit_family": null,
+      "boil": [
+        {
+          "text": "Leave food undisturbed at least six or eight hours. A 6-quart kettle of boiling water measured 172 °F after 4 hours and 155 °F after 8 hours. It saves fuel, most on long, slow dishes such as stews.",
+          "source": "nal_fireless"
+        }
+      ],
+      "indoor": {
+        "text": "No flame in the box itself.",
+        "source": "nal_fireless"
+      },
+      "hazards": [
+        {
+          "text": "Hot food should be held at 140 °F or warmer; raw beef, pork, lamb and veal must reach 145 °F and poultry 165 °F.",
+          "source": "nal_fireless"
+        }
+      ]
+    }
+  ],
+  "devices": [
+    {
+      "id": "mrheater_buddy",
+      "use": "heat",
+      "name": "Indoor-safe portable propane heater (Mr. Heater Portable Buddy)",
+      "row": "propane",
+      "settings": [
+        {
+          "name": "Low",
+          "btu_per_hour": 4000,
+          "fuel_per_hour": {
+            "amount": 0.044,
+            "unit": "gal"
+          }
+        },
+        {
+          "name": "High",
+          "btu_per_hour": 9000,
+          "fuel_per_hour": {
+            "amount": 0.099,
+            "unit": "gal"
+          }
+        }
+      ],
+      "said": [
+        {
+          "text": "4,000 or 9,000 Btu per hour; at 4,000 Btu 0.044 gal an hour, at 9,000 Btu 0.099 gal an hour",
+          "source": "mrheater_buddy"
+        },
+        {
+          "text": "Run time on a 1-lb cylinder: 3 hours at 9,000 Btu, 6 hours at 4,000 Btu",
+          "source": "mrheater_buddy"
+        },
+        {
+          "text": "Heating area 225 sq ft",
+          "source": "mrheater_buddy"
+        }
+      ],
+      "indoor": {
+        "text": "Sold as indoor safe, with an oxygen depletion sensor and a tip-over shut-off",
+        "source": "mrheater_buddy"
+      },
+      "altitude": {
+        "text": "Not designed for use above an altitude of 7,000 ft",
+        "source": "uhaul_buddy"
+      },
+      "max_feet": 7000
+    },
+    {
+      "id": "dietz_80",
+      "use": "light",
+      "name": "Kerosene hurricane lantern (Dietz #80 Blizzard)",
+      "row": "kerosene",
+      "fill": {
+        "amount": 31,
+        "unit": "fl oz",
+        "hours": 27,
+        "text": "31 oz. fount capacity, 27 hour burning time",
+        "source": "kirkman_dietz80"
+      },
+      "said": [
+        {
+          "text": "Approximate thermal output 1,400 Btu per hour",
+          "source": "kirkman_dietz80"
+        }
+      ]
+    },
+    {
+      "id": "mrheater_little_buddy",
+      "use": "heat",
+      "name": "Small indoor-safe propane heater (Mr. Heater Little Buddy)",
+      "row": "propane",
+      "settings": [
+        {
+          "name": "One setting",
+          "btu_per_hour": 3800,
+          "fuel_per_hour": null
+        }
+      ],
+      "said": [
+        {
+          "text": "3,800 Btu; runs up to 5.6 hours on a 1-lb cylinder",
+          "source": "rei_little_buddy"
+        }
+      ]
+    },
+    {
+      "id": "mrheater_big_buddy",
+      "use": "heat",
+      "name": "Large indoor-safe propane heater (Mr. Heater Big Buddy)",
+      "row": "propane",
+      "settings": [
+        {
+          "name": "Low",
+          "btu_per_hour": 4000,
+          "fuel_per_hour": null
+        },
+        {
+          "name": "Medium",
+          "btu_per_hour": 9000,
+          "fuel_per_hour": null
+        },
+        {
+          "name": "High",
+          "btu_per_hour": 18000,
+          "fuel_per_hour": null
+        }
+      ],
+      "said": [
+        {
+          "text": "4,000, 9,000 or 18,000 Btu",
+          "source": "walmart_big_buddy"
+        }
+      ]
+    },
+    {
+      "id": "kerosene_convection",
+      "use": "heat",
+      "name": "Kerosene convection heater, 23,000 Btu (DuraHeat KW-24G and similar)",
+      "row": "kerosene",
+      "settings": [
+        {
+          "name": "Full",
+          "btu_per_hour": 23000,
+          "fuel_per_hour": null
+        }
+      ],
+      "said": [
+        {
+          "text": "23,000 Btu; up to 12 continuous hours on one filling",
+          "source": "walmart_kw24g"
+        }
+      ]
+    },
+    {
+      "id": "coleman_northstar",
+      "use": "light",
+      "name": "Propane lantern (Coleman Northstar, 1,500 lumens)",
+      "row": "propane",
+      "settings": [
+        {
+          "name": "High",
+          "btu_per_hour": null,
+          "fuel_per_hour": {
+            "amount": 3.81,
+            "unit": "oz"
+          }
+        },
+        {
+          "name": "Low",
+          "btu_per_hour": null,
+          "fuel_per_hour": {
+            "amount": 1.77,
+            "unit": "oz"
+          }
+        }
+      ],
+      "said": [
+        {
+          "text": "Runs up to 4.3 hours on high and 9.25 hours on low on a 16.4-oz cylinder (16.4 oz ÷ 4.3 h = 3.81 oz an hour; ÷ 9.25 h = 1.77 oz an hour)",
+          "source": "coleman_northstar"
+        }
+      ]
+    },
+    {
+      "id": "coleman_classic",
+      "use": "cook",
+      "name": "Two-burner propane camp stove (Coleman Classic)",
+      "row": "propane",
+      "settings": [
+        {
+          "name": "Both burners on high",
+          "btu_per_hour": 20000,
+          "fuel_per_hour": {
+            "amount": 16.4,
+            "unit": "oz"
+          }
+        }
+      ],
+      "said": [
+        {
+          "text": "20,000 Btu in all; up to 1 hour with both burners on high on one 16.4-oz cylinder",
+          "source": "coleman_classic"
+        }
+      ]
+    },
+    {
+      "id": "iwatani_35fw",
+      "use": "cook",
+      "name": "One-burner butane stove (Iwatani 35FW)",
+      "row": "butane",
+      "settings": [
+        {
+          "name": "Full",
+          "btu_per_hour": 15000,
+          "fuel_per_hour": null
+        }
+      ],
+      "said": [
+        {
+          "text": "15,000 Btu an hour; 55 minutes at full power",
+          "source": "iwatani_35fw"
+        }
+      ]
+    }
+  ],
+  "altitude": {
+    "boil": {
+      "text": "With each 500-foot increase in elevation, the boiling point of water is lowered by just under 1 °F; at sea level water boils at 212 °F; cooking time must be increased, and turning up the heat will not help",
+      "source": "fsis_altitude"
+    },
+    "high_feet": 3000,
+    "elevation": {
+      "text": "Elevation of each ZIP area center",
+      "source": "opentopodata"
+    }
+  }
+}

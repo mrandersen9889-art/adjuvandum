@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adjuvandum flow audit</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --surface: #ffffff; --text: #1d1d1b; --muted: #5d5a52; --line: #d9d4c7;
+    --accent: #8a3b12; --fix: #1f6f43; --leave: #5d5a52; --discuss: #8a5a00;
+    --red: #a32020; --chip: #efe9dc; --new: #e3f1e6; --gone: #f6e0dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17171a; --surface: #222226; --text: #ecebe6; --muted: #aaa69b; --line: #3a3a40;
+      --accent: #e39a6b; --fix: #6cc690; --leave: #aaa69b; --discuss: #e3b55c;
+      --red: #ef8a8a; --chip: #2d2c30; --new: #1f3527; --gone: #3d2523;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17171a; --surface: #222226; --text: #ecebe6; --muted: #aaa69b; --line: #3a3a40;
+    --accent: #e39a6b; --fix: #6cc690; --leave: #aaa69b; --discuss: #e3b55c;
+    --red: #ef8a8a; --chip: #2d2c30; --new: #1f3527; --gone: #3d2523;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 60rem; margin: 0 auto; padding: 2rem 16px 6rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: .01em; }
+  h2 { font-size: 1.35rem; margin: 2.5rem 0 .5rem; padding-bottom: .3rem; border-bottom: 2px solid var(--accent); }
+  .lede { color: var(--muted); margin: 0 0 1rem; }
+  .how { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem 1.25rem; }
+  .how p { margin: .4rem 0; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--line); border-radius: .5rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+  .card.fix { border-left-color: var(--fix); } .card.leave { border-left-color: var(--leave); } .card.discuss { border-left-color: var(--discuss); }
+  .card h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+  .tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: .05rem .5rem; border-radius: 1rem; background: var(--chip); color: var(--muted); margin-right: .35rem; vertical-align: middle; }
+  .tag.r { color: var(--accent); } .tag.d { color: var(--red); }
+  .card p { margin: .4rem 0; }
+  .label { font-weight: 700; }
+  code { font-size: .85em; background: var(--chip); padding: .05rem .3rem; border-radius: .25rem; word-break: break-word; }
+  fieldset { border: 0; padding: 0; margin: .75rem 0 .4rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+  legend { font-weight: 700; margin-bottom: .3rem; padding: 0; }
+  fieldset label { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--line); border-radius: .4rem; padding: .3rem .75rem; cursor: pointer; }
+  fieldset label:has(input:checked) { border-color: var(--text); font-weight: 700; }
+  textarea { width: 100%; min-height: 3.2rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: .4rem; padding: .5rem; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .pics { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: .75rem 0; }
+  @media (max-width: 640px) { .pics { grid-template-columns: 1fr; } }
+  .pic { border: 1px solid var(--line); border-radius: .4rem; padding: .6rem .75rem; background: var(--bg); font-size: .92rem; }
+  .pic .cap { font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: .3rem; }
+  .pic ul { list-style: none; margin: 0; padding: 0; }
+  .pic li { padding: .12rem .4rem; border-radius: .25rem; }
+  .pic li.in { margin-left: 1.1rem; }
+  .pic li.in2 { margin-left: 2.2rem; }
+  .pic li.gone { background: var(--gone); text-decoration: line-through; }
+  .pic li.new { background: var(--new); font-weight: 700; }
+  .pic .h { color: var(--muted); font-size: .8rem; margin-top: .3rem; }
+  .bar { position: sticky; bottom: 0; background: var(--surface); border-top: 1px solid var(--line); padding: .75rem 16px; display: flex; gap: .75rem; align-items: center; justify-content: center; flex-wrap: wrap; }
+  button { font: inherit; font-weight: 700; padding: .5rem 1.1rem; border-radius: .4rem; border: 1px solid var(--text); background: var(--text); color: var(--bg); cursor: pointer; }
+  button.ghost { background: transparent; color: var(--text); }
+  #status { color: var(--muted); font-size: .9rem; }
+  .agreed li { margin: .3rem 0; }
+  .ok { color: var(--fix); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Adjuvandum: flow and redundancy audit</h1>
+  <p class="lede">11 December 2026 · for the author · main user: the adult who keeps the stock · everyday flow first, then the supreme path Parameters › Assessment › Planning</p>
+
+  <div class="how">
+    <p><span class="label">How to answer.</span> For each finding, choose <b>Fix</b> (do what is proposed), <b>Leave</b> (keep it as it is) or <b>Discuss</b> (talk first), and add a note if you like. Then press <b>Save my answers</b> at the bottom. It saves a file named <code>audit-answers-2026-12-11.md</code>; put it in the app's <code>docs</code> folder and tell me, and I will read it and act on it.</p>
+    <p><span class="label">Pictures.</span> Wherever a finding would move, merge or remove a screen or a choice, it shows <b>Now</b> and <b>Proposed</b> side by side. <span style="background:var(--gone);text-decoration:line-through;padding:0 .3rem">Struck through</span> means it goes; <span style="background:var(--new);font-weight:700;padding:0 .3rem">green</span> means it is new or where it moved to.</p>
+    <p><span class="label">How I found these.</span> I read the code: where stock goes up and down, which screens link to which, and which screens show the same figures. I did not click through the running app again this time. Nothing has been changed; this page only proposes.</p>
+    <p><span class="label">Kinds.</span> <span class="tag r">Redundancy</span> the same job in more than one place. <span class="tag d">Disconnect</span> a part that does not reach the parts it affects, or a dead end.</p>
+  </div>
+
+  <h2>Already agreed (step 3, not asked again)</h2>
+  <ul class="agreed">
+    <li>Fuel &amp; Heating becomes its own Inventory sub-menu (like Kits and Shopping trip): fuel, burners (In use / Stored), safety. One line per fuel, naming its assumptions. Today fuel shows in four places (Fuel &amp; Heating, Readiness › Cooking, heating and lighting fuel, the Meals cooking-fuel line, the Hunker-Down Test heat line); after step 3 the figures come from that one place.</li>
+    <li>Cooking fuel = minutes a day × the burner's rate; no per-plate line in Meals.</li>
+    <li>Taking stock asks which place, for every item (default: where it was added).</li>
+    <li>Food goes down only by Meals, Giving, Spoiled, Lost, Stolen, Pet food, Traded at the Table, Snack, Count correction. Non-food keeps Used.</li>
+  </ul>
+
+  <form id="audit">
+  <h2>1. Everyday flow: adding, taking and eating</h2>
+
+  <div class="card" data-id="E1">
+    <h3><span class="tag d">Disconnect</span>Food can still leave stock in two ways the agreed rule does not allow</h3>
+    <p>Besides Meals, food can go down through (a) Inventory's Take dialog with the reason <b>Used</b> (<code>StockDialog.svelte</code>), and (b) a <b>Task</b> whose lines use food: running it posts the food as "used" (<code>rhythm/tasks.rs</code>). Tasks even has a kind called "meal or recipe", so a meal can be eaten in two places, Tasks and Meals, and only Meals knows who ate it.</p>
+    <p><span class="label">Proposal:</span> for food, Take offers only the agreed reasons. Tasks loses the "meal or recipe" kind; existing meal tasks become saved meals in Meals; a Task line that names a food points to Meals instead of taking it.</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Now: Tasks › New task › Kind</div><ul><li class="gone">Meal or recipe</li><li>Maintenance</li><li>Project</li><li>Drill</li><li>Routine</li></ul></div>
+      <div class="pic"><div class="cap">Proposed</div><ul><li>Maintenance</li><li>Project</li><li>Drill</li><li>Routine</li></ul><div class="h">Meals moved to: <b>Inventory › Meals › Saved meals</b> (old meal tasks are copied there)</div></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="E2">
+    <h3><span class="tag r">Redundancy</span>Four ways to give stock away</h3>
+    <p>Stock can be given through (1) Inventory's Take dialog, reason <b>Donated</b>; (2) <b>Giving</b> (the compassion budget, which also checks the 3-month floor); (3) the <b>Village</b> aid ledger; (4) the <b>Table</b>. All four take stock away. Giving and the Table warn before going below the floor, and Giving keeps the record of gifts; a gift made through Take gets no warning and never appears in Giving.</p>
+    <p><span class="label">Proposal:</span> remove <b>Donated</b> from the Take dialog and put a button there, <b>Give it ›</b>, that opens Giving with the item filled in. Village and Table stay as they are (they are gifts to a paired household and already write the ledger).</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Now: Take dialog › Reason</div><ul><li>Used</li><li class="gone">Donated</li><li>Spoiled</li><li>Expired</li><li>Broken</li><li>Lost</li><li>Stolen</li></ul></div>
+      <div class="pic"><div class="cap">Proposed</div><ul><li>(reasons as agreed for food / non-food)</li><li class="new">Button: Give it › (opens Giving with this item)</li></ul><div class="h">Moved to: <b>Planning › Growing › Giving</b></div></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="E3">
+    <h3><span class="tag d">Disconnect</span>Inventory links nowhere</h3>
+    <p>The Inventory screen opens no other screen. A product running low does not point to the Shopping trip; a lot close to expiry does not point to Giving or Meals ("eat it first").</p>
+    <p><span class="label">Proposal:</span> on a product's row, a low item shows <b>Add to shopping trip</b>; a lot within its use-or-give window shows <b>Plan it in a meal</b> (food) or <b>Give it</b>.</p>
+  </div>
+
+  <h2>2. Parameters: people and supplies</h2>
+
+  <div class="card" data-id="P1">
+    <h3><span class="tag r">Redundancy</span>Three sidebar entries for one thing: the Village</h3>
+    <p>Under People, the sidebar lists <b>Village</b>, <b>Fellowship</b> and <b>How the Village works</b> as three screens. Fellowship is a part of the Village (the households you would stand beside), and How the Village works is a guide to the other two. Together with Relationships, Network and Social Map there are six screens about people outside the household.</p>
+    <p><span class="label">Proposal:</span> keep one sidebar entry, <b>Village</b>, with tabs: Start here, Records, Households, <b>Fellowship</b>, <b>How it works</b>, Other ways to swap. Network and Social Map stay in Assessment (they assess; they are the supreme path's second step).</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Now: sidebar, Parameters › People</div><ul><li>Household</li><li class="in">Medicines</li><li>Relationships</li><li class="in">Village</li><li class="in gone">Fellowship</li><li class="in gone">How the Village works</li></ul></div>
+      <div class="pic"><div class="cap">Proposed</div><ul><li>Household</li><li class="in">Medicines</li><li>Relationships</li><li class="in">Village</li><li class="in2 new">tab: Fellowship</li><li class="in2 new">tab: How it works</li></ul><div class="h">Both moved to: <b>Village</b>, as tabs</div></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="P2">
+    <h3><span class="tag r">Redundancy</span>Skills typed in two places</h3>
+    <p>Household › a person's profile has a free-text field "Skills and hobbies". Skills it recognizes are copied onto the <b>Skills</b> screen (and removed there when removed here); the rest are kept as hobbies. So a skill can be added in two places, and the level (Novice to Can teach) only exists on Skills.</p>
+    <p><span class="label">Proposal:</span> the profile field becomes <b>Hobbies</b> only, with a line under it: "Skills: 3 on the Skills screen ›" that opens Skills with that person chosen.</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Now: Household › profile</div><ul><li>…</li><li class="gone">Skills and hobbies (free text)</li><li>Notes</li></ul></div>
+      <div class="pic"><div class="cap">Proposed</div><ul><li>…</li><li class="new">Hobbies (free text)</li><li class="new">Skills: 3 on the Skills screen ›</li><li>Notes</li></ul><div class="h">Skills entered at: <b>Planning › Growing › Skills</b></div></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="P3">
+    <h3><span class="tag r">Redundancy</span>Kits and Bug out are one screen shown twice</h3>
+    <p>The sidebar has <b>Kits</b> (Parameters › Supplies) and <b>Bug out</b> (Reference and action). Both open the same screen (<code>Bugout.svelte</code>), Kits showing its first part. Vehicles live on Kits.</p>
+    <p><span class="label">Proposal:</span> leave both entries (Kits is a supply you keep; Bug out is the act of leaving), but give each a one-line link to the other at the top: "Leaving now? Bug out ›" and "What goes? Kits ›". If you would rather have one entry, say so in Discuss.</p>
+  </div>
+
+  <h2>3. Assessment</h2>
+
+  <div class="card" data-id="A1">
+    <h3><span class="tag d">Disconnect</span>Readiness is a dead end</h3>
+    <p>Readiness shows every shortfall (water, food days, nutrients, fuel, lifelines) but cannot turn one into anything: no <b>Make it a goal</b>, no <b>Add to shopping trip</b>, and no links to Household or Inventory (its only links go to Stoves and fuel). The Hunker-Down Test, Risk, Network and Reports can all make goals; Readiness, the first stop of Assessment, cannot.</p>
+    <p><span class="label">Proposal:</span> each short line on Readiness gets <b>Make it a goal</b> (same as the Test's) and, for supplies, <b>Add to shopping trip</b>. This connects Assessment to Planning on the supreme path.</p>
+  </div>
+
+  <div class="card" data-id="A2">
+    <h3><span class="tag r">Redundancy</span>The Dashboard repeats Readiness</h3>
+    <p>Dashboard has "Days covered by lifeline" and "Pathways for each need"; Readiness has Lifelines and Pathways with the same figures.</p>
+    <p><span class="label">Proposal:</span> the Dashboard keeps one short line per lifeline (each opens Readiness at that lifeline) and drops its Pathways section.</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Now: Dashboard</div><ul><li>Household purpose</li><li>Days covered by lifeline</li><li class="gone">Pathways for each need</li><li>This week's top actions</li></ul></div>
+      <div class="pic"><div class="cap">Proposed</div><ul><li>Household purpose</li><li class="new">Days covered by lifeline (each opens Readiness)</li><li>This week's top actions</li></ul><div class="h">Pathways stays at: <b>Assessment › Readiness › Pathways</b></div></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="A3">
+    <h3><span class="tag r">Redundancy</span>Five screens answer "how ready are we?"</h3>
+    <p>Readiness, Hunker-Down Test, Risk, Bug-Out Test and Reports. They share one engine (the Test and Reports read Readiness's figures), so the numbers agree, but a new user may not know which to open first.</p>
+    <p><span class="label">Proposal:</span> no merge. Put one line at the top of each saying where it sits: "1 Readiness: what you have → 2 Tests: what runs out first → 3 Risk: what matters most → then Planning". Leave or Discuss if you want fewer screens.</p>
+  </div>
+
+  <h2>4. Planning</h2>
+
+  <div class="card" data-id="L1">
+    <h3><span class="tag d">Disconnect</span>Plans show open duties but cannot reach where they are filled</h3>
+    <p>Each plan card lists "Not yet designated" duties, and Household › Undesignated roles is where to give them (decided 2026-12-10). The Plans screen has no link there; the link only runs the other way.</p>
+    <p><span class="label">Proposal:</span> each "Not yet designated" line gets <b>Choose someone ›</b>, which opens Household › Undesignated roles at that duty.</p>
+  </div>
+
+  <div class="card" data-id="L2">
+    <h3><span class="tag d">Disconnect</span>Skills links nowhere</h3>
+    <p>The Skills screen opens no other screen. A skill the household lacks does not point to the Library's practice for it, or to Goals.</p>
+    <p><span class="label">Proposal:</span> a skill nobody has (or only at Novice) shows <b>Practice it (Library) ›</b> and <b>Make it a goal</b>.</p>
+  </div>
+
+  <h2>5. Anything else</h2>
+  <div class="card" data-id="X1">
+    <h3>Something I missed, or the thing you could not remember last night</h3>
+    <p>Write it here and I will add it to the plan.</p>
+  </div>
+  </form>
+</main>
+
+<div class="bar">
+  <button type="button" id="save">Save my answers</button>
+  <button type="button" class="ghost" id="copy">Copy them instead</button>
+  <span id="status" role="status" aria-live="polite"></span>
+</div>
+
+<script>
+  const KEY = 'adjuvandum-audit-2026-12-11';
+  const cards = [...document.querySelectorAll('.card[data-id]')];
+  cards.forEach((c) => {
+    const id = c.dataset.id;
+    const title = c.querySelector('h3').textContent.replace(/^(Redundancy|Disconnect)/, '').trim();
+    const fs = document.createElement('fieldset');
+    fs.innerHTML = '<legend>Your answer for ' + id + '</legend>' +
+      ['Fix', 'Leave', 'Discuss'].map((v) => '<label><input type="radio" name="' + id + '" value="' + v + '"> ' + v + '</label>').join('');
+    const ta = document.createElement('textarea');
+    ta.name = id + '-note';
+    ta.setAttribute('aria-label', 'Notes for ' + id + ': ' + title);
+    ta.placeholder = 'Notes (optional)';
+    if (id === 'X1') { ta.setAttribute('aria-label', 'Anything else'); ta.placeholder = 'Anything else…'; c.appendChild(ta); }
+    else { c.appendChild(fs); c.appendChild(ta); }
+    c.dataset.title = title;
+  });
+  const form = document.getElementById('audit');
+  function read() {
+    const out = {};
+    cards.forEach((c) => {
+      const id = c.dataset.id;
+      const r = form.querySelector('input[name="' + id + '"]:checked');
+      out[id] = { choice: r ? r.value : '', note: form.querySelector('textarea[name="' + id + '-note"]').value };
+    });
+    return out;
+  }
+  function paint() {
+    cards.forEach((c) => {
+      const r = form.querySelector('input[name="' + c.dataset.id + '"]:checked');
+      c.classList.remove('fix', 'leave', 'discuss');
+      if (r) c.classList.add(r.value.toLowerCase());
+    });
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+    Object.entries(saved).forEach(([id, a]) => {
+      const r = form.querySelector('input[name="' + id + '"][value="' + a.choice + '"]');
+      if (r) r.checked = true;
+      const t = form.querySelector('textarea[name="' + id + '-note"]');
+      if (t) t.value = a.note || '';
+    });
+  } catch (e) {}
+  paint();
+  form.addEventListener('input', () => { paint(); try { localStorage.setItem(KEY, JSON.stringify(read())); } catch (e) {} });
+  function text() {
+    const a = read();
+    let s = '# Audit answers, ' + new Date().toISOString().slice(0, 10) + '\n\n(From docs/audit-2026-12-11.html.)\n\n';
+    cards.forEach((c) => {
+      const x = a[c.dataset.id];
+      s += '## ' + c.dataset.id + '. ' + c.dataset.title + '\n\n';
+      if (c.dataset.id !== 'X1') s += 'Answer: ' + (x.choice || '(not answered)') + '\n\n';
+      s += 'Notes: ' + (x.note.trim() || '(none)') + '\n\n';
+    });
+    return s;
+  }
+  const status = document.getElementById('status');
+  document.getElementById('save').addEventListener('click', () => {
+    const blob = new Blob([text()], { type: 'text/markdown' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'audit-answers-2026-12-11.md';
+    document.body.appendChild(a); a.click(); a.remove();
+    status.textContent = 'Saved to your Downloads folder as audit-answers-2026-12-11.md. Move it into the app\'s docs folder.';
+  });
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(text()); status.textContent = 'Copied. Paste it into the chat.'; }
+    catch (e) { status.textContent = 'Copying was blocked; use Save my answers.'; }
+  });
+</script>
+</body>
+</html>

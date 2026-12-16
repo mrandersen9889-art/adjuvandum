@@ -1,0 +1,871 @@
+{
+  "about": "Starter guides and quick cards for the Reference Library. Each is a short step-by-step summary written from the cited page (fetched and read on 2026-11-18); numbers are quoted as the source gives them. 'key' never changes (it makes the guide's permanent id). 'needs' names catalog items exactly as the catalog spells them; the import links them both ways and reports any it can't find. Safety cards marked source 'catalog' are written from the Supplies catalog's own rows and their named sources.",
+  "guides": [
+    {
+      "key": "water-make-safe",
+      "kind": "guide",
+      "title": "Make water safe in an emergency",
+      "summary": "Boil, bleach, tablets or filter: what each does and how much bleach per gallon.",
+      "skill": "Water purification",
+      "source": "CDC, \"How to Make Water Safe in an Emergency\" (page dated Sept. 19, 2024)",
+      "source_url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "steps": [
+        "Never treat water that may contain fuel, toxic chemicals or radioactive material. Boiling and disinfecting cannot make it safe.",
+        "If the water is cloudy, first filter it through a clean cloth, paper towel or coffee filter, or let it settle and draw off the clear water.",
+        "Best method: bring clear water to a rolling boil for 1 minute (above 6,500 feet, boil for 3 minutes). Let it cool and store it in clean, sanitized containers with tight covers.",
+        "No way to boil? Use unscented household bleach. Follow the label first. If the label has no instructions, use the bleach table (quick card \"Water: boil or bleach\"): for 5%-9% bleach, 8 drops per gallon; for 1% bleach, 40 drops per gallon.",
+        "Stir, then let the water stand for at least 30 minutes before drinking.",
+        "If the water is cloudy, murky, colored or very cold, use double the amount of bleach.",
+        "Tablets and drops: follow the package. They kill viruses and bacteria but may not kill parasites; iodine and chlorine tablets will not kill Cryptosporidium. Chlorine dioxide tablets will, if used exactly as directed.",
+        "Avoid iodine if pregnant, with thyroid problems, or with iodine sensitivity, and no one should drink iodine-treated water for more than a few weeks at a time.",
+        "Filters do not remove viruses. For bacteria use a pore size of 0.3 micron or smaller, for parasites 1 micron or smaller, then add a chemical disinfectant afterward to kill viruses and bacteria.",
+        "Solar disinfection works only on clear water: clear bottles lying on their side in the sun for 6 hours if sunny, 2 days if cloudy."
+      ],
+      "practice": [
+        "Find the sodium hypochlorite percentage on the household's bleach label and choose the right row of the table",
+        "Count out 8 drops into a gallon of clear water, stir, and time 30 minutes",
+        "Boil a pot of water for the full minute and store it in a sanitized container with a tight lid",
+        "Explain which methods do not kill Cryptosporidium and which do not remove viruses"
+      ],
+      "needs": [
+        "Unscented household bleach",
+        "Water purification tablets",
+        "Portable personal water filters",
+        "Gravity water filter system",
+        "Water storage containers (5 to 7 gallon)"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Water works: wells, supply, purification and plumbing",
+      "families": [
+        "Water"
+      ]
+    },
+    {
+      "key": "water-boil-bleach-card",
+      "kind": "quick_card",
+      "title": "Water: boil or bleach",
+      "summary": "One-page card for the binder and go-bags.",
+      "skill": "Water purification",
+      "source": "CDC, \"How to Make Water Safe in an Emergency\" (page dated Sept. 19, 2024)",
+      "source_url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "body": "BOIL: rolling boil 1 minute (3 minutes above 6,500 feet). Cool, then store covered.\n\nBLEACH (unscented, label first). Stir, wait at least 30 minutes. Cloudy, colored or very cold water: double it.\n\n5%-9% bleach: 1 quart or liter = 2 drops (0.1 mL). 1 gallon = 8 drops (1/2 mL, a little less than 1/8 teaspoon). 5 gallons = 40 drops (2 1/2 mL, 1/2 teaspoon).\n\n1% bleach: 1 quart or liter = 10 drops (1/2 mL, 1/8 teaspoon). 1 gallon = 40 drops (2 1/2 mL, 1/2 teaspoon). 5 gallons = 200 drops (12 1/2 mL, 2 1/2 teaspoons).\n\nNEVER: water with fuel or chemicals. Boiling and bleach cannot fix it.",
+      "needs": [
+        "Unscented household bleach"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Water works: wells, supply, purification and plumbing",
+      "families": [
+        "Water"
+      ]
+    },
+    {
+      "key": "water-store",
+      "kind": "guide",
+      "title": "Store an emergency water supply",
+      "summary": "How much to keep, what to keep it in, how to sanitize containers, and when to replace it.",
+      "skill": "Water storage and rotation",
+      "source": "CDC, \"How to Create an Emergency Water Supply\" (page dated June 27, 2025)",
+      "source_url": "https://www.cdc.gov/water-emergency/about/how-to-create-and-store-an-emergency-water-supply.html",
+      "steps": [
+        "Store at least 1 gallon of water per person, per day, for 3 days; try for a 2-week supply. Store more for pregnant women, people who are sick, pets, or a hot climate.",
+        "Use food-grade containers if you can. Otherwise use a durable, unbreakable container (not glass) with a tight-closing top and, if possible, a narrow neck. Never reuse a container that held bleach, pesticides or other toxic chemicals.",
+        "Wash the container with soap and rinse it completely.",
+        "Sanitize it: 1 teaspoon of unscented liquid household chlorine bleach (5%-9% sodium hypochlorite) in 1 quart (4 cups) of water.",
+        "Cover it tightly and shake so the solution touches every inside surface. Wait at least 30 seconds, pour it out, and let the container air-dry.",
+        "Fill it with clean water and close it tightly.",
+        "Label it \"drinking water\" with the date it was stored.",
+        "Keep it cool (50°F to 70°F), out of direct sunlight, and away from toxic substances.",
+        "Replace stored water every six months. Store-bought water: go by its expiration date."
+      ],
+      "practice": [
+        "Work out the household's 3-day and 2-week water needs in gallons",
+        "Wash, sanitize, fill, label and date one container",
+        "Set the six-month replacement date on the stored water's lot"
+      ],
+      "needs": [
+        "Water storage containers (5 to 7 gallon)",
+        "55-gallon water drums",
+        "Unscented household bleach",
+        "Stored drinking water (commercial bottled)"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Water works: wells, supply, purification and plumbing",
+      "families": [
+        "Water"
+      ]
+    },
+    {
+      "key": "co-safety",
+      "kind": "guide",
+      "title": "Carbon monoxide safety",
+      "summary": "Generators, stoves and heaters during an outage, and keeping CO detectors working.",
+      "skill": "Carbon monoxide safety",
+      "source": "CDC, \"Carbon Monoxide (CO) Poisoning Basics\" (updated Oct. 26, 2026)",
+      "source_url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+      "steps": [
+        "Put battery-operated or battery back-up CO detectors near every sleeping area.",
+        "Check their batteries when you change the clocks each spring and fall. Replace detectors as the maker says, or every 5 years.",
+        "Run a generator outdoors only, more than 20 feet from windows, doors and vents. Never inside the home or garage, even with doors and windows open.",
+        "Never burn charcoal indoors. Never use a portable gas camp stove indoors, and do not use portable flameless chemical heaters indoors.",
+        "Never heat the house with a gas oven.",
+        "Never run a car or truck inside a garage attached to the house, even with the garage door open.",
+        "Have the heating system and any gas, oil or coal appliances serviced every year.",
+        "Know the signs: headache, dizziness, weakness, upset stomach, vomiting, chest pain and confusion, often described as \"flu-like\". People who are asleep or intoxicated can die before they feel anything."
+      ],
+      "practice": [
+        "Walk the house and confirm a CO detector near every sleeping area",
+        "Test each detector and note its replacement date",
+        "Pace out 20 feet from the house to mark where the generator runs"
+      ],
+      "needs": [
+        "Carbon monoxide detectors (battery)",
+        "Inverter generator (gasoline or dual fuel)"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Preparedness",
+      "families": [
+        "Fire, Heat and Light",
+        "Power and Energy"
+      ]
+    },
+    {
+      "key": "co-card",
+      "kind": "quick_card",
+      "title": "Carbon monoxide: never indoors",
+      "summary": "One-page card for the binder.",
+      "skill": "Carbon monoxide safety",
+      "source": "CDC, \"Carbon Monoxide (CO) Poisoning Basics\" (updated Oct. 26, 2026)",
+      "source_url": "https://www.cdc.gov/carbon-monoxide/about/index.html",
+      "body": "GENERATOR: outdoors only, more than 20 feet from windows, doors and vents. Never in the house or garage, even with doors open.\n\nNEVER INDOORS: charcoal, portable gas camp stoves, flameless chemical heaters. Never heat the house with a gas oven. Never run a vehicle in an attached garage.\n\nDETECTORS: battery or battery back-up, near every sleeping area. Check batteries at each clock change; replace per the maker or every 5 years.\n\nSIGNS: headache, dizziness, weakness, upset stomach, vomiting, chest pain, confusion (\"flu-like\"). Sleeping people can die before they feel it.",
+      "needs": [
+        "Carbon monoxide detectors (battery)"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Preparedness",
+      "families": [
+        "Fire, Heat and Light"
+      ]
+    },
+    {
+      "key": "power-outage-food-card",
+      "kind": "quick_card",
+      "title": "Power outage: food and medicine",
+      "summary": "How long the fridge and freezer hold, and what to throw out.",
+      "source": "Ready.gov, \"Power Outages\" (last updated 06/04/2026)",
+      "source_url": "https://www.ready.gov/power-outages",
+      "body": "KEEP THEM SHUT: keep freezers and refrigerators closed.\n\nHOW LONG: the refrigerator keeps food cold for about four hours. A full freezer holds its temperature for about 48 hours. Use coolers with ice if needed.\n\nTHROW OUT food that has been at 40 degrees or higher for two hours or more. When in doubt, throw it out.\n\nMEDICINE: if the power is out more than a day, discard medicine that should be refrigerated, unless the label says otherwise.\n\nGENERATOR outdoors only, at least 20 feet from windows, doors and attached garages. Do not heat the home with a gas stove or oven.",
+      "topic": "Practical Knowledge › Economics: running the household › Preparedness",
+      "families": [
+        "Power and Energy",
+        "Food Preservation"
+      ]
+    },
+    {
+      "key": "usda-scaling-card",
+      "kind": "quick_card",
+      "title": "How USDA figures are scaled to your serving",
+      "summary": "Where the grey estimates on a food's Nutrition Facts come from, and why the label always wins.",
+      "source": "USDA FoodData Central (SR Legacy and Foundation Foods), which gives nutrients per 100 g of food; the arithmetic is Adjuvandum's own.",
+      "source_url": "https://fdc.nal.usda.gov/download-datasets",
+      "body": "WHY: USDA gives each food's nutrients per 100 grams. A label gives them per serving. To fill the gaps a label leaves, the app turns USDA's figure into your serving.\n\nTHE ARITHMETIC: USDA figure per 100 g × your serving in grams ÷ 100.\nExample: USDA lists 200 calories per 100 g, and your serving is 150 g. 200 × 150 ÷ 100 = about 300 calories.\n\nTHE LABEL WINS: a figure typed from the Nutrition Facts label is used just as it is. USDA fills only the empty boxes, which show in grey and are marked \"estimate\". Boxes you type in are plain.\n\nNO GRAMS, NO ESTIMATE: without the serving size in grams there is nothing to scale by. If the label gives none, use one of USDA's portions, weigh a serving on a kitchen scale, or use 100 g.\n\nTRY IT BEFORE SAVING: choose the USDA food first, then change the serving size (household measure and grams). The estimates follow at once, so you can find the right amounts before you save.\n\nMEALS SCALE AGAIN: Inventory › Meals multiplies a serving's figures by the portion on the plate. Half of a 300-calorie serving is 150 calories; 1/2 cup from a label serving of 1 cup is half a serving.\n\nA CLOSE MATCH, NOT YOUR BRAND: a USDA food stands in for yours. Typing the label's own figures makes them exact.",
+      "topic": "Practical Knowledge › Economics: running the household › Preparedness",
+      "families": [
+        "Cooking"
+      ]
+    },
+    {
+      "key": "basic-kit",
+      "kind": "guide",
+      "title": "Basic disaster supplies kit",
+      "summary": "Ready.gov's basic kit, the extra items to consider, and keeping the kit current.",
+      "source": "Ready.gov, \"Build A Kit\" (last updated 07/01/2026)",
+      "source_url": "https://www.ready.gov/kit",
+      "steps": [
+        "Water: one gallon per person per day for several days, for drinking and sanitation.",
+        "Food: at least a several-day supply of non-perishable food, and a manual can opener.",
+        "Battery-powered or hand-crank radio and a NOAA Weather Radio with tone alert.",
+        "Flashlight, first aid kit and extra batteries.",
+        "Whistle to signal for help, and a dust mask.",
+        "Plastic sheeting, scissors and duct tape, to shelter in place.",
+        "Moist towelettes, garbage bags and plastic ties, for sanitation.",
+        "Wrench or pliers to turn off utilities.",
+        "Local maps, and a cell phone with chargers and a backup battery.",
+        "Then consider: soap, hand sanitizer and wipes; prescription and non-prescription medicines; glasses and contact solution; infant supplies; pet food and water; cash; important family documents; a sleeping bag or warm blanket per person; a change of clothes and sturdy shoes; a fire extinguisher; waterproof matches; feminine and hygiene supplies; mess kits and utensils; paper and pencil; activities for children.",
+        "Keep canned food cool and dry, and boxed food in tightly closed plastic or metal containers. Replace expired items.",
+        "Keep kits at home, at work (be ready to shelter there at least 24 hours) and in the car.",
+        "Re-think the household's needs every year and update the kit as the family changes."
+      ],
+      "needs": [
+        "Manual can openers (two or more)",
+        "NOAA weather radio (hand-crank and solar)",
+        "Flashlights (one per person)",
+        "Comprehensive first aid kit (home)",
+        "Signal whistles (one per person)",
+        "Plastic sheeting and duct tape",
+        "Gas and water shutoff wrench",
+        "Copies of important documents (waterproof)"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Preparedness",
+      "families": [
+        "Leadership, Planning and Community"
+      ]
+    },
+    {
+      "key": "mushroom-checklist-card",
+      "kind": "quick_card",
+      "title": "Mushroom identification checklist",
+      "summary": "The four checks the app requires before a mushroom find can be logged.",
+      "skill": "Mushroom identification (with an expert)",
+      "source": "Adjuvandum safety rules (spec: Fungi); look-alike facts from the Supplies catalog, tab 2b Herbal Remedies (Michigan DNR; mycological references)",
+      "body": "THE APP NEVER CONFIRMS A MUSHROOM AS SAFE. Photos are never proof of identity. Eat a wild mushroom only after an experienced local expert has identified it in person.\n\n1. SPORE PRINT: take one and record its color; it must match the field guide. Green-spored parasol (poisonous) is the only large mushroom with a green spore print; shaggy mane's is black.\n\n2. DIG UP THE BASE to check for a cup. Any mushroom with a ring and a cup or bulb at the base is treated as deadly.\n\n3. CUT IT IN HALF top to bottom: true morels are fully hollow; false morels are chambered or cottony inside. A young puffball must be pure white inside; an outline of a mushroom inside means a death cap 'egg'.\n\n4. HABITAT: what it grows on (soil, which wood, which tree) and the season must match the field guide. Jack-o'-lanterns grow in clusters on wood with true sharp gills; chanterelles grow singly from soil with blunt forking ridges.\n\nNEVER EAT small brown mushrooms.",
+      "needs": [
+        "Field guide to medicinal and edible plants (regional)"
+      ],
+      "topic": "Productive Knowledge › Hunting and the table › Hunting, trapping, fishing and foraging",
+      "families": [
+        "Foraging and Wild Food"
+      ]
+    },
+    {
+      "key": "carrot-family-card",
+      "kind": "quick_card",
+      "title": "Never forage the carrot family",
+      "summary": "Why the app will not log a wild carrot-family plant.",
+      "skill": "Foraging (with expert identification)",
+      "source": "Supplies catalog, tab 2b Herbal Remedies: Water hemlock and Poison hemlock rows (Missouri Dept. of Conservation; Univ. of Nevada Extension)",
+      "body": "The carrot family (Apiaceae) includes parsley, dill, fennel, caraway, cilantro and wild carrot (Queen Anne's lace). It also includes POISON HEMLOCK and WATER HEMLOCK, among the most poisonous plants in North America.\n\nWater hemlock: all parts deadly, roots worst. Grows in ditches, creek banks and marshes, the Great Plains included. Purple-streaked stems and a chambered root.\n\nPoison hemlock: smooth, hairless, purple-spotted stems and a musty smell. (Wild carrot stems are hairy and smell like carrot.)\n\nRULE: carrot-family herbs are bought or grown in the garden, never foraged. The app logs them only as bought or garden-grown.\n\nWhite flower clusters on yarrow and elderberry look similar: yarrow has feathery, fern-like leaves; elder is a woody shrub, the hemlocks are herbs.",
+      "topic": "Productive Knowledge › Hunting and the table › Hunting, trapping, fishing and foraging",
+      "families": [
+        "Foraging and Wild Food"
+      ]
+    },
+    {
+      "key": "agorism-outline",
+      "kind": "guide",
+      "title": "Agorism and counter-economics: the ideas in brief",
+      "summary": "What Samuel Edward Konkin III meant by agorism, the agora and counter-economics, summarized in our own words.",
+      "topic": "Practical Knowledge › Politics: the common life › Political economy",
+      "families": [
+        "Money, Records and Trade",
+        "Leadership, Planning and Community"
+      ],
+      "source": "Samuel Edward Konkin III, New Libertarian Manifesto (1st printing 1980; Koman Publishing 1983). Summarized in our own words, not quoted; the book itself is under copyright and is not bundled.",
+      "source_url": "https://theanarchistlibrary.org/library/samuel-edward-konkin-iii-new-libertarian-manifesto",
+      "body": "This is a summary of one thinker's ideas, offered so the household can understand them, weigh them, and compare them with the other economic traditions in this library (Adam Smith, Bastiat, Henry George, Kropotkin, and the distributism of Belloc and Chesterton). It is not legal advice and does not recommend breaking any law.\n\nKonkin's own counter-economics includes trade the state forbids. This app records only lawful ways of applying the ideas: buying and selling locally, barter and skill trades among neighbors, home production, mutual aid, and keeping a household able to provide for itself. The household's own principles (subsidiarity, solidarity, and widely held property) decide how far to take them.",
+      "steps": [
+        "Agora is the Greek word for an open marketplace. Agorism is Konkin's name for a society in which every relationship is a voluntary exchange. He also called it New Libertarianism, and insisted that the means used to reach it must match the end.",
+        "He divides human action into two kinds: the market, meaning all voluntary action, and the state, meaning coercion. In his view, starting the use of force against someone is the one thing that is wrong.",
+        "Counter-economics is his term for the study and practice of keeping one's work, trade and savings out of the state's reach, whether by avoiding, evading or openly defying it. He distinguishes single acts by individuals from the combined effect of many people doing them.",
+        "He sorts trade by color: white markets are legal; black markets are peaceful trades the law forbids; red markets involve violence or fraud, which agorists reject.",
+        "He rejected working through political parties and elections to shrink the state, a strategy he called partyarchy. His reasons: a party has to work through the state's own machinery, repealing a handful of laws a year would never undo it, and candidates often hold state jobs themselves. He favored withdrawing consent instead, for example through campaigns urging people not to vote.",
+        "His strategy runs in phases: a few people living and teaching the ideas; small networks; neighborhoods where much trade is counter-economic; a crisis in which the state tries and fails to suppress them; and finally a society where the state has withered away.",
+        "In place of courts and police he pictured competing protection and insurance agencies, with paid arbitrators to settle disputes. Justice would mean restoring the victim (returning the goods or their value, plus lost use and the cost of recovering them) rather than punishing the offender.",
+        "Entrepreneurs are central to his picture. He saw organizations as voluntary alliances that form for a purpose and then disband, with advisers rather than officers."
+      ],
+      "practice": [],
+      "needs": []
+    },
+    {
+      "key": "water-crude-means",
+      "kind": "guide",
+      "title": "Water by the crudest means",
+      "summary": "Finding water and making it safer with almost nothing: dew, plants, seep holes, stills, cloth and charcoal filters, fire.",
+      "skill": "Finding and assessing wild water",
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Water works: wells, supply, purification and plumbing",
+      "families": [
+        "Water",
+        "Navigation and Outdoor Skills"
+      ],
+      "source": "Army FM 21-76 Survival (5 June 1992; approved for public release), Chapter 6 \"Water Procurement\"; boiling times also from CDC, \"How to Make Water Safe in an Emergency\" (2024)",
+      "source_url": "https://archive.org/download/MManuals/UsMarinesFm21-76Survival1992.pdf",
+      "body": "Water comes before food. FM 21-76 says even in cold areas a person needs at least 2 liters a day to stay effective, and far more in heat, where sweat carries water away fast.\n\nEvery method below makes water easier to get or clearer. Only boiling or a chemical disinfectant makes it safe to drink. Filtering and settling clear water; they do not purify it.",
+      "steps": [
+        "Never drink seawater, urine, blood or alcohol in place of water. Seawater is about 4% salt and takes about 2 liters of body fluid to clear 1 liter of it; urine is about 2% salt and carries body wastes; blood is salty and digested like food; alcohol dehydrates and clouds judgment.",
+        "Rain: catch it in a tarp, plastic or any container. Rain collected in clean containers or in plants is usually safe; water from lakes, ponds, swamps, springs and streams must be purified.",
+        "Dew: before sunrise, tie rags or tufts of fine grass around your ankles and walk through wet grass; wring them into a container and repeat.",
+        "Seep hole: near a muddy stream or lake, dig a hole in sandy soil about 1 meter from the bank and let clearer water seep in. In dry country dig in valleys, at the foot of concave banks of dry riverbeds, at the foot of cliffs, wherever the sand is damp or plants are green. Purify what you get.",
+        "Signs of water: game trails that converge, grain-eating birds flying straight and low at dawn and dusk, bees (seldom more than 6 km from water), a line of ants climbing a tree to a trapped pocket of water, flies (most stay within 100 meters of water).",
+        "Snow and ice: melt them first, never eat them; eating snow chills the body and dehydrates further. Snow and ice are no purer than the water they came from, so purify. Sea ice that is gray or cloudy is salty; crystalline sea ice with a bluish cast has little salt.",
+        "Plants: green bamboo bent down, tied and cut at the top drips clear water overnight. A banana or plantain stump scooped into a bowl refills from the roots for up to four days (throw out the first three fillings, which are bitter). Cut a vine high, then low, and let it drip; never drink sap that is sticky, milky or bitter. Do not keep plant sap more than 24 hours, because it ferments.",
+        "Above-ground still: fill a clear plastic bag half to three-quarters full of green, non-poisonous leafy plants with a small rock inside, tie it shut, and lay it mouth-downhill in full sun so water collects at the rock. Change the plants after draining.",
+        "Below-ground still: in a sunny spot with moist soil, dig a bowl about 1 meter across and 60 cm deep with a sump for a container in the middle. Cover with clear plastic sealed with soil, set a rock in the center so the plastic dips to about 40 cm deep over the container, and keep the plastic from touching the sides. Expect 0.5 to 1 liter in 24 hours; a person needs about three stills. Pour salt or dirty water into a trough about 25 cm outside the rim and the soil filters it as the still draws it up.",
+        "Hot rocks and cloth on a beach: dig a hole for seawater to seep into, drop fire-heated rocks into it, hold a cloth over the steam, and wring the fresh water from the cloth.",
+        "Clear muddy or foul water: let it stand for 12 hours, or pour it through layers of sand, crushed rock, charcoal or cloth packed in bamboo, a hollow log or a piece of clothing. Add charcoal from the fire and let it stand 45 minutes to remove odor. This only clears the water.",
+        "Purify by boiling: FM 21-76 says 1 minute at sea level plus 1 minute for each additional 300 meters, or 10 minutes anywhere. CDC says a rolling boil for 1 minute, or 3 minutes above 6,500 feet. Where they differ, boil longer.",
+        "Purify with iodine: 5 drops of 2% tincture of iodine in a canteen of clear water, 10 drops if it is cloudy or cold, then wait 30 minutes. Or use purification tablets as the package says, or bleach by the CDC table (8 drops of 5-9% bleach per gallon).",
+        "Why it matters: untreated water can carry dysentery, cholera, typhoid, flukes and leeches."
+      ],
+      "practice": [
+        "Build an above-ground still with a clear bag and leaves, and measure what it collects in a sunny day",
+        "Dig a seep hole beside a creek or pond and compare its clarity with the open water",
+        "Build a sand, charcoal and cloth filter in a bottle or bucket and run muddy water through it",
+        "Boil filtered water for the full time and store it in a clean, covered container"
+      ],
+      "needs": [
+        "Water purification tablets",
+        "Unscented household bleach"
+      ]
+    },
+    {
+      "key": "aquaponics-basics",
+      "kind": "guide",
+      "title": "Aquaponics: the basics",
+      "summary": "Fish and vegetables in one recirculating system: the nitrogen cycle, cycling a new system, and the water-quality numbers that matter.",
+      "skill": "Aquaponics",
+      "topic": "Productive Knowledge › Hunting and the table › Hunting, trapping, fishing and foraging",
+      "families": [
+        "Farming and Animal Care",
+        "Gardening and Seed"
+      ],
+      "source": "Facts from extension publications: Oklahoma State University Extension (Nitrification and Maintenance in Media Bed Aquaponics; SRAC Publication 454), University of Florida IFAS, and Rutgers NJAES fact sheets. Written in our own words.",
+      "source_url": "https://extension.okstate.edu/fact-sheets/nitrification-and-maintenance-in-media-bed-aquaponics.html",
+      "body": "Aquaponics raises fish and plants in the same water. Fish waste feeds the plants, and the plants clean the water for the fish. Sources differ on some targets; where they do, both figures are given.",
+      "steps": [
+        "The nitrogen cycle: fish give off ammonia. Nitrifying bacteria turn ammonia into nitrite, then nitrite into nitrate. Ammonia and nitrite are toxic to fish; nitrate is relatively harmless to fish and is the form of nitrogen plants, especially fruiting vegetables, take up best.",
+        "The bacteria need plenty of surface to live on (grow bed media, filters), stable pH, dissolved oxygen, a suitable temperature, and shade from direct sunlight (UV).",
+        "Cycle a new system before stocking it fully. Oklahoma State considers it cycled once nitrate reaches 40 to 50 parts per million and ammonia and nitrite are 0 to 0.25. University of Florida IFAS says this takes about two to four weeks, depending on fish density, location, pH and climate.",
+        "pH: nitrification makes the water more acidic over time. A University of Florida presentation targets pH 7.0 to 7.5; a UF/IFAS fact sheet says 7.0 to 8.0. To raise pH, add calcium hydroxide or potassium hydroxide.",
+        "Ammonia: keep it at 1 ppm or less (University of Florida).",
+        "Dissolved oxygen: keep it at 5 ppm or more (University of Florida). Aeration matters for both fish and bacteria.",
+        "Fish: tilapia is the most common aquaponics fish because it tolerates a wide range of water quality (UF/IFAS; Rutgers).",
+        "Test the water regularly (ammonia, nitrite, nitrate, pH, temperature) and write the readings down; most problems show up in the numbers before they show in the fish."
+      ],
+      "practice": [
+        "Test a system's ammonia, nitrite, nitrate and pH and record the readings",
+        "Explain the nitrogen cycle in your own words",
+        "Cycle a small system and record the weeks until it is cycled"
+      ],
+      "needs": []
+    },
+    {
+      "key": "off-grid-power-basics",
+      "kind": "guide",
+      "title": "Off-grid solar and wind: the basics",
+      "summary": "What a stand-alone home power system needs, and when wind makes sense.",
+      "skill": "Solar and battery systems",
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Electricity and radio",
+      "families": [
+        "Power and Energy"
+      ],
+      "source": "U.S. Department of Energy, Energy Saver pages (Planning a Home Renewable Energy System; Grid-Connected or Stand-Alone Renewable Energy Systems; Hybrid Wind and Solar Electric Systems) and the WINDExchange Small Wind Guidebook. Written in our own words.",
+      "source_url": "https://www.energy.gov/energysaver/grid-or-stand-alone-renewable-energy-systems",
+      "body": "A home renewable system can supply some or all of a household's electricity using small solar electric panels, small wind turbines, micro-hydropower, or a hybrid of these. A stand-alone (off-grid) system is not connected to the utility at all. The Small Wind Guidebook in Manuals goes into detail on wind.",
+      "steps": [
+        "Beyond the panels or turbine, an off-grid system needs batteries and a charge controller, plus power conditioning equipment (an inverter), safety equipment, and meters.",
+        "Size the batteries to carry the household through the expected stretches of cloudy weather or low wind.",
+        "Wind: the Department of Energy says a stand-alone wind system needs an average annual wind speed of at least 9 miles per hour at the site.",
+        "Many off-grid homes combine wind and solar, because they tend to produce at different times.",
+        "In remote places a stand-alone system can cost less than extending a power line; an older Department of Energy page put line extension at $15,000 to $50,000 per mile.",
+        "Every state and community has its own codes and rules for adding a small renewable energy system; check them before building.",
+        "List what must run in an outage (the app's essential load) before sizing anything."
+      ],
+      "practice": [],
+      "needs": []
+    },
+    {
+      "key": "de-modo-studendi",
+      "kind": "guide",
+      "title": "How to study: the counsel to Brother John (De modo studendi)",
+      "summary": "The short medieval letter on study traditionally attributed to St Thomas Aquinas: enter by the streams, not straight into the sea.",
+      "skill": null,
+      "source": "Latin text: Corpus Thomisticum (Busa; Turin 1954 edition), where it is listed among works of unknown author. English: translated for Adjuvandum.",
+      "source_url": "https://www.corpusthomisticum.org/xas.html",
+      "license": "The Latin is a medieval text in the public domain; the English translation is the app's own.",
+      "topic": "The Arts of Learning › Study, teaching and thinking › How to study",
+      "families": [
+        "Teaching and Learning",
+        "Faith and Contemplation"
+      ],
+      "body": "Since you have asked me, John, most dear to me in Christ, how you ought to study in gaining the treasure of knowledge, this is the counsel I hand on to you: choose to enter by the streams, and not straight into the sea, for one must come to the harder by way of the easier. This, then, is my advice and your instruction.\n\nThe steps below follow it line by line. It closes: \"Following in those footsteps, you will put forth and bring forth leaves and fruit useful in the vineyard of the Lord of hosts, as long as you have life. If you follow these things, you will be able to reach what you long for.\"\n\nOn its author: the letter has long been printed among the works of St Thomas Aquinas, and is widely loved as his. The Corpus Thomisticum, the standard edition of his works, lists it under \"unknown author\"; its counsel stands either way.\n\nThe Latin:\nQuia quaesisti a me, in Christo mihi carissime Ioannes, qualiter te studere oporteat in thesauro scientiae acquirendo, tale a me tibi traditur consilium: ut per rivulos, non statim in mare, eligas introire, quia per faciliora ad difficiliora oportet devenire. Haec est ergo monitio mea et instructio tua. Tardiloquum te esse iubeo et tarde ad locutorium accedentem; conscientiae puritatem amplectere. Orationi vacare non desinas; cellam frequenter diligas si vis in cellam vinariam introduci. Omnibus te amabilem exhibe; nihil quaere penitus de factis aliorum; nemini te multum familiarem ostendas, quia nimia familiaritas parit contemptum et subtractionis a studio materiam subministrat; de verbis et factis saecularium nullatenus te intromittas; discursus super omnia fugias; sanctorum et bonorum imitari vestigia non omittas; non respicias a quo audias, sed quidquid boni dicatur, memoriae recommenda; ea quae legis et audis, fac ut intelligas; de dubiis te certifica; et quidquid poteris in armariolo mentis reponere satage, sicut cupiens vas implere; altiora te ne quaesieris. Illa sequens vestigia, frondes et fructus in vinea domini Sabaoth utiles, quandiu vitam habueris, proferes et produces. Haec si sectatus fueris, ad id attingere poteris, quod affectas.",
+      "steps": [
+        "Begin with the easier: enter by the streams, not straight into the sea.",
+        "Be slow to speak, and slow to go to the room where people gather to talk.",
+        "Embrace purity of conscience.",
+        "Never stop making time for prayer.",
+        "Love your room of study and keep to it often, if you wish to be led into the wine cellar.",
+        "Show yourself friendly to everyone.",
+        "Do not pry at all into what others do.",
+        "Be overly familiar with no one: too much familiarity breeds contempt and gives occasion for being drawn away from study.",
+        "Do not meddle at all in the words and doings of worldly people.",
+        "Above all, avoid wandering about.",
+        "Do not fail to follow in the footsteps of the saints and of good men.",
+        "Do not look at who it is you hear from, but whatever good is said, commit it to memory.",
+        "What you read and hear, make sure you understand.",
+        "Make yourself certain of what is doubtful.",
+        "Whatever you can, take care to store in the little bookcase of your mind, like one eager to fill a vessel.",
+        "Do not seek what is too high for you."
+      ],
+      "practice": [
+        "Choose one easier book before a hard one",
+        "Tell back from memory what you read today",
+        "Note one doubt and settle it from a good source"
+      ],
+      "needs": []
+    },
+    {
+      "key": "resolving-a-quarrel",
+      "kind": "guide",
+      "title": "Resolving a quarrel",
+      "summary": "The Gospel order of correction, and an answer that meets both sides: for quarrels in the household, between neighbors, and in hard times.",
+      "skill": null,
+      "source": "Matthew 18:15-17 (Douay-Rheims Bible, in the Library); St Thomas Aquinas, Summa Theologiae II-II, q. 33 (fraternal correction); Mary Parker Follett, Creative Experience (1924, in the Library); FEMA IS-242, Effective Communication (in the Library).",
+      "source_url": null,
+      "license": "Written for Adjuvandum from the sources named.",
+      "topic": "Practical Knowledge › Economics: running the household › Relationships and communication",
+      "families": [
+        "Leadership, Planning and Community",
+        "Communication and Languages"
+      ],
+      "body": "Quarrels grow in hard times: people are tired, afraid and short of things. Settle them early, privately and justly. Our Lord gives the order (Matthew 18:15-17): first alone, then with one or two witnesses, then before the community. St Thomas teaches that such correction is an act of charity, done for the other's good and at a fitting time (II-II, q. 33). Mary Parker Follett shows the way through: domination makes a winner and a loser, compromise makes both lose a little, but integration finds an answer in which both sides' real interests are met.",
+      "steps": [
+        "Wait until you are calm. Pray for the other person, and for yourself.",
+        "Go to him alone, privately, and tell the fault between you and him (Matthew 18:15). Speak of what happened, not of what he is.",
+        "Listen until you can say his side back to his satisfaction. Ask what he truly needs, not only what he demands.",
+        "Look for integration: an answer that meets both sides' real interests, before compromise; never settle it by domination.",
+        "If he will not hear you, bring one or two others as witnesses (Matthew 18:16): a head of household, an elder, a trusted friend.",
+        "If still not, bring it to the community (Matthew 18:17): the heads of the households, the parish, a mediator both accept.",
+        "When it is settled, say so, forgive, and do not bring it up again. Write down any agreement about goods or work."
+      ],
+      "practice": [
+        "Name one small quarrel and settle it privately this week",
+        "Practice saying the other side back before answering"
+      ],
+      "needs": []
+    },
+    {
+      "key": "lye-soap-from-ash",
+      "kind": "guide",
+      "title": "Lye soap from wood ash and fat",
+      "summary": "The frontier way: leach lye from hardwood ash, then boil it with rendered fat into soft soap. Lye burns: read the safety steps first.",
+      "skill": "Lye making from ash",
+      "source": "E. G. Thomssen, Soap-Making Manual (1922) and W. T. Brannt, The Manufacture of Soap and Candles (1888), both in the Library; NIOSH Pocket Guide, Sodium hydroxide; Poison Help (HRSA)",
+      "source_url": "https://www.cdc.gov/niosh/npg/npgd0565.html",
+      "steps": [
+        "SAFETY FIRST. Lye (from ash or bought) burns skin and blinds. Wear goggles, gloves and long sleeves. Keep children and pets away the whole time, and lock lye and raw soap out of their reach. If lye is swallowed or splashed in the eyes: call Poison Help, 1-800-222-1222, or 911 if the person is unconscious or cannot breathe. Flush eyes and skin with plenty of water.",
+        "Use wood, enamel, stainless steel or iron vessels. Never aluminum, tin or zinc: lye eats them (NIOSH).",
+        "Ash: only hardwood ash (oak, hickory, maple), burned clean, with no coal, paper, painted or treated wood. Keep it dry until use.",
+        "Leach the lye: set a barrel or bucket with holes in the bottom over a catch pot. Lay straw or small sticks over the holes, fill with ash, and pour soft water (rain water) through slowly. The brown liquid that drips out is lye water. Pour it through again to make it stronger.",
+        "Strength varies with the ash, so every batch is different. The old test: a fresh egg (or a small potato) floats in it with a patch about the size of a coin above the surface. Too weak, and the soap will not come; too strong, and it is harsh.",
+        "Render the fat: melt clean fat or tallow slowly with a little water, strain out the bits, and let it set. (Skill: Rendering fat and tallow.)",
+        "Boil the soap: add the clear lye water to the melted fat a little at a time, stirring, and keep it simmering for hours, adding lye until it thickens to a smooth, ropy jelly with no grease floating. This is soft soap (potash soap).",
+        "For a harder bar, the old books add common salt near the end so the soap separates and rises; see Thomssen's chapters on salting out.",
+        "Let it cure covered for some weeks. Test a little on the back of your hand: if it stings or feels slippery and burning, it still has free lye. Keep curing, or boil again with a little more fat.",
+        "In the Library: Soap-Making Manual (Thomssen) and Brannt, under Workshop crafts."
+      ],
+      "practice": [
+        "Name three metals lye must never touch, and the Poison Help number",
+        "Set up a leaching barrel and run one batch of lye water through twice",
+        "Do the egg test and record how much of the egg shows",
+        "Render one batch of fat and strain it clean"
+      ],
+      "needs": [
+        "Face shields and safety goggles",
+        "Nitrile gloves",
+        "Salt (iodized and non-iodized)"
+      ],
+      "families": [
+        "Candle and Soap"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Workshop crafts"
+    },
+    {
+      "key": "vinegar-from-scraps-card",
+      "kind": "quick_card",
+      "title": "Vinegar from apple scraps",
+      "summary": "Peels and cores, water and time. For cleaning and the table, never for canning.",
+      "skill": "Vinegar making",
+      "source": "USDA Farmers' Bulletin 1424, Making Vinegar in the Home and on the Farm (in the Library); Penn State Extension, Advice about vinegar",
+      "source_url": "https://extension.psu.edu/advice-about-vinegar",
+      "body": "FILL a clean crock or glass jar with apple peels and cores. Cover with water (a spoon of sugar or honey per quart helps). Cover with cloth to keep flies out.\n\nWEEK 1-3: wild yeast turns the sugar to alcohol (it bubbles). Stir daily. Strain out the scraps when it stops bubbling.\n\nWEEKS 3-8+: bacteria turn the alcohol to vinegar. A gray film (\"mother\") may form: that is good. Keep it warm, dark, covered with cloth. Taste: done when sharp and sour.\n\nMold (fuzzy, colored spots) = throw it out.\n\nNEVER use homemade vinegar for canning or pickling to keep: its acid strength is unknown. Tested recipes need 5% vinegar.",
+      "needs": [
+        "Vinegar and condiments"
+      ],
+      "families": [
+        "Brewing"
+      ],
+      "topic": "Productive Knowledge › Hunting and the table › Brewing and cider"
+    },
+    {
+      "key": "tallow-candles-card",
+      "kind": "quick_card",
+      "title": "Tallow candles from suet",
+      "summary": "Render beef suet, then dip or mold candles around cotton wicks.",
+      "skill": "Candle making for light",
+      "source": "W. T. Brannt, The Manufacture of Soap and Candles (1888), in the Library",
+      "source_url": "https://archive.org/download/practicaltreatis00bran/practicaltreatis00bran.pdf",
+      "body": "SUET: the hard fat around beef kidneys and loins. Chop small, melt slowly over low heat with a little water, strain through cloth, let it harden. Melt and strain again for a cleaner, less smelly candle.\n\nWICK: plain cotton string, braided is best. Soak in salt water or borax water and dry; it burns more evenly.\n\nDIP: tie wicks to a stick, dip in warm (not smoking) tallow, lift, let cool, dip again, 20-30 times until thick. Or MOLD: hang the wick down the middle of a tin or mold and pour.\n\nFIRE: never leave a pot of fat on the fire alone. A fat fire: lid on, heat off. NEVER water on burning fat. Never leave a lit candle alone or near children.\n\nTallow candles smoke and smell more than wax; trim the wick short.",
+      "needs": [],
+      "families": [
+        "Candle and Soap",
+        "Fire, Heat and Light"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Workshop crafts"
+    },
+    {
+      "key": "charcoal-sand-filter",
+      "kind": "guide",
+      "title": "Charcoal, sand and gravel filter",
+      "summary": "Clears dirty water so disinfection works better. It does NOT make water safe by itself: boil or bleach after.",
+      "skill": "Building water filters",
+      "source": "CDC, \"How to Make Water Safe in an Emergency\"; FM 21-76 Survival (in the Library)",
+      "source_url": "https://www.cdc.gov/water-emergency/about/index.html",
+      "steps": [
+        "Know what it does: layers of sand and charcoal take out dirt, cloudiness and some tastes and smells. They do NOT reliably remove germs or viruses. Always boil or disinfect the water afterward (guide \"Make water safe in an emergency\").",
+        "Never use water that may hold fuel, chemicals or flood water from industry: no filter or boiling can fix it.",
+        "Container: a bucket, barrel, or cut-off bottle turned upside down, with a small hole or tap at the bottom. Put a clean cloth over the hole.",
+        "Layers, from the bottom up: coarse gravel, then fine gravel, then clean sand, then crushed charcoal, then more sand on top. Use charcoal from your own wood fire (hardwood, crushed to the size of rice). Never charcoal briquettes: they hold additives.",
+        "Wash the gravel and sand first until the rinse water runs clear.",
+        "Pour water in slowly at the top so the layers are not stirred up. Throw away the first few gallons that come through.",
+        "Boil the filtered water for 1 minute (3 minutes above 6,500 feet), or treat it with unscented bleach as the bleach table says. Let it stand 30 minutes.",
+        "Change the charcoal and top sand when the water comes out slow or tastes off.",
+        "In the Library: the guide and card \"Make water safe in an emergency\" and \"Water: boil or bleach\"; FM 21-76 Survival."
+      ],
+      "practice": [
+        "Build a small bottle filter and run muddy water through it",
+        "Explain why filtered water must still be boiled or bleached",
+        "Count out the bleach for a gallon of filtered water and time 30 minutes"
+      ],
+      "needs": [
+        "Unscented household bleach",
+        "Five-gallon buckets with lids"
+      ],
+      "families": [
+        "Water"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Water works: wells, supply, purification and plumbing"
+    },
+    {
+      "key": "whitewash-card",
+      "kind": "quick_card",
+      "title": "Whitewash",
+      "summary": "Lime and water, the government way of 1925. Cheap, clean, bright paint for sheds, cellars and barns.",
+      "skill": "Whitewashing and limewash",
+      "source": "USDA Farmers' Bulletin 1452, Painting on the Farm (1925), in the Library",
+      "source_url": "https://archive.org/download/CAT87205005/farmbul1452.pdf",
+      "body": "SAFETY: quicklime gets boiling hot when water hits it and burns skin and eyes. Goggles, gloves, long sleeves; add water a little at a time; children away.\n\nEASIEST: stir water into HYDRATED lime (kept sealed from air) until it brushes like thick cream.\n\nCOMMON WHITEWASH: slake fresh quicklime in a wooden barrel, adding water a little at a time. Too little water \"scorches\" it (gritty); too much \"quenches\" it. When slaked, make a thick paste, cover with boards, stand overnight, strain through window screen, thin to brushing.\n\nNo. 1 (sheds, lasts longer): 38 lb quicklime slaked and strained, added to 15 lb salt dissolved in 7 1/2 gallons of water. Thin with water. (A 50 lb sack of hydrated lime can replace the quicklime.)\n\nNo. 2: 38 lb quicklime slaked and strained, then about 4 gallons of hot water. Stirring hard, pour in 12 lb salt and 6 oz alum dissolved in about 4 gallons of hot water, then 1 quart of molasses. Thin with water.\n\nThe 1925 bulletin also gives formulas with formaldehyde and carbolic acid: leave those out today.",
+      "needs": [
+        "Face shields and safety goggles",
+        "Salt (iodized and non-iodized)"
+      ],
+      "families": [
+        "Masonry"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Masonry, lime, brick and earth"
+    },
+    {
+      "key": "hardtack-card",
+      "kind": "quick_card",
+      "title": "Hardtack",
+      "summary": "Flour, water, salt, baked dry: the soldier's cracker that keeps for years if kept dry.",
+      "skill": "Hardtack and field bread",
+      "source": "National Park Service, Gettysburg, \"Civil War Food\" activity; Texas Historical Commission, San Jacinto Battleground hardtack recipe",
+      "source_url": "https://www.nps.gov/gett/learn/education/a-nation-at-war-additional-activities-civil-war-food.htm",
+      "body": "MIX: 2 cups flour, 3/4 to 1 cup water, 6 pinches of salt (NPS). Add water slowly: the dough should be stiff and not sticky.\n\nROLL about 1/2 inch thick. Cut 3-inch squares. Poke each one with a nail or fork, about 16 holes, all the way through.\n\nBAKE at about 375 F, roughly 30 minutes a side, until hard and dry right through. Then leave them in the oven as it cools.\n\nKEEP in a tin or sealed jar, bone dry. Damp hardtack molds and gets weevils.\n\nEAT: it is very hard. Soak in water, coffee or soup, or crumble and fry in fat.",
+      "needs": [
+        "Flour and cornmeal",
+        "Salt (iodized and non-iodized)"
+      ],
+      "families": [
+        "Milling and Baking"
+      ],
+      "topic": "Productive Knowledge › Hunting and the table › Cooking and baking"
+    },
+    {
+      "key": "pemmican",
+      "kind": "guide",
+      "title": "Pemmican",
+      "summary": "Dried lean meat pounded to powder and bound with rendered fat: the traveler's food of the North. Dry it the safe way.",
+      "skill": "Pemmican making",
+      "source": "Horace Kephart, Camping and Woodcraft, \"Concentrated food\" (in the Library); USDA FSIS, Jerky and Food Safety",
+      "source_url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/meat-fish/jerky",
+      "steps": [
+        "Use lean meat (beef, venison, bison), with the fat cut off. Fat left in the lean spoils.",
+        "Cut thin strips, as for jerky.",
+        "Make it safe (USDA): heat the strips to 160 F (poultry 165 F) by steaming or roasting, checked with a thermometer, BEFORE drying. Drying alone may not kill germs, and dried germs resist heat. Then dry at a steady 130-140 F until hard and brittle.",
+        "The old way (Kephart): strips dried in the sun two or three days, or over a fire, until brittle. Know that this skips the heat step above.",
+        "Pound the dried meat to a powder between stones, or grind it.",
+        "Render fat (beef suet or marrow): melt slowly and strain clean (Skill: Rendering fat and tallow).",
+        "Pour in enough melted fat to bind the powder into a paste. Dried berries may be added (Kephart: service berries).",
+        "Pack tight in clean bags, tins or jars, press out the air, and seal. Keep cool, dark and dry. Kephart says it kept \"for years\" in the cold North; in a warm house it keeps far less. Fat that smells sharp or sour has gone rancid: throw it out.",
+        "Eating: Kephart notes a piece the size of a fist, soaked and cooked, made a meal for two working men. It is rich: start with a little.",
+        "In the Library: Camping and Woodcraft (Kephart), \"Concentrated food\"."
+      ],
+      "practice": [
+        "Heat one batch of strips to 160 F with a thermometer, then dry them",
+        "Render a pound of suet and strain it clean",
+        "Make a small batch, label it with the date, and check it monthly"
+      ],
+      "needs": [
+        "Thermometers (digital and backup)"
+      ],
+      "families": [
+        "Food Preservation",
+        "Butchery"
+      ],
+      "topic": "Productive Knowledge › Hunting and the table › Preserving and storing"
+    },
+    {
+      "key": "clay-bank-oven",
+      "kind": "guide",
+      "title": "Clay-bank oven",
+      "summary": "Kephart's camp oven: dug into a clay bank, fired hot, then raked out and baked in.",
+      "skill": "Building an oven or rocket stove",
+      "source": "Horace Kephart, Camping and Woodcraft, \"Clay oven\" (in the Library)",
+      "source_url": "https://archive.org/download/campingwoodcraft00kephrich/campingwoodcraft00kephrich_bw.pdf",
+      "steps": [
+        "Find a clay bank or a steep knoll of clay soil, away from roots and dry grass.",
+        "Dig the bank down to a straight, vertical face.",
+        "About 4 feet back from the face, drive a stake 4 or 5 inches thick straight down to where the oven floor will be, then pull it out. The hole is the chimney. Drive the stake BEFORE you dig the oven, or the shock may cave in the roof.",
+        "From the bottom of the face, dig a tunnel straight back to the chimney hole. Keep the door small, but widen the inside and arch its roof.",
+        "Wet the whole inside, smooth it, and build a small fire to dry and harden it slowly.",
+        "To bake: burn split hardwood in it hard for an hour or two. Rake out the coals, lay the dough on broad green leaves (or a board), put it in, and close the door.",
+        "Never leave the fire alone, and never dig into a bank that might slide. Keep children away from the chimney hole.",
+        "In the Library: Camping and Woodcraft (Kephart): reflector and Dutch ovens on the same pages."
+      ],
+      "practice": [
+        "Choose a safe bank and mark where the chimney stake goes",
+        "Fire the oven and time how long it holds baking heat",
+        "Bake one loaf and note the time"
+      ],
+      "needs": [],
+      "families": [
+        "Masonry",
+        "Cooking",
+        "Navigation and Outdoor Skills"
+      ],
+      "topic": "Productive Knowledge › Hunting and the table › Cooking and baking"
+    },
+    {
+      "key": "spring-box",
+      "kind": "guide",
+      "title": "A spring box and gravity water",
+      "summary": "Catch a hillside spring in a covered box and let gravity carry it downhill. Spring water still needs testing or treating.",
+      "skill": "Spring development and gravity water",
+      "source": "USDA NRCS Conservation Practice Standard 574, Spring Development; CDC, \"How to Make Water Safe in an Emergency\"",
+      "source_url": "https://www.nrcs.usda.gov/resources/guides-and-instructions/spring-development-no-574-conservation-practice-standard",
+      "steps": [
+        "Check first: the spring must be yours to use, and your state may have rules (NRCS: each state has its own standard). Ask your local USDA conservation office; they help for free.",
+        "Find where the water comes out of the ground. Dig back to firm ground at the true source so the box catches it before it soaks away.",
+        "Build a spring box (concrete, stone or a sealed tank) around the source: it collects the water and lets sand settle. Give it a tight cover and an overflow pipe so it never backs up.",
+        "Keep animals and surface water out: fence the area (NRCS), dig a ditch above it so rain runoff goes around, and keep latrines, manure and fuel well away and downhill.",
+        "Pipe it downhill to a storage tank lower than the spring. Water runs by gravity alone: every foot the tank sits below the box adds pressure.",
+        "Protect the pipe and box from freezing (bury the pipe below frost) and from floods and traffic (NRCS).",
+        "Test the water at a lab before drinking it, and again after floods. Until then, boil or disinfect it (guide \"Make water safe in an emergency\").",
+        "Clean the box of sediment once or twice a year and check the cover and overflow.",
+        "In the Library: FM 10-52 Water Supply and the well and water books under Water works."
+      ],
+      "practice": [
+        "Walk your land after rain and mark any seeps or springs",
+        "Sketch a box, overflow, pipe and tank, with the fall in feet",
+        "Find your county conservation office and your state water-testing lab"
+      ],
+      "needs": [
+        "Unscented household bleach"
+      ],
+      "families": [
+        "Water",
+        "Plumbing"
+      ],
+      "topic": "Productive Knowledge › Armament: building, tools and machines › Water works: wells, supply, purification and plumbing"
+    },
+    {
+      "key": "flax-to-linen",
+      "kind": "guide",
+      "title": "Flax to linen",
+      "summary": "Grow, pull, ret, break, scutch and hackle flax into fiber ready to spin.",
+      "skill": "Flax growing and linen",
+      "source": "USDA Farmers' Bulletin 669, Fiber Flax (1915), in the Library",
+      "source_url": "https://archive.org/download/CAT87203102/farmbul0669.pdf",
+      "steps": [
+        "Grow fiber flax (not seed flax) on clean, weed-free ground: weeds must be picked out of the fiber later. It follows clover or sod well. Sow thick so the stems grow tall and straight.",
+        "Harvest by pulling, roots and all, when the lower stem turns yellow. Pulled flax gives more and better fiber than cut flax (FB 669). Tie in bundles and stand them to dry.",
+        "Take off the seed heads (rippling): pull the tops through a coarse comb. Save the best seed for next year from a weeded patch left to ripen fully.",
+        "Ret it: this rots the gum that holds the fiber to the woody stem. Dew retting: spread the straw in thin, straight rows on a meadow and let rain and dew work for 2 to 8 weeks, turning once. Water retting (6 to 15 days in a pond) is faster but must be watched closely: a few hours too long spoils it.",
+        "It is retted when the fiber peels away from the stem easily. Dry the straw thoroughly.",
+        "Break: crush the dry straw so the woody core shatters into short pieces (shives) while the tough fiber stays whole.",
+        "Scutch: beat a handful at a time with a wooden blade to knock the shives out.",
+        "Hackle: draw the fiber through combs of steel pins, coarse to fine. The long fiber is \"line\" for fine linen; the short tangles are \"tow\" for coarse cloth and rope.",
+        "Spin, then weave. FB 669 warns that retting should be learned beside someone who has done it.",
+        "In the Library: Fiber Flax (FB 669); Hand-Loom Weaving (Hooper); Textiles (Woolman)."
+      ],
+      "practice": [
+        "Grow a small bed of fiber flax and pull it by hand",
+        "Dew-ret one bundle and test it each week",
+        "Break, scutch and hackle one handful and weigh the line and tow"
+      ],
+      "needs": [],
+      "families": [
+        "Textiles and Sewing",
+        "Farming and Animal Care"
+      ],
+      "topic": "Productive Knowledge › Fabric-making › Spinning, weaving and dyeing"
+    },
+    {
+      "key": "wood-ash-garden-card",
+      "kind": "quick_card",
+      "title": "Wood ash on the garden",
+      "summary": "Wood ash sweetens sour soil and adds potash. Use a little, and not where potatoes grow.",
+      "skill": "Using wood ash in the garden",
+      "source": "University of Wisconsin Extension, \"Using wood ash in the home garden\"; Purdue Extension, \"Wood ash in the garden\"",
+      "source_url": "https://hort.extension.wisc.edu/articles/using-wood-ash-in-the-home-garden",
+      "body": "WHAT IT DOES: raises soil pH like lime, and adds potassium and calcium. It has no nitrogen.\n\nTEST FIRST: only for soil below pH 6.5. On soil that is already sweet (alkaline) it does harm.\n\nHOW MUCH: about 5 to 10 pounds per 100 square feet a year, spread thin and worked in. Never more than about 20 pounds.\n\nNOT for potatoes (higher pH brings potato scab), blueberries, azaleas or other acid lovers.\n\nONLY clean wood ash: no coal, charcoal briquettes, painted, treated or trash ash.\n\nPESTS: a ring of dry ash around a plant can keep slugs and snails off until it rains. Keep it off leaves.\n\nWear gloves and a mask: fresh ash is caustic and the dust stings eyes.",
+      "needs": [
+        "Work gloves (leather)"
+      ],
+      "families": [
+        "Gardening and Seed"
+      ],
+      "topic": "Productive Knowledge › Agriculture › Soil and compost"
+    },
+    {
+      "key": "pioneer-homestead-system",
+      "kind": "guide",
+      "title": "Pioneer skills: the homestead as one system",
+      "summary": "Twenty frontier skills and where each lives in this Library, and how the waste of one feeds the next.",
+      "skill": "Homestead systems design",
+      "source": "Written for this app; each skill links to its source in the Library",
+      "steps": [
+        "Think in loops, not lists (Principles: Systems Thinking). On a frontier homestead the waste of one task was the supply of another. The fire makes ash; ash makes lye and sweetens the garden; the butchering gives meat, hide, fat and brains; fat makes soap and candles; scraps make vinegar; the garden gives seed for next year.",
+        "Heat and light: tallow candles (card \"Tallow candles from suet\"); clay ovens (guide \"Clay-bank oven\").",
+        "Cleanliness: lye soap (guide \"Lye soap from wood ash and fat\"); whitewash for cabins, cellars and coops (card \"Whitewash\").",
+        "Water: charcoal and sand filter (guide), then boil or bleach; springs and gravity water (guide \"A spring box and gravity water\").",
+        "Keeping food: root cellaring (Home Storage of Vegetables and Fruits, FB 1939); smoking and curing meat (Pork on the Farm, FB 1186); fermenting vegetables into sauerkraut (USDA canning guide 6); vinegar (card, and FB 1424); hardtack (card); pemmican (guide); sourdough starter (Bread and Bread Making, FB 389).",
+        "Garden and seed: seed saving (Saving Vegetable Seeds, FB 884); wood ash on the garden (card).",
+        "Medicine: willow bark and mullein (Herbs and fungi: read both tiers and the look-alike warnings).",
+        "Hide and fiber: brain tanning and other tanning (Home Tanning of Leather, FB 1334); flax to linen (guide, and Fiber Flax, FB 669).",
+        "Game without a gun: deadfalls and snares (Deadfalls and Snares, Harding); Steel Traps (Harding). Know your state's trapping laws.",
+        "The whole: Ten Acres Enough (Morris, 1864) shows one family running a small farm as a single business; Camping and Woodcraft (Kephart) the same in the woods.",
+        "Who does what: put these skills on household profiles (Household › What they bring) so the Village knows who can teach them."
+      ],
+      "practice": [
+        "Draw your own homestead loop: what each task uses and what it leaves over",
+        "Pick three skills from this list nobody in the household has, and plan to learn one this season"
+      ],
+      "needs": [],
+      "families": [
+        "Leadership, Planning and Community",
+        "Farming and Animal Care"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Preparedness"
+    },
+    {
+      "key": "depression-thrift",
+      "kind": "guide",
+      "title": "Making do: thrift from the Depression years",
+      "summary": "How American families stretched food, clothes and money in the 1930s, from the government's own bulletins.",
+      "skill": "Thrift and making do",
+      "source": "USDA Farmers' Bulletin 1757, Diets to Fit the Family Income (1936); ABC's of Mending (FB 1925, 1942); Selections from Aunt Sammy's Radio Recipes (USDA), all in the Library",
+      "source_url": "https://archive.org/download/CAT87205828/farmbul1757.pdf",
+      "steps": [
+        "Plan meals from what money there is, not from wants. Diets to Fit the Family Income gives food plans at four levels of cost, with how much of each food a family needs per week. Start from the cheapest plan that still covers everyone.",
+        "Spend first on the foods that carry the most: milk (or dried milk) for children, whole grains and flour, dried beans and peas, potatoes, and the cheapest vegetables in season. Meat is stretched, not dropped: soups, stews, gravies and hash.",
+        "Cook from scratch and waste nothing: bread from flour, soup from bones, stale bread into puddings and stuffing, leftovers into hash and pies (Aunt Sammy's recipes).",
+        "Grow and keep what you can: a garden, chickens, home canning and drying (see Preserving and storing).",
+        "Mend before it tears further: darn socks, patch elbows and knees, turn collars and cuffs, and remake big clothes into small ones (ABC's of Mending). Save buttons, zippers and good cloth from worn-out clothes.",
+        "\"Use it up, wear it out, make it do, or do without.\" Before buying, ask: can it be repaired, borrowed, traded, or done without?",
+        "Share the load: Depression families pooled work, tools and food with neighbors and church. See the Village: Requests, the Aid ledger, and the Table.",
+        "Keep simple accounts: write down every penny in and out for a month (see Accounts: Farm Bookkeeping)."
+      ],
+      "practice": [
+        "Price a week of meals on the cheapest food plan for your household",
+        "Darn one sock and patch one pair of trousers",
+        "Make one meal entirely from leftovers"
+      ],
+      "needs": [
+        "Flour and cornmeal"
+      ],
+      "families": [
+        "Money, Records and Trade",
+        "Cooking",
+        "Textiles and Sewing"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Accounts"
+    },
+    {
+      "key": "without-a-home-first-days",
+      "kind": "guide",
+      "title": "Without a home: the first days",
+      "summary": "Where to find shelter, food and help; how to keep your papers, phone and health when you have nowhere to live.",
+      "skill": "Staying safe without shelter",
+      "source": "211 (United Way); Social Security Administration; CDC, Where to Write for Vital Records; USDA SNAP; Poison Help (HRSA)",
+      "source_url": "https://www.211.org/",
+      "steps": [
+        "Call or text 211, any time, from any phone. It is free and connects you to local shelters, warming and cooling centers, meals, showers and help with rent.",
+        "In danger now, or someone is hurt: call 911.",
+        "Keep your papers on your body, in a zip bag: ID, Social Security card, birth certificate, medical list, phone numbers on paper. Photograph them too.",
+        "Lost papers: a Social Security card is replaced free (ssa.gov or 1-800-772-1213; never pay a company for it). A birth certificate comes from the vital records office of the state where you were born (CDC \"Where to Write for Vital Records\").",
+        "Food: food banks and meal sites (ask 211). SNAP (food stamps) does not require a home address.",
+        "Mail: ask the post office about General Delivery, or use a shelter or church address.",
+        "Phone: charge it at libraries and shelters; keep a paper list of key numbers in case it dies.",
+        "Health: community health centers treat people who cannot pay. Keep medicines dry and with you; write down what you take.",
+        "Stay with people you trust when you can. Keep valuables on you, not in a bag you might put down. Sleep in lit places, not alone.",
+        "Never heat a tent, car or closed space with a grill, camp stove or generator: the carbon monoxide kills silently (guide \"Carbon monoxide safety\").",
+        "Wet feet, cold and heat are the quiet dangers outside: see the three cards beside this guide."
+      ],
+      "practice": [
+        "Put your household's IDs and key numbers in one waterproof bag",
+        "Save 211 and Poison Help (1-800-222-1222) in every phone"
+      ],
+      "needs": [
+        "Copies of important documents (waterproof)"
+      ],
+      "families": [
+        "Navigation and Outdoor Skills",
+        "Leadership, Planning and Community"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Without a home"
+    },
+    {
+      "key": "without-a-home-cold-card",
+      "kind": "quick_card",
+      "title": "Cold without shelter",
+      "summary": "Signs of hypothermia and frostbite, and what to do.",
+      "skill": "Staying safe without shelter",
+      "source": "CDC, Preventing Frostbite; CDC, Prevent Hypothermia and Frostbite",
+      "source_url": "https://www.cdc.gov/winter-weather/prevention/preventing-frostbite.html",
+      "body": "GET INSIDE: call or text 211 for warming centers and shelters.\n\nDRESS: layers, wool or synthetics (cotton holds wet), hat, gloves, dry socks. Wet clothes steal heat: change them.\n\nHYPOTHERMIA signs: shivering, exhaustion, confusion, clumsy hands, slurred speech, drowsiness. It is an EMERGENCY: call 911. Get the person somewhere warm, wet clothes off, warm the center of the body first (chest, neck, head, groin) with blankets or skin-to-skin.\n\nFROSTBITE signs: redness or pain first; then white or grayish-yellow skin that feels firm or waxy, and numbness. Warm it in warm (not hot) water. Do NOT rub it, and no heating pad or fire: numb skin burns.\n\nNEVER heat a tent or car with a grill, stove or generator.",
+      "needs": [
+        "Emergency blankets",
+        "Wool socks",
+        "Wool blankets"
+      ],
+      "families": [
+        "First Aid and Medicine",
+        "Navigation and Outdoor Skills"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Without a home"
+    },
+    {
+      "key": "without-a-home-heat-card",
+      "kind": "quick_card",
+      "title": "Heat without shelter",
+      "summary": "Heat exhaustion and heat stroke: the signs and what to do.",
+      "skill": "Staying safe without shelter",
+      "source": "CDC NIOSH, Heat-related illnesses",
+      "source_url": "https://www.cdc.gov/niosh/heat-stress/about/illnesses.html",
+      "body": "FIND COOL: libraries, cooling centers (call or text 211), shade. Drink water often, before you feel thirsty.\n\nHEAT EXHAUSTION: heavy sweat; cold, pale, clammy skin; fast weak pulse; nausea; cramps; weakness; dizziness; headache. Move to a cooler place, lie down, loosen clothes, cool wet cloths, sip water. Vomiting that does not stop: get medical help.\n\nHEAT STROKE (EMERGENCY, call 911): body very hot (103 F or more); hot, red, dry or damp skin; fast strong pulse; confusion; passing out. Cool them while you wait: cold wet cloths or ice on head, neck, armpits and groin, or soak their clothes. Do not give drinks to someone confused or passed out.",
+      "needs": [
+        "Oral rehydration salts"
+      ],
+      "families": [
+        "First Aid and Medicine",
+        "Navigation and Outdoor Skills"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Without a home"
+    },
+    {
+      "key": "without-a-home-feet-card",
+      "kind": "quick_card",
+      "title": "Wet feet: trench foot",
+      "summary": "Feet that stay wet for days get trench foot. Dry socks prevent it.",
+      "skill": "Staying safe without shelter",
+      "source": "CDC, Preventing Trench Foot or Immersion Foot",
+      "source_url": "https://www.cdc.gov/natural-disasters/psa-toolkit/preventing-trench-foot-or-immersion-foot.html",
+      "body": "IT HAPPENS when feet stay wet and cold for a long time, even when it is not freezing.\n\nSIGNS: pain, swelling, a heavy feeling, numbness, skin red then pale or blotchy. Later blisters and sores.\n\nPREVENT: keep feet clean and dry. Change into dry socks every day, more when wet. Carry a spare pair in a plastic bag. Take shoes off to air the feet whenever you can, and sleep with bare feet raised.\n\nTREAT: dry the feet, warm them (soak in warm water about 5 minutes), raise them, and see a clinic. Check feet every day for sores.",
+      "needs": [
+        "Wool socks",
+        "Sturdy work boots"
+      ],
+      "families": [
+        "First Aid and Medicine",
+        "Hygiene and Sanitation"
+      ],
+      "topic": "Practical Knowledge › Economics: running the household › Without a home"
+    }
+  ]
+}

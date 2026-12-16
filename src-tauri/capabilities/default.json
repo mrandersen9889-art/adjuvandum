@@ -1,0 +1,16 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The only native abilities the interface may use: its own commands, the Save dialog for user-requested exports, the Open dialog for files and folders the household chooses (Community: cards, packages, the courier stick), and closing the Table's own window and the second window (aside).",
+  "windows": [
+    "main",
+    "table",
+    "aside"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-close",
+    "dialog:allow-save",
+    "dialog:allow-open"
+  ]
+}

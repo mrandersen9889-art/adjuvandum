@@ -1,0 +1,194 @@
+{
+  "about": "Safe combinations for Inventory › Fuel & Heating (author, 2026-12-10: 'I leave that to you to build a cite database so we do not injure anyone'). Each rule matches a burner by what it is for, the fuel it burns, the burner from the list, and where it runs (indoors; indoors, installed and vented to the outside; or outdoors). Every rule quotes its source word for word. Tier 1: government and standards bodies. Tier 2: makers and other independent sources (author: 'Like the Health section with the herbals, I would tier this'). A combination a rule calls unsafe is refused unless the household acknowledges the risk twice. A combination no rule covers is never guessed: it says no safe use is on file.",
+  "tiers": {
+    "1": "Government and standards bodies",
+    "2": "Makers and other independent sources"
+  },
+  "places": {
+    "indoors": "Indoors (a room of the home, a basement, an attached garage)",
+    "vented": "Indoors, installed and vented to the outside by its maker's instructions and local codes",
+    "outdoors": "Outdoors"
+  },
+  "sources": {
+    "cdc_co": { "tier": 1, "publisher": "Centers for Disease Control and Prevention (National Center for Environmental Health)", "title": "Carbon Monoxide (CO) Poisoning Basics", "url": "https://www.cdc.gov/carbon-monoxide/about/index.html", "read": "2026-12-10" },
+    "ready_power": { "tier": 1, "publisher": "Ready.gov (FEMA)", "title": "Power Outages", "url": "https://www.ready.gov/power-outages", "read": "2026-12-10" },
+    "cpsc_portable": { "tier": 1, "publisher": "U.S. Consumer Product Safety Commission", "title": "Portable Heaters & Camping Equipment", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Portable-Heaters--Camping-Equipment", "read": "2026-12-10" },
+    "cpsc_fact": { "tier": 1, "publisher": "U.S. Consumer Product Safety Commission", "title": "Carbon Monoxide Fact Sheet", "url": "https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet", "read": "2026-12-05" },
+    "cpsc_charcoal": { "tier": 1, "publisher": "U.S. Consumer Product Safety Commission", "title": "Charcoal (Carbon Monoxide Information Center)", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Carbon-Monoxide-Information-Center/Charcoal", "read": "2026-12-05" },
+    "usfa_heating": { "tier": 1, "publisher": "U.S. Fire Administration (FEMA)", "title": "Heating Fire Safety", "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/heating/", "read": "2026-12-10" },
+    "usfa_garage": { "tier": 1, "publisher": "U.S. Fire Administration (FEMA)", "title": "Basement and Garage Fire Safety", "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/basement-and-garage/", "read": "2026-12-10" },
+    "epa_burnwise": { "tier": 1, "publisher": "U.S. Environmental Protection Agency (Burn Wise; no longer updated after October 30, 2025)", "title": "Best Wood-Burning Practices", "url": "https://www.epa.gov/burnwise/best-wood-burning-practices", "read": "2026-12-10" },
+    "mrheater_home": { "tier": 2, "publisher": "Mr. Heater (Enerco Group), the maker", "title": "Mr. Heater: Keep Warm. Stay Comfortable. (home page, Buddy heaters)", "url": "https://mrheater.com/", "read": "2026-12-10" },
+    "mrheater_buddy": { "tier": 2, "publisher": "Mr. Heater (Enerco Group), the maker", "title": "MH9BX Portable Buddy Heater (product page and specifications)", "url": "https://mrheater.com/portable-buddy-heater.html", "read": "2026-12-07" },
+    "lanternnet_fuel": { "tier": 2, "publisher": "W.T. Kirkman Lanterns (lanternnet.com), the Dietz importer", "title": "Lamp Oil Guide: Safe Fuels for Oil Lamps & Lanterns", "url": "https://lanternnet.com/lantern-lamp-fuel/", "read": "2026-12-10" },
+    "wiki_woodgas": { "tier": 2, "publisher": "Wikipedia", "title": "Wood gas stove", "url": "https://en.wikipedia.org/wiki/Wood_gas_stove", "read": "2026-12-05" },
+    "esbit": { "tier": 2, "publisher": "Esbit, the maker", "title": "Solid fuel tablets (product information)", "url": "https://www.esbit.de/", "read": "2026-12-05" }
+  },
+  "rules": [
+    {
+      "id": "charcoal_indoors",
+      "when": { "fuels": ["Charcoal"], "places": ["indoors", "vented"] },
+      "verdict": "unsafe",
+      "say": "Charcoal gives off carbon monoxide: never indoors, in a garage, vehicle or tent.",
+      "quotes": [
+        { "source": "cdc_co", "quote": "Never burn charcoal indoors. Burning charcoal - red, gray, black, or white - gives off CO." },
+        { "source": "cpsc_charcoal", "quote": "Never burn charcoal inside a home, garage, vehicle or tent; use charcoal grills outside only." }
+      ]
+    },
+    {
+      "id": "camp_stove_indoors",
+      "when": { "purposes": ["cook"], "fuels": ["Propane", "Butane", "Isobutane blend", "White gas", "Alcohol", "Gasoline", "Diesel", "Solid fuel tablets"], "places": ["indoors"] },
+      "verdict": "unsafe",
+      "lifted_by_maker": true,
+      "say": "A portable camp stove is not for indoors.",
+      "quotes": [
+        { "source": "cdc_co", "quote": "Never use a portable gas camp stove indoors." },
+        { "source": "cpsc_fact", "quote": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space." }
+      ]
+    },
+    {
+      "id": "camp_light_indoors",
+      "when": { "purposes": ["light"], "fuels": ["Propane", "Butane", "Isobutane blend", "White gas", "Gasoline"], "places": ["indoors"] },
+      "verdict": "unsafe",
+      "lifted_by_maker": true,
+      "say": "A gas camping lantern is not for indoors.",
+      "quotes": [
+        { "source": "cpsc_fact", "quote": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space." }
+      ]
+    },
+    {
+      "id": "portable_heater_indoors_unknown",
+      "when": { "purposes": ["heat"], "fuels": ["Propane", "Butane", "Isobutane blend", "White gas", "Gasoline", "Diesel"], "places": ["indoors"] },
+      "verdict": "check",
+      "lifted_by_maker": true,
+      "say": "Indoors only if its maker says it is made for an enclosed space: read its label and manual. No such statement is on file for this one.",
+      "quotes": [
+        { "source": "cpsc_fact", "quote": "Never use portable fuel-burning camping equipment inside a home, garage, vehicle or tent unless it is specifically designed for an enclosed space." }
+      ]
+    },
+    {
+      "id": "buddy_indoor_safe",
+      "when": { "devices": ["mrheater_buddy", "mrheater_little_buddy", "mrheater_big_buddy"], "places": ["indoors", "vented"] },
+      "verdict": "maker_indoor",
+      "say": "Its maker sells it as indoor safe.",
+      "quotes": [
+        { "source": "mrheater_home", "quote": "INDOOR SAFE PORTABLE RADIANT HEATERS" },
+        { "source": "mrheater_buddy", "quote": "Sold as indoor safe, with an oxygen depletion sensor and a tip-over shut-off" }
+      ]
+    },
+    {
+      "id": "gasoline_in_kerosene",
+      "when": { "device_fuels": ["Kerosene"], "fuels": ["Gasoline", "White gas", "Diesel"] },
+      "verdict": "unsafe",
+      "say": "A kerosene heater or lamp takes only water-clear 1-K kerosene: never gasoline, white gas or diesel.",
+      "quotes": [
+        { "source": "cpsc_portable", "quote": "Make sure to use only water-clear 1-K grade kerosene. Never use gasoline." },
+        { "source": "lanternnet_fuel", "quote": "Diesel and Aviation fuel should not be used in any wick lamp or lantern" },
+        { "source": "lanternnet_fuel", "quote": "Dangerous Fuels Include: Gasoline, Coleman Fuel, White Gas" }
+      ]
+    },
+    {
+      "id": "kerosene_indoors",
+      "when": { "fuels": ["Kerosene"], "purposes": ["heat", "light"], "places": ["indoors"] },
+      "verdict": "caution",
+      "say": "Use only 1-K kerosene, never while people sleep, and turn it off when leaving the room.",
+      "quotes": [
+        { "source": "cpsc_portable", "quote": "Make sure to use only water-clear 1-K grade kerosene. Never use gasoline." },
+        { "source": "cpsc_portable", "quote": "Never use fuel-burning portable heaters or lanterns while sleeping in enclosed areas such as tents, campers and vehicles." },
+        { "source": "usfa_heating", "quote": "Turn space heaters off when leaving the room or going to bed." },
+        { "source": "lanternnet_fuel", "quote": "As a result, we don't recommend burning Kerosene indoors as it's generally regarded as a bad smell." }
+      ]
+    },
+    {
+      "id": "wood_gas_indoors",
+      "when": { "rows": ["wood_gas"], "places": ["indoors"] },
+      "verdict": "unsafe",
+      "say": "A wood-gas stove is for outdoors or a partly enclosed space, not a room.",
+      "quotes": [{ "source": "wiki_woodgas", "quote": "Proven designs are used outdoors or in a partly enclosed space." }]
+    },
+    {
+      "id": "solid_fuel_unvented",
+      "when": { "fuels": ["Wood", "Wood pellets", "Corn", "Coal", "Other", "Heating oil", "Biodiesel", "Vegetable oil", "Biogas"], "purposes": ["cook", "heat"], "places": ["indoors"] },
+      "verdict": "unsafe",
+      "say": "Indoors only in a stove installed and vented to the outside: choose 'installed and vented' if it is.",
+      "quotes": [
+        { "source": "cpsc_fact", "quote": "Never operate unvented fuel-burning appliances in a room where people are sleeping." },
+        { "source": "cpsc_fact", "quote": "Outdoors, or a stove installed and vented by the maker's instructions and local codes." }
+      ]
+    },
+    {
+      "id": "vented_yearly",
+      "when": { "places": ["vented"] },
+      "verdict": "caution",
+      "say": "Have it and its chimney cleaned and inspected every year.",
+      "quotes": [
+        { "source": "cdc_co", "quote": "Have your chimney checked or cleaned every year." },
+        { "source": "usfa_heating", "quote": "Maintain heating equipment and chimneys by having them cleaned and inspected each year by a professional." }
+      ]
+    },
+    {
+      "id": "wood_burning",
+      "when": { "fuels": ["Wood"], "places": ["vented", "outdoors"] },
+      "verdict": "caution",
+      "say": "Burn only dry, seasoned wood; never trash or painted or treated wood; ashes into a covered metal container.",
+      "quotes": [
+        { "source": "epa_burnwise", "quote": "Burn only dry, split, well-seasoned wood." },
+        { "source": "epa_burnwise", "quote": "Coated, painted, and pressure-treated wood" },
+        { "source": "epa_burnwise", "quote": "Regularly remove ashes into a covered, metal container." }
+      ]
+    },
+    {
+      "id": "indoor_any",
+      "when": { "places": ["indoors", "vented"] },
+      "verdict": "caution",
+      "say": "Carbon monoxide alarms near every sleeping area, and anything that can burn kept 3 feet away.",
+      "quotes": [
+        { "source": "cdc_co", "quote": "Install battery-operated or battery back-up CO detectors near every sleeping area in your home." },
+        { "source": "usfa_heating", "quote": "Keep anything that can burn at least 3 feet from all heat sources including fireplaces, wood stoves, radiators, space heaters or candles." }
+      ]
+    },
+    {
+      "id": "outdoor_portable",
+      "when": { "purposes": ["cook", "heat", "light"], "places": ["outdoors"] },
+      "verdict": "caution",
+      "say": "Not in a tent, camper or vehicle while people sleep.",
+      "quotes": [{ "source": "cpsc_portable", "quote": "Never use fuel-burning portable heaters or lanterns while sleeping in enclosed areas such as tents, campers and vehicles." }]
+    },
+    {
+      "id": "generator_indoors",
+      "when": { "purposes": ["generator"], "places": ["indoors", "vented"] },
+      "verdict": "unsafe",
+      "say": "A generator never runs inside the home or garage, even with doors and windows open.",
+      "quotes": [
+        { "source": "cdc_co", "quote": "Never use a generator inside your home or garage, even if doors and windows are open." },
+        { "source": "ready_power", "quote": "Use a generator, but ONLY outdoors and away from windows." }
+      ]
+    },
+    {
+      "id": "generator_outdoors",
+      "when": { "purposes": ["generator"] },
+      "verdict": "caution",
+      "say": "Outdoors, more than 20 feet from windows, doors and vents; let it cool before refueling; CO alarms on every level.",
+      "quotes": [
+        { "source": "cdc_co", "quote": "Operate your generator outdoors more than 20 feet from windows, doors, and vents to avoid CO poisoning" },
+        { "source": "ready_power", "quote": "Generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages." },
+        { "source": "ready_power", "quote": "Let the generator cool before refueling. Fuel spilled on hot engine parts can ignite." },
+        { "source": "ready_power", "quote": "Install working carbon monoxide detectors on every level of your home." }
+      ]
+    },
+    {
+      "id": "vehicle_garage",
+      "when": { "purposes": ["vehicle"] },
+      "verdict": "caution",
+      "say": "Never run it inside a garage attached to the house, even with the door open.",
+      "quotes": [{ "source": "cdc_co", "quote": "Never run your car or truck inside a garage that is attached to a house, even with the garage door open." }]
+    }
+  ],
+  "never": [
+    { "say": "Never heat the home with a gas oven or any oven.", "quotes": [{ "source": "cdc_co", "quote": "Never heat your house with a gas oven." }, { "source": "usfa_heating", "quote": "Never use an oven to heat your home." }] },
+    { "say": "Never start a fire with gasoline, kerosene or charcoal starter.", "quotes": [{ "source": "epa_burnwise", "quote": "Never start a fire with gasoline, kerosene, or charcoal starter." }] },
+    { "say": "Store gasoline, propane and oil in a shed away from the home.", "quotes": [{ "source": "usfa_garage", "quote": "Store oil, gasoline, paints, propane and varnishes in a shed away from your home." }] },
+    { "say": "No flameless chemical heaters indoors.", "quotes": [{ "source": "cdc_co", "quote": "Do not use portable flameless chemical heaters indoors." }] },
+    { "say": "Never burn trash, plastics or painted or treated wood.", "quotes": [{ "source": "epa_burnwise", "quote": "Household trash, including cardboard, plastics, foam and the colored ink on magazines, boxes, and wrappers" }] }
+  ]
+}

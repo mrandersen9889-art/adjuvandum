@@ -1,0 +1,265 @@
+{
+  "about": "What too little or too much of a nutrient can cause: short general information from MedlinePlus (U.S. National Library of Medicine) health encyclopedia articles, read 2026-12-07; not medical advice. Each line is a plain-English summary of the article's own words. A null means the article gives no line for that side. Manganese, molybdenum and choline have no MedlinePlus encyclopedia article, so the app gives no line for them rather than one from memory.",
+  "nutrients": {
+    "vitamin_a_ug": {
+      "too_little": "More risk of eye problems, such as night blindness and damage to the cornea (xerophthalmia).",
+      "too_much": "It can build up in the body and cause serious health problems.",
+      "source": {
+        "title": "Vitamin A",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002400.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "vitamin_d_ug": {
+      "too_little": "Weakened bones: osteomalacia or osteoporosis in adults, rickets in children.",
+      "too_much": "The intestines absorb too much calcium, which can raise blood calcium and lead to kidney damage, kidney stones and calcium deposits in soft tissue.",
+      "source": {
+        "title": "Vitamin D",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002405.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "vitamin_e_mg": {
+      "too_little": "Low intake may lead to hemolytic anemia in premature babies.",
+      "too_much": "High doses of vitamin E supplements might increase the risk of bleeding in the brain.",
+      "source": {
+        "title": "Vitamin E",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002406.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "vitamin_k_ug": {
+      "too_little": "More bruising and bleeding; deficiency is very rare.",
+      "too_much": null,
+      "source": {
+        "title": "Vitamin K",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002407.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "vitamin_c_mg": {
+      "too_little": "Anemia, bleeding gums, easy bruising and other signs; the severe form is scurvy.",
+      "too_much": "More than 2,000 mg a day is not recommended: stomach upset and diarrhea, and rarely kidney stones.",
+      "source": {
+        "title": "Vitamin C",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002404.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "thiamin_mg": {
+      "too_little": "Weakness, fatigue, confusion, psychosis and nerve damage.",
+      "too_much": "No known poisoning from too much thiamin.",
+      "source": {
+        "title": "Thiamin",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002401.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "riboflavin_mg": {
+      "too_little": "In severe deficiency: anemia, mouth or lip sores, skin complaints, sore throat, swollen mucous membranes.",
+      "too_much": "No known poisoning from riboflavin.",
+      "source": {
+        "title": "Riboflavin",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002411.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "niacin_mg": {
+      "too_little": "Pellagra: digestive problems, inflamed skin and poor mental function.",
+      "too_much": "Higher blood sugar, liver damage, peptic ulcers and skin rashes.",
+      "source": {
+        "title": "Niacin",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002409.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "vitamin_b6_mg": {
+      "too_little": "Confusion, depression, irritability, mouth and tongue sores, and nerve damage in the hands and feet.",
+      "too_much": "Large doses: trouble coordinating movement, numbness and changes in the senses.",
+      "source": {
+        "title": "Vitamin B6",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002402.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "folate_ug": {
+      "too_little": "Diarrhea, gray hair, mouth ulcers, peptic ulcer, poor growth, a swollen tongue, and certain types of anemia.",
+      "too_much": "Avoid more than 1,000 mcg of folic acid a day; high folic acid can hide a vitamin B12 deficiency.",
+      "source": {
+        "title": "Folic acid in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002408.htm",
+        "reviewed": "2025-02-03"
+      }
+    },
+    "vitamin_b12_ug": {
+      "too_little": "Anemia, loss of balance, numbness or tingling, weakness, and dementia.",
+      "too_much": null,
+      "source": {
+        "title": "Vitamin B12",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002403.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "pantothenic_acid_mg": {
+      "too_little": "Very rare, but can cause a tingling feeling in the feet.",
+      "too_much": "Large doses do not cause symptoms, other than possibly diarrhea.",
+      "source": {
+        "title": "Pantothenic acid and biotin",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002410.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "biotin_ug": {
+      "too_little": "Skin rashes, hair loss and brittle nails.",
+      "too_much": "No known toxic symptoms from biotin.",
+      "source": {
+        "title": "Pantothenic acid and biotin",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002410.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "calcium_mg": {
+      "too_little": "Over a long time, osteoporosis and other disorders.",
+      "too_much": "Over a long time, a higher risk of kidney stones in some people.",
+      "source": {
+        "title": "Calcium in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002412.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "chromium_ug": {
+      "too_little": "May be seen in people with impaired glucose tolerance.",
+      "too_much": "Toxicity is not common: little is absorbed and much is excreted.",
+      "source": {
+        "title": "Chromium in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002418.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "copper_ug": {
+      "too_little": "Anemia and osteoporosis.",
+      "too_much": "In large amounts, copper is poisonous.",
+      "source": {
+        "title": "Copper in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002419.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "fluoride_mg": {
+      "too_little": "More cavities, and weak bones and teeth.",
+      "too_much": "Very rare; infants who get too much before their teeth come in may get faint white streaks on the enamel.",
+      "source": {
+        "title": "Fluoride in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002420.htm",
+        "reviewed": "2025-04-01"
+      }
+    },
+    "iodine_ug": {
+      "too_little": "Many months without enough may cause goiter or an underactive thyroid (hypothyroidism).",
+      "too_much": "Very high intake can reduce the function of the thyroid gland.",
+      "source": {
+        "title": "Iodine in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002421.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "iron_mg": {
+      "too_little": "Over a long time, iron deficiency anemia.",
+      "too_much": "Unlikely from food; children can be poisoned by swallowing many iron pills.",
+      "source": {
+        "title": "Iron in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002422.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "magnesium_mg": {
+      "too_little": "Rare; early signs are loss of appetite, nausea, vomiting, fatigue and weakness, and severe deficiency lowers blood calcium and potassium.",
+      "too_much": "Not common, except in people with much reduced kidney function.",
+      "source": {
+        "title": "Magnesium in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002423.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "phosphorus_mg": {
+      "too_little": "Rare: phosphorus is in so much of the food supply.",
+      "too_much": "Rare, mainly with severe kidney disease: high blood phosphorus can combine with calcium and form deposits in soft tissue.",
+      "source": {
+        "title": "Phosphorus in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002424.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "selenium_ug": {
+      "too_little": "Rare in the United States; long-term lack can cause Keshan disease (a heart disease).",
+      "too_much": "Selenosis: hair loss, nail problems, nausea, irritability, fatigue and mild nerve damage.",
+      "source": {
+        "title": "Selenium in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002414.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "zinc_mg": {
+      "too_little": "Frequent infections, slow growth, hair loss, skin sores, and other signs.",
+      "too_much": "Large amounts from supplements: diarrhea, cramps and vomiting; over a long time, too little copper, iron or magnesium.",
+      "source": {
+        "title": "Zinc in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002416.htm",
+        "reviewed": "2025-01-21"
+      }
+    },
+    "potassium_mg": {
+      "too_little": "Low blood potassium (hypokalemia): weak muscles, abnormal heart rhythms and a slight rise in blood pressure.",
+      "too_much": "High blood potassium (hyperkalemia) may cause abnormal and dangerous heart rhythms.",
+      "source": {
+        "title": "Potassium in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002413.htm",
+        "reviewed": "2026-04-30"
+      }
+    },
+    "sodium_mg": {
+      "too_little": null,
+      "too_much": "High blood pressure in some people, and serious fluid buildup in people with heart failure, cirrhosis or kidney disease.",
+      "source": {
+        "title": "Sodium in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002415.htm",
+        "reviewed": "2026-04-30"
+      }
+    },
+    "chloride_mg": {
+      "too_little": "Can happen when the body loses a lot of fluid: heavy sweating, vomiting or diarrhea.",
+      "too_much": "Too much sodium chloride from salted foods can raise blood pressure and cause fluid buildup in people with heart failure, cirrhosis or kidney disease.",
+      "source": {
+        "title": "Chloride in diet",
+        "publisher": "MedlinePlus, U.S. National Library of Medicine",
+        "url": "https://medlineplus.gov/ency/article/002417.htm",
+        "reviewed": "2025-01-21"
+      }
+    }
+  }
+}

@@ -1,0 +1,664 @@
+# USDA FSIS FoodKeeper data, version 128 (09-06-2018). Public domain (CC0).
+# Days each food keeps UNOPENED for best quality (not safety). 36500 = indefinitely. Blank = not given.
+id	category	name	subtitle	keywords	pantry_days	fridge_days	freezer_days
+1	Dairy Products & Eggs	Butter		Butter		61	274
+2	Dairy Products & Eggs	Buttermilk		Buttermilk		14	91
+3	Dairy Products & Eggs	Cheese	hard such as cheddar, swiss, block parmesan	Cheese,cheddar, swiss,parmesan		183	183
+4	Dairy Products & Eggs	Cheese	parmesan; shredded or grated	Cheese,parmesan,shredded,grated		365	
+5	Dairy Products & Eggs	Cheese	shredded; cheddar, mozzarella, etc.	Cheese,shredded,cheddar,mozzarella		30	122
+6	Dairy Products & Eggs	Cheese	processed slices	Cheese,processed slices,slices,slice		28	
+7	Dairy Products & Eggs	Cheese	soft such as brie, bel paese, goat	Cheese,brie, bel paese, goat		14	183
+8	Dairy Products & Eggs	Coffee creamer	liquid refrigerated	Coffee creamer,Coffee, creamer,liquid refrigerated		21	
+9	Dairy Products & Eggs	Cottage cheese		Cottage cheese,cheese		14	
+10	Dairy Products & Eggs	Cream cheese				14	
+11	Dairy Products & Eggs	Cream	whipping, ultrapasteurized	Cream,whipping,ultrapasteurized		30	
+12	Dairy Products & Eggs	Cream	whipped, sweetened	Cream,whipped, sweetened		1	61
+13	Dairy Products & Eggs	Cream	half and half	Cream,half		4	122
+14	Dairy Products & Eggs	Cream	heavy	Cream,heavy		10	122
+15	Dairy Products & Eggs	Cream	light	Cream,light		7	122
+16	Dairy Products & Eggs	Dips	sour cream based	Dips,sour cream based,sour,cream based,cream,dip		14	
+17	Dairy Products & Eggs	Egg substitutes	liquid	Egg substitutes,liquid,egg,substitutes,substitute		7	
+20	Dairy Products & Eggs	Eggnog	commercial	Eggnog,commercial,egg,nog		5	183
+21	Dairy Products & Eggs	Eggs	in shell	Eggs,in shell,egg,shell		35	
+22	Dairy Products & Eggs	Eggs	raw whites, yolks	Eggs,raw whites, yolks,egg,whites		4	365
+23	Dairy Products & Eggs	Eggs	hard boiled cooked	Eggs,egg,hard boiled cooked,boiled,hard boiled		7	
+24	Dairy Products & Eggs	Egg dishes		Egg dishes,egg,dishes		4	91
+25	Dairy Products & Eggs	Kefir	fermented milk	Kefir,fermented milk,milk,fermented		7	
+26	Dairy Products & Eggs	Margarine		Margarine		183	365
+27	Dairy Products & Eggs	Milk	plain or flavored	Milk,plain,flavored,flavor			91
+28	Dairy Products & Eggs	Pudding		Pudding			
+29	Dairy Products & Eggs	Sour cream		Sour cream,cream,sour			
+30	Dairy Products & Eggs	Whipped cream	aerosol can	Whipped cream,cream,aerosol can,can		28	
+31	Dairy Products & Eggs	Whipped topping	aerosol can	Whipped topping,topping,aerosol can,can,whipped		91	
+32	Dairy Products & Eggs	Whipped topping	tub	Whipped topping,topping,tub,whipped		14	426
+33	Dairy Products & Eggs	Yogurt		Yogurt		14	61
+34	Meat / Fresh	Beef	rib roast, bone-in	Beef,rib roast,bone-in,roast,bone,rib		5	365
+35	Meat / Fresh	Beef	rib roast; boneless, rolled	Beef,rib roast,boneless,rolled,roast,rib		5	365
+36	Meat / Fresh	Beef	round or rump roast	Beef,round,rump roast,roast		5	365
+37	Meat / Fresh	Beef	tenderloin, whole	Beef,tenderloin,whole		5	365
+38	Meat / Fresh	Beef	tenderloin, half	Beef,tenderloin,half		5	365
+39	Meat / Fresh	Beef	chuck roast, brisket	Beef,chuck roast,roast,brisket		5	365
+40	Meat / Fresh	Beef	steaks	Beef,steaks,steak		5	365
+41	Meat / Fresh	Beef	stew, cubes	Beef,stew, cubes,cube		5	365
+42	Meat / Fresh	Beef	short ribs	Beef,short ribs,ribs,rib		5	365
+43	Meat / Fresh	Beef	ground	Beef,ground		2	122
+44	Meat / Fresh	Lamb	leg, bone-in - small	Lamb,leg,bone-in - small,bone-in,bone		5	365
+45	Meat / Fresh	Lamb	leg, bone-in - large	Lamb,leg,bone-in - large,bone-in,bone		5	365
+46	Meat / Fresh	Lamb	leg; boneless, rolled	Lamb,leg,boneless,rolled,bone		5	365
+47	Meat / Fresh	Lamb	crown roast	Lamb,crown roast,roast		5	365
+48	Meat / Fresh	Lamb	shoulder roast or shank leg half	Lamb,shoulder roast,roast,shoulder,shank leg half,half,shank,shank leg,leg		5	365
+49	Meat / Fresh	Lamb	cubes for kabobs	Lamb,cubes,kabobs,cube,kabob		5	365
+50	Meat / Fresh	Lamb	ground	Lamb,ground		2	122
+51	Meat / Fresh	Lamb	chops, ribs, or loin	Lamb,chops,ribs,loin,rib		5	365
+52	Meat / Fresh	Lamb	leg steaks	Lamb,leg steaks,steaks,steak,leg		5	365
+53	Meat / Fresh	Lamb	stew meat, pieces	Lamb,stew,pieces,stew meat,meat,piece		5	365
+54	Meat / Fresh	Lamb	shanks	Lamb,shanks,shank		5	365
+55	Meat / Fresh	Lamb	breast, rolled	Lamb,breast,rolled		5	365
+56	Meat / Fresh	Veal	shoulder roast, boneless	Veal,shoulder,boneless,shoulder roast,roast		5	365
+57	Meat / Fresh	Veal	leg rump or round roast, boneless	Veal,leg rump,rump,leg,round,round roast,roast,boneless		5	365
+58	Meat / Fresh	Veal	loin roast, bone-in	Veal,loin roast,bone-in,roast,bone,loin		5	365
+59	Meat / Fresh	Veal	ground	Veal,ground		2	122
+60	Meat / Fresh	Pork	loin roast, bone-in	Pork,loin roast,bone-in,roast,bone,loin		5	365
+61	Meat / Fresh	Pork	loin roast, boneless	Pork,loin,boneless,loin roast,roast		5	365
+63	Meat / Fresh	Pork	loin chops, bone-in	Pork,loin chops,bone-in,chops,bone,loin		5	365
+64	Meat / Fresh	Pork	loin chops, boneless	Pork,loin,boneless,loin chops,chops		5	365
+65	Meat / Fresh	Pork	crown roast - small	Pork,roast,crown,crown roast - small,small,crown roast		5	365
+66	Meat / Fresh	Pork	crown roast - large	Pork,roast,crown,crown roast - large,large,crown roast		5	365
+67	Meat / Fresh	Pork	tenderloin	Pork,tenderloin		5	365
+69	Meat / Fresh	Pork	tenderloin medallions or loin cubes	Pork,tenderloin,tenderloin medallions,loin cubes,medallion,loin cube,loin,medallions,cube,cubes		5	365
+70	Meat / Fresh	Goat	tender whole cuts (legs, ribs, shoulder, loin)	Goat,tender whole cuts,legs,ribs,shoulder,loin,tender,whole cuts,leg,rib		5	365
+71	Meat / Fresh	Goat	less tender whole cuts (stew meat, riblets, shanks)	Goat,less tender whole cuts,stew meat,stew,meat,riblets,shanks,whole cuts,tender,less tender		5	365
+72	Meat / Fresh	Pork	ribs	Pork,ribs,rib		5	365
+73	Meat / Fresh	Pork	ground	Pork,ground		2	122
+74	Meat / Fresh	Pork	shoulder	Pork,shoulder		5	365
+75	Meat / Fresh	Pork	loin, cubes	Pork,loin,cubes,cube		5	365
+76	Meat / Fresh	Venison	round, rump, loin, or rib roast	Venison,rump,round,loin,rib,rib roast,roast		5	365
+77	Meat / Fresh	Variety meats	liver, tongue, chitterlings, etc.	Variety meats,liver,tongue,chitterlings,meats,meat,chitterling		2	122
+78	Meat / Fresh	Goat	ground	Goat,ground		2	122
+79	Meat / Smoked or Processed	Bacon		Bacon		7	30
+81	Meat / Smoked or Processed	Corned beef	in pouch with pickling juices	Corned beef,pouch,pickling juices,juices,juice		7	30
+82	Meat / Smoked or Processed	Ham	canned (“keep refrigerated” label)	Ham,canned,keep refrigerated,label,refrigerated		274	
+83	Meat / Smoked or Processed	Ham	fully cooked, bone-in, whole	Ham,fully cooked,bone-in,whole,cooked,bone		7	61
+84	Meat / Smoked or Processed	Ham	fully cooked, bone-in, half	Ham,fully cooked,bone-in,half,cooked,bone		7	61
+85	Meat / Smoked or Processed	Ham	fully cooked, slices, half, or spiral cut	Ham,fully cooked,slices,half,spiral cut,cooked,slice		4	61
+86	Meat / Smoked or Processed	Ham	fully cooked, arm picnic shoulder, boneless	Ham,fully cooked,cooked,arm picnic shoulder,boneless,shoulder,arm picnic		7	61
+87	Meat / Smoked or Processed	Ham	fully cooked, canned, boneless (refrigerated)	Ham,fully cooked,cooked,canned,boneless,refrigerated		274	61
+88	Meat / Smoked or Processed	Ham	fully cooked, vacuum packed, boneless	Ham,fully cooked,cooked,vacuum packed,boneless		14	61
+89	Meat / Smoked or Processed	Ham	fresh, cook-before-eating, bone-in, whole	Ham,fresh,cook-before-eating,bone-in,whole,bone		7	61
+90	Meat / Smoked or Processed	Ham	fresh, cook-before-eating, bone-in, half	Ham,fresh,cook-before-eating,bone-in,half,bone		7	61
+91	Meat / Smoked or Processed	Ham	fresh, cook-before-eating, shank or butt portion, bone-in	Ham,fresh,cook-before-eating,shank,butt portion,bone-in,bone		7	61
+92	Meat / Smoked or Processed	Ham	fresh, cook-before-eating, arm picnic shoulder, boneless	Ham,fresh,cook-before-eating,before-eating,arm picnic shoulder,boneless,arm picnic,shoulder		7	61
+93	Meat / Smoked or Processed	Ham	fresh, cook-before-eating, shoulder roll (butt), boneless	Ham,fresh,cook-before-eating,before-eating,shoulder roll,butt,boneless,roll		7	61
+94	Meat / Smoked or Processed	Ham	fresh, uncooked, whole leg, bone-in	Ham,fresh,uncooked,whole leg,bone-in,cooked,leg,bone		7	61
+95	Meat / Smoked or Processed	Ham	fresh, uncooked, whole leg, boneless	Ham,fresh,uncooked,whole leg,boneless,cooked,leg,bone		7	61
+96	Meat / Smoked or Processed	Ham	fresh, uncooked, half leg, bone-in	Ham,fresh,uncooked,half leg,bone-in,bone,leg,cooked		7	61
+97	Meat / Smoked or Processed	Ham	country ham (whole or half)	Ham,country ham,whole,half		7	61
+98	Meat / Smoked or Processed	Hot dogs		Hot dogs,hot		14	61
+102	Meat / Smoked or Processed	Sausage	raw bulk type or patties	Sausage,raw bulk type,patties,raw,patty		2	61
+103	Meat / Smoked or Processed	Sausage	fully cooked smoked links, kielbasa	Sausage,fully cooked smoked links,kielbasa,smoked links,links,fully cooked,link		7	61
+104	Meat / Smoked or Processed	Sausage	hard, dry (pepperoni), sliced	Sausage,hard,dry,pepperoni,sliced,slice,dry pepperoni		21	61
+105	Meat / Stuffed or Assembled	Stuffed, raw pork chops		Stuffed,raw pork chops,chops,raw pork,pork		2	274
+106	Meat / Stuffed or Assembled	Raw kabobs with vegetables		Raw kabobs,vegetables,kabobs,kabob		2	122
+107	Meat / Shelf Stable Foods	Bacon	fully cooked	Bacon,fully cooked,cooked	183		
+108	Meat / Shelf Stable Foods	Ham	shelf-stable cans	Ham,shelf stable cans,cans,shelf stable,shelf,stable,can	274		
+109	Meat / Shelf Stable Foods	Jerky	commercially dried	Jerky,commercially dried,dried	365		
+110	Meat / Shelf Stable Foods	Jerky	homemade	Jerky,homemade	61	61	
+111	Meat / Shelf Stable Foods	Meat products	canned	Meat products,products,canned,meat,product	1826		
+112	Meat / Shelf Stable Foods	Retort pouches or boxes		Retort pouches,boxes,box,retort,pouch			
+113	Poultry / Fresh	Chicken	whole	Chicken,whole		2	365
+114	Poultry / Fresh	Turkey	whole	Turkey,whole		2	365
+115	Poultry / Fresh	Ground turkey or chicken		Ground turkey,chicken,turkey		2	122
+116	Poultry / Fresh	Chicken parts	breast halves, bone-in	Chicken parts,breast halves,bone-in,halves,bone,breast,chicken,half		2	274
+117	Poultry / Fresh	Chicken parts	breast halves, boneless	Chicken parts,breast halves,boneless,chicken,breast,halves,half,bone		2	274
+118	Poultry / Fresh	Chicken parts	legs or thighs	Chicken parts,legs,thighs,chicken,leg,thigh		2	274
+119	Poultry / Fresh	Turkey parts	breast halves, bone-in	Turkey parts,breast halves,bone-in,halves,bone,breast,half,turkey		2	274
+120	Poultry / Fresh	Turkey parts	breast halves, boneless	Turkey parts,breast,boneless,bone,turkey		2	274
+121	Poultry / Fresh	Turkey parts	legs or thighs	Turkey parts,legs,thighs,turkey,leg,thigh		2	274
+123	Poultry / Fresh	Duckling	domestic or wild, whole	Duckling,domestic,wild,whole		2	183
+125	Poultry / Fresh	Goose	domestic or wild, whole	Goose,domestic,wild,whole		2	183
+126	Poultry / Fresh	Pheasant	young, whole	Pheasant,young,whole		2	183
+127	Poultry / Fresh	Quail	whole	Quail,whole		2	183
+128	Poultry / Fresh	Capon	whole	Capon,whole		2	365
+129	Poultry / Fresh	Cornish Hens	whole	Cornish Hens,Hens,whole,Hen		2	365
+130	Poultry / Fresh	Giblets		Giblets,giblet		2	122
+131	Poultry / Stuffed or Assembled	Stuffed, raw chicken breasts		Stuffed,raw chicken breasts,breast,chicken,chicken breasts		2	274
+132	Poultry / Stuffed or Assembled	Raw kabobs with vegetables		Raw kabobs,vegetables,kabobs,kabob,vegetable		2	122
+133	Poultry / Stuffed or Assembled	Turducken		Turducken			274
+134	Poultry / Cooked or Processed	Chicken nuggets, patties		Chicken nuggets, patties,chicken,nuggets,nugget,patty			91
+135	Poultry / Cooked or Processed	Cooked poultry dishes		Cooked poultry dishes,poultry dishes,poultry		4	183
+136	Poultry / Cooked or Processed	Fried chicken		Fried chicken,chicken		4	122
+140	Deli & Prepared Foods	Poultry pieces	covered with gravy or broth	Poultry pieces,gravy,broth,poultry,pieces,piece		4	61
+141	Poultry / Cooked or Processed	Rotisserie chicken		Rotisserie chicken,chicken,Rotisserie		4	122
+142	Poultry / Shelf Stable Foods	Canned chicken		Canned chicken,chicken,canned,can	1826		
+143	Poultry / Shelf Stable Foods	Retort pouches or boxes		Retort pouches,boxes,box,retort,pouch			
+144	Seafood / Fresh	Lean fish	cod, flounder, haddock, halibut, sole, etc.	Lean fish,cod, flounder,haddock,halibut,sole,fish		2	244
+145	Seafood / Fresh	Lean fish	pollock, ocean perch, rockfish, sea trout.	Lean fish,pollock,ocean,rockfish, sea,sea trout,fish,ocean perch,perch,trout,rock		2	244
+146	Seafood / Fresh	Fatty fish	bluefish, catfish, mackerel, mullet, salmon, tuna, etc.	Fatty fish,bluefish,catfish,mackerel,mullet,salmon,tuna,fish,fatty,blue,cat		2	91
+147	Seafood / Fresh	Caviar	fresh, in jar	Caviar,fresh,jar		28	
+148	Seafood / Fresh	Cooked fish	all	Cooked fish,fish,all		4	61
+149	Seafood / Fresh	Surimi seafood		Surimi seafood,surimi,sea,food			274
+150	Seafood / Shellfish	Scallops		Scallops,scallop		3	548
+151	Seafood / Shellfish	Shrimp, crayfish		Shrimp,crayfish,cray,fish		3	548
+152	Seafood / Shellfish	Squid		Squid		3	548
+153	Seafood / Shellfish	Shucked clams, mussels, and oysters		Shucked clams,mussels,oysters,clams,clam,mussels,mussel,oyster		10	122
+154	Seafood / Shellfish	Crab meat	fresh	Crab meat,meat,fresh,crab		3	122
+155	Seafood / Shellfish	Crab meat	pasteurized	Crab meat,meat,pasteurized,crab		365	304
+156	Seafood / Shellfish	Crab legs	king, dungeness, snow	Crab legs,king,dungeness,snow,crab,legs,leg		4	365
+157	Seafood / Shellfish	Live clams, mussels, crab, and oysters		Live clams,mussels,crab,oysters,clams,clam,mussel,oyster		2	91
+158	Seafood / Shellfish	Fresh whole lobster	live	Fresh whole lobster,lobster,live,whole lobster		1	
+159	Seafood / Shellfish	Fresh lobster tails	cooked	Fresh lobster tails,tails,cooked,lobster tails,tail		3	28
+160	Seafood / Shellfish	Fresh clams, mussels, oysters		Fresh clams,clams,oysters,clam,mussels,mussel,oyster		10	
+161	Seafood / Shellfish	Fresh whole lobster	frozen	Fresh whole lobster,lobster,frozen,whole lobster		2	28
+162	Seafood / Shellfish	Cooked shellfish	all	Cooked shellfish,shellfish,fish,cooked		4	91
+163	Seafood / Smoked	Herring	glass packed, in wine sauce	Herring,glass packed,wine sauce,packed,glass,wine,sauce		183	
+164	Seafood / Smoked	Fish	hot smoked, air pack	Fish,hot smoked,air pack,hot,smoked,pack		45	365
+165	Seafood / Smoked	Fish	hot smoked, vacuum pack	Fish,hot smoked,vacuum pack,hot,smoked,vacuum,pack		45	365
+166	Seafood / Smoked	Fish	cold smoked, air pack	Fish,cold smoked,air pack,cold,smoked,pack		30	365
+167	Seafood / Smoked	Fish	cold smoked, vacuum pack	Fish,cold smoked,vacuum pack,cold,smoked,vacuum,pack		30	365
+168	Vegetarian Proteins	Tofu		Tofu		7	152
+169	Vegetarian Proteins	Miso		Miso		365	
+170	Vegetarian Proteins	Soy flour	full-fat	Soy flour,full fat,soy,flour,fat	61	183	
+171	Vegetarian Proteins	Textured soy protein	(TSP)	Textured soy protein,protein,TSP,soy protein,soy	731		
+172	Vegetarian Proteins	Re-hydrated textured soy protein	(TSP)	Re hydrated textured soy protein,protein,TSP,soy,soy protein,textured soy protein,Re hydrated	122	4	
+173	Deli & Prepared Foods	Leftovers	with meat, fish, poultry, or egg	Leftovers,meat,fish,poultry,egg,leftover		4	91
+174	Deli & Prepared Foods	Leftovers	without meat, fish, poultry, or egg (such as cooked vegitables, rice, or potatoes)	leftover,leftovers,without meat,fish,poultry,egg,cooked vegetables,rice,potatoes,meat,vegetables,potato,vegetable		4	61
+175	Deli & Prepared Foods	Leftovers	pizza	Leftovers,pizza		4	61
+176	Deli & Prepared Foods	Commercial brand vacuum-packed dinners	with USDA seal	Commercial brand vacuum-packed dinners,brand vacuum packed dinners,USDA seal,USDA,seal,dinners,dinner,vacuum packed,vacuum packed dinner,packed dinner,packed		14	
+177	Deli & Prepared Foods	Cooked pasta		Cooked pasta,pasta		5	61
+178	Deli & Prepared Foods	Cooked rice		Cooked rice,rice		6	183
+179	Deli & Prepared Foods	Fruit, cut		Fruit,cut			
+180	Deli & Prepared Foods	Guacamole		Guacamole		4	122
+181	Deli & Prepared Foods	Hummus	commercial (pasteurized, with preservatives)	Hummus,commercial,pasteurized,preservatives,preservative		91	
+183	Deli & Prepared Foods	Hummus	traditional (no preservatives, not pasteurized)	Hummus,traditional,no preservatives,not pasteurized,no preservative,preservatives,preservative,pasteurized		7	
+184	Deli & Prepared Foods	Luncheon meat or poultry	store-sliced	Luncheon meat,poultry,store sliced,meat,luncheon,store,sliced		5	61
+185	Deli & Prepared Foods	Main dishes or meals	hot or refrigerated	Main dishes,meals,hot,refrigerated,dishes,dish,meal		4	91
+186	Deli & Prepared Foods	Meats	covered with gravy or broth	Meats,gravy,broth,meat		4	183
+187	Deli & Prepared Foods	Olives	from olive bar	Olives,bar,olive		14	
+188	Deli & Prepared Foods	Pate		Pate		2	61
+192	Deli & Prepared Foods	Luncheon meat or poultry	pre-packaged	Luncheon meat,luncheon,meat,poultry,packaged,pre packaged		14	61
+193	Deli & Prepared Foods	Soup, stews		Soup,stews,stew		4	91
+194	Deli & Prepared Foods	Casseroles		Casseroles,Casserole		4	
+195	Baked Goods / Bakery	Commercial bread products	including pan breads, flat breads, rolls, and buns	Commercial bread products,pan breads,flat breads,rolls,buns,bread products,bread,products,product,pan,breads,bread,flat,roll,bun	18		152
+196	Grains, Beans & Pasta	Tortillas	flour	Tortillas,Tortilla	91		183
+197	Baked Goods / Bakery	Commercial cakes and muffins		Commercial cakes,cake,muffin,muffins	7		183
+198	Baked Goods / Bakery	Cheesecake		Cheesecake,cake,cheese			183
+199	Baked Goods / Bakery	Cookies	soft	Cookies,soft,cookie	91		365
+200	Baked Goods / Bakery	Cookies	crispy	Cookies,crispy,cookie	183		365
+201	Baked Goods / Bakery	Dairy filled eclairs		Dairy filled eclairs,dairy filled,eclairs,éclair,dairy			91
+202	Baked Goods / Bakery	Doughnuts		Doughnuts,doughnut,dough,nut	2		
+203	Baked Goods / Bakery	Fruit cake		Fruit cake,fruit,cake	183		365
+204	Baked Goods / Bakery	Pastries, danish		Pastries,danish,pastry	10		
+205	Baked Goods / Bakery	Cream pies	banana cream, coconut cream, butterscotch	Pies,cream,pie, banana, banana cream,coconut,coconut cream,butterscotch			
+206	Baked Goods / Bakery	Chiffon pies	chocolate, lemon	Pies,chiffon,pie,chocolate,lemon,chocolate pie,lemon pie			
+207	Baked Goods / Bakery	Fruit pies	apple, peach, blueberry, apricot, cherry, blackberry	Pies,fruit,pie,apple,apple pie,peach,peach pie,blueberry,blueberry pie,cherry,cherry pie,apricot,apricot pie,blackberry,blackberry pie	2		244
+208	Baked Goods / Bakery	Pies	mincemeat	Pies,mincemeat,pie,meat,mince	0		244
+209	Baked Goods / Bakery	Pies	pecan	Pies,Pie,pecan	0		61
+210	Baked Goods / Bakery	Pies	pumpkin	Pies,Pie,pumpkin	0		61
+211	Baked Goods / Bakery	Quiche		Quiche	0		91
+212	Baked Goods / Baking and Cooking	Baking powder		Baking powder,baking,powder	548		
+213	Baked Goods / Baking and Cooking	Baking soda		Baking soda,soda,baking	1096		
+214	Baked Goods / Baking and Cooking	Biscuit or pancake mix		Biscuit,pancake mix,pancake,mix,cake	274		
+215	Baked Goods / Baking and Cooking	Cake, brownie, bread mixes		Cake,brownie,bread mixes,bread,mixes,mix	548		
+216	Baked Goods / Baking and Cooking	Chocolate	unsweetened and semi-sweet, solid	Chocolate,unsweetened,semi sweet,solid,sweet	731		
+217	Baked Goods / Baking and Cooking	Cocoa and cocoa mixes		Cocoa,cocoa mixes,mixes,mix	36500		
+218	Baked Goods / Baking and Cooking	Cornmeal	regular, degerminated	Cornmeal,regular,degerminated,germinated,germinate,corn,meal	365		
+219	Baked Goods / Baking and Cooking	Cornmeal	stone ground or blue	Cornmeal,stone ground,blue,ground,stone,corn,meal	30		
+220	Baked Goods / Baking and Cooking	Cornstarch		Cornstarch,corn,starch	731		
+222	Baked Goods / Baking and Cooking	Flour	white	Flour,white	365		
+223	Baked Goods / Baking and Cooking	Flour	whole wheat	Flour,whole wheat,wheat	183		
+224	Baked Goods / Baking and Cooking	Frosting or icing		Frosting,icing,frost,ice	365		
+225	Baked Goods / Baking and Cooking	Gelatin	flavored	Gelatin,flavor,flavored	365		
+226	Baked Goods / Baking and Cooking	Gelatin	unflavored	Gelatin,unflavor,unflavored	1096		
+227	Baked Goods / Baking and Cooking	Oils	olive or vegetable	Oils,olive,vegetable,oil	365		
+228	Baked Goods / Baking and Cooking	Nut oils		Nut oils,nut,oils,oil	365		
+229	Baked Goods / Baking and Cooking	Vegetable oil sprays		Vegetable oil sprays,sprays,oil,vegetable,vegetable oil	731		
+230	Baked Goods / Baking and Cooking	Shortening	solid	Shortening,solid	731		
+231	Baked Goods / Baking and Cooking	Tamarind paste		Tamarind paste,paste,tamarind	365		
+232	Baked Goods / Baking and Cooking	Chili powder		Chili powder,powder,chili	731		
+233	Baked Goods / Baking and Cooking	Seasoning blends		Seasoning blends,blends,seasoning,blend	731		
+234	Baked Goods / Baking and Cooking	Flavored or herb mixes		Flavored,herb mixes,herb,flavor,mixes,mix	183		
+235	Baked Goods / Baking and Cooking	Garlic	chopped, commercial jars	Garlic,chopped,jars,commercial jars,jar	365		
+236	Baked Goods / Baking and Cooking	Herbs	dried	Herbs,dried,herb	731		
+237	Baked Goods / Baking and Cooking	Spice/spices	whole	Spice,spices,whole	1461		
+238	Baked Goods / Baking and Cooking	Spice/spices	ground	Spice,spices,ground	1096		
+239	Baked Goods / Baking and Cooking	Sugar	brown	Sugar,brown	36500		
+240	Baked Goods / Baking and Cooking	Sugar	granulated	Sugar,granulated	36500		
+241	Baked Goods / Baking and Cooking	Sugar	confectioners	Sugar,confectioners,confectioner	36500		
+242	Baked Goods / Baking and Cooking	Sugar substitutes		Sugar substitutes,sugar,substitutes,substitute	731		
+243	Baked Goods / Baking and Cooking	Tapiocas		Tapiocas,Tapioca	365		
+245	Baked Goods / Refrigerated Dough	Tube cans	of biscuits, rolls, pizza dough, etc.	Tube cans,biscuits,biscuit,rolls,roll,pizza,pizza dough,dough,tube can,can,tube			
+246	Baked Goods / Refrigerated Dough	Ready-to-bake pie crust		Ready to bake pie crust,pie,crust,bake,ready			61
+247	Baked Goods / Refrigerated Dough	Cookie dough		Cookie dough,cookie,dough			61
+248	Produce / Fresh Fruits	Apples		Apples,apple	21	42	244
+249	Produce / Fresh Fruits	Apricots		Apricots,Apricot		5	
+250	Produce / Fresh Fruits	Avocados		Avocados,Avocado		4	
+251	Produce / Fresh Fruits	Bananas		Bananas,banana		3	91
+252	Produce / Fresh Fruits	Berries	cherries, goose berries, lychee	Berries,berry,cherries,cherry,goose berries,goose berry,lychee,gooseberries		7	365
+253	Produce / Fresh Fruits	Berries	blackberries, boysenberries, currant	Berries,berry,blackberries,blackberry,boysenberries,boysenberry,currant		6	365
+254	Produce / Fresh Fruits	Blueberries		Blueberries,blueberry,berries,berry		14	365
+255	Produce / Fresh Fruits	Cherimoya		Cherimoya		4	365
+256	Produce / Fresh Fruits	Citrus fruit	lemon, lime, orange, grapefruit, tangerines, clementines	Citrus fruit,fruit,citrus,lemon,lime,orange,grape,grapefruit,tangerines,tangerine,clementines,clementine	10	21	
+257	Produce / Fresh Fruits	Coconut	shredded	Coconut,shredded	365		365
+258	Produce / Fresh Fruits	Coconuts	fresh	Coconuts,Coconut,fresh	7	21	
+259	Produce / Fresh Fruits	Cranberries		Cranberries,cranberry		61	365
+260	Produce / Fresh Fruits	Dates		Dates	61	365	731
+261	Produce / Fresh Fruits	Grapes		Grapes,grape	1	7	30
+262	Produce / Fresh Fruits	Guava		Guava		4	
+263	Produce / Fresh Fruits	Kiwi fruit		Kiwi fruit,kiwi,fruit		6	
+264	Produce / Fresh Fruits	Melons		Melons,melon		14	30
+265	Produce / Fresh Fruits	Papaya, mango, feijoa, passionfruit, casaha melon		Papaya,mango,feijoa,passionfruit,casaha melon,melon,fruit,passion	5	7	244
+266	Produce / Fresh Fruits	Peaches, nectarines, plums, pears, sapote		Peaches,nectarines,plums,pears,sapote,peach,nectarine,plum,pear		5	61
+267	Produce / Fresh Fruits	Pineapple		Pineapple		7	365
+268	Produce / Fresh Fruits	Plantains		Plantains,plantain		5	365
+269	Produce / Fresh Fruits	Pomegranate		Pomegranate	5	91	365
+270	Produce / Fresh Vegetables	Artichokes, whole		Artichokes,artichoke,whole	2	14	
+271	Produce / Fresh Vegetables	Asparagus		Asparagus		4	152
+272	Produce / Fresh Vegetables	Bamboo shoots		Bamboo shoots,bamboo,shoots,shoot		14	
+273	Produce / Fresh Vegetables	Beans and peas	green, fava, lima, soybean, wax, snow, sugar snap	Beans,peas,green,fava,lima,soybean,wax,snow,sugar snap,sugar,pea,soya		5	244
+274	Produce / Fresh Vegetables	Beets		Beets	1	14	244
+275	Produce / Fresh Vegetables	Bok choy		Bok choy		3	365
+276	Produce / Fresh Vegetables	Broccoli and broccoli raab (rapini)		Broccoli,broccoli raab,rapini,raab		5	365
+277	Produce / Fresh Vegetables	Brussels sprouts		Brussels sprouts,brussels,sprouts,sprout,brussel		5	365
+278	Produce / Fresh Vegetables	Cabbage		Cabbage		14	365
+279	Produce / Fresh Vegetables	Carrots, parsnips		Carrots,parsnips,carrot,parsnip		21	365
+280	Produce / Fresh Vegetables	Cauliflower		Cauliflower		5	365
+281	Produce / Fresh Vegetables	Celery		Celery		14	365
+282	Produce / Fresh Vegetables	Corn on the cob		Corn,cob		2	244
+283	Produce / Fresh Vegetables	Cucumbers		Cucumbers,cucumber		6	
+284	Produce / Fresh Vegetables	Eggplant		Eggplant,egg	1	7	244
+285	Produce / Fresh Vegetables	Garlic		Garlic	30	14	30
+286	Produce / Fresh Vegetables	Ginger root		Ginger root,ginger,root	5	21	183
+287	Produce / Fresh Vegetables	Greens		Greens,green		4	365
+288	Produce / Fresh Vegetables	Herbs		Herbs,herb		10	61
+289	Produce / Fresh Vegetables	Leeks		Leeks,leek		14	365
+290	Produce / Fresh Vegetables	Lettuce	iceberg, romaine	Lettuce,iceberg,romaine		14	
+291	Produce / Fresh Vegetables	Lettuce	leaf, spinach	Lettuce,leaf,spinach		7	
+292	Produce / Fresh Vegetables	Mushrooms		Mushroom,mushrooms		7	365
+293	Produce / Fresh Vegetables	Okra		Okra	1	3	365
+294	Produce / Fresh Vegetables	Onions	yellow, white, red, etc.	Onions,yellow,white,red,onion	30	61	365
+295	Produce / Fresh Vegetables	Onions	spring or green	Onions,spring,green,onion	30	7	365
+296	Produce / Fresh Vegetables	Peppers		Peppers,pepper		14	244
+297	Produce / Fresh Vegetables	Potatoes		Potatoes,potato	61	14	365
+298	Produce / Fresh Vegetables	Pumpkins		Pumpkins,pumpkin	91	152	
+299	Produce / Fresh Vegetables	Radishes		Radishes,radish		14	
+300	Produce / Fresh Vegetables	Rhubarb		Rhubarb		7	
+301	Produce / Fresh Vegetables	Rutabagas		Rutabagas	7	21	304
+302	Produce / Fresh Vegetables	Squash	summer and zucchini	Squash,summer,zucchini	5	5	365
+303	Produce / Fresh Vegetables	Squash	winter	Squash,winter	42	91	365
+304	Produce / Fresh Vegetables	Tamarind		Tamarind	21	183	365
+305	Produce / Fresh Vegetables	Taro		Taro	7	3	
+306	Produce / Fresh Vegetables	Tomatoes		Tomatoes,tomato			61
+307	Produce / Fresh Vegetables	Turnips		Turnips,turnip		14	304
+308	Produce / Fresh Vegetables	Yuca/cassava		Yuca,cassava	7	3	61
+309	Food Purchased Frozen	Dough	commercial (bread or cookie)	Dough,commercial,bread,cookie		4	365
+310	Food Purchased Frozen	Egg substitutes		Egg substitutes,egg,substitute,Egg substitute		4	365
+311	Food Purchased Frozen	Fish	breaded	Fish,breaded,bread			548
+312	Food Purchased Frozen	Fish	raw but headed and gutted	Fish,raw,headed,gutted		4	183
+313	Food Purchased Frozen	Frozen potato products	fries, hashbrowns, tater tots	Frozen potato products,fries,hashbrowns,tater tots,potato products,products,product,frozen potato,hashbrown,tater tot			365
+314	Food Purchased Frozen	Frozen pretzels		Frozen pretzels,frozen,pretzels,pretzel		4	274
+315	Food Purchased Frozen	Fruits	such as berries, melons	Fruits,berries,melons,berry,melon			548
+317	Food Purchased Frozen	Ice cream		Ice cream,ice,cream			183
+318	Food Purchased Frozen	Ice pops		Ice pops,ice,pops,pop			274
+319	Food Purchased Frozen	Juice concentrates		Juice concentrates,juice,concentrate			731
+320	Food Purchased Frozen	Lobster tails		Lobster tails,tail,lobster,Lobster tail		4	244
+321	Food Purchased Frozen	Pancakes, waffles		Pancakes,waffles,pancake			91
+322	Food Purchased Frozen	Sausages	uncooked	Sausages,Sausage,uncooked,cooked		4	61
+323	Food Purchased Frozen	Sausages	precooked	Sausages,Sausage,precooked,cooked		4	61
+324	Food Purchased Frozen	Sherbet, sorbet		Sherbet,sorbet			274
+325	Food Purchased Frozen	Shrimp, shellfish		Shrimp,shellfish,fish		4	548
+326	Food Purchased Frozen	Soy crumbles and hot dogs		Soy crumbles,hot dogs,hot dog,soy,soy crumble		4	61
+327	Food Purchased Frozen	Soy meat substitutes		Soy meat substitutes,soy,meat,soy meat,meat substitutes,substitutes,substitute		4	548
+328	Food Purchased Frozen	Tempeh		Tempeh		4	183
+330	Food Purchased Frozen	Frozen entrees	prepared meals	TV dinners,entrees,breakfast,dinners,dinner,entry,TV			365
+331	Food Purchased Frozen	Vegetables		Vegetables,vegetable		4	548
+332	Grains, Beans & Pasta	Fresh pasta		Fresh pasta,pasta		2	61
+333	Grains, Beans & Pasta	Beans	dried	Beans,dried	731		
+334	Grains, Beans & Pasta	Lentils	dried	Lentils,dried	365		
+335	Grains, Beans & Pasta	Pasta	dry, without eggs	Pasta,dry,eggs,egg,without egg,without eggs	731		
+336	Grains, Beans & Pasta	Dry egg noodles		Dry egg noodles,egg noodles,egg,noodles,noodle,dry	731		
+337	Grains, Beans & Pasta	Peas	dried split	Peas,Pea,dried split,split	365		
+338	Grains, Beans & Pasta	Rice	white or wild	Rice,white,wild	731		
+339	Grains, Beans & Pasta	Rice	brown	Rice,brown	365		
+340	Condiments, Sauces & Canned Goods	Barbecue sauce	bottled	Barbecue sauce,sauce,bottled,Barbecue	365		
+341	Condiments, Sauces & Canned Goods	Chutney		Chutney	365		
+342	Condiments, Sauces & Canned Goods	Cream sauces, milk solids		Cream sauces,milk solids,sauce,solids,cream,sauces,milk,solid	365		
+343	Condiments, Sauces & Canned Goods	Dry gravy mixes		Dry gravy mixes,gravy,mixes,mix,dry	731	2	
+344	Condiments, Sauces & Canned Goods	Gravy	jars and cans	Gravy,jars,cans,jar,can	1826		
+345	Condiments, Sauces & Canned Goods	Honey		Honey	731		
+346	Condiments, Sauces & Canned Goods	Horseradish	in jar	Horseradish,jar		365	
+347	Condiments, Sauces & Canned Goods	Jams, jellies, and preserves		Jams,jellies,preserves,jam,jelly,preserve	548		
+348	Condiments, Sauces & Canned Goods	Ketchup, cocktail, or chili sauce		Ketchup,cocktail,chili sauce,sauce,chili	365		
+349	Condiments, Sauces & Canned Goods	Marinades		Marinades,marinade	365		
+350	Condiments, Sauces & Canned Goods	Mayonnaise	commercial	Mayonnaise,commercial	183		
+351	Condiments, Sauces & Canned Goods	Mustard		Mustard	731		
+352	Condiments, Sauces & Canned Goods	Olives	black and green	Olives,black,green,olive	548		
+353	Condiments, Sauces & Canned Goods	Pickles		Pickles,pickle	365		
+354	Condiments, Sauces & Canned Goods	Pesto	jarred	Pesto,jarred,jar		183	30
+356	Condiments, Sauces & Canned Goods	Salad dressings	commercial, bottled	Salad dressings,dressings,dressing,commercial,bottled,bottle,salad	365		
+357	Condiments, Sauces & Canned Goods	Salsa	picante and taco sauces	Salsa,picante,taco sauces,taco,sauces,sauce	365		
+358	Condiments, Sauces & Canned Goods	Sauce mixes	nondairy (spaghetti, taco, etc.)	Sauce mixes,sauce,mixes,mix,nondairy,dairy,spaghetti,taco	731		
+359	Condiments, Sauces & Canned Goods	Spaghetti sauce	in jars	Spaghetti sauce,sauce,in jars,jars,jar,spaghetti	548		
+360	Condiments, Sauces & Canned Goods	Soy sauce or teriyaki sauce		Soy sauce,teriyaki sauce,sauce,soy,teriyaki	1096		
+361	Condiments, Sauces & Canned Goods	Vinegar		Vinegar	731		
+362	Condiments, Sauces & Canned Goods	Worcestershire sauce		Worcestershire sauce,Worcestershire,sauce	365		
+363	Baby Food	Jars or pouches		Jars,pouches,jar,pouch			
+364	Baby Food	Fruit		Fruit			
+365	Baby Food	Vegetables		Vegetables,vegetable			
+366	Baby Food	Dinners		Dinners,dinner			
+367	Baby Food	Cereal, dry mixes		Cereal,dry mixes,mixes,mix,dry			
+368	Baby Food	Formula	prepared	Formula,prepared,prepare			
+369	Baby Food	Liquid concentrate or ready-to-feed formula		Liquid concentrate,ready to feed formula,concentrate,liquid,formula,feed,ready to feed,feed formula			
+370	Shelf Stable Foods	Applesauce	commercial	Applesauce,Apple,sauce,commercial	548		
+371	Shelf Stable Foods	Bacon bits	imitation	Bacon bits,bits,imitation,bacon,bit	365		
+372	Shelf Stable Foods	Canned goods	low acid (such as meat, poultry, fish, gravy, stew, soups, beans, carrots, corn, pasta, peas, potatoes, spinach)	Canned goods,canned,can,goods,low acid,low,meat,poultry,fish,gravy,stew,soups,soup,beans,bean,carrots,carrot,corn,pasta,peas,pea,potatoes,potato,spinach	1826		
+373	Shelf Stable Foods	Canned goods	high acid (such as juices, fruit, pickles, sauerkraut, tomato soup, and foods in vinegar-based sauce)	Canned goods,canned,can,goods,high acid,high,juices,juice,fruit,fruits,pickles,pickle,sauerkraut,tomato soup,soup,tomato,foods in vinegar based sauce,sauce,foods,food,vinegar based,vinegar	548		
+374	Shelf Stable Foods	Cereal	ready-to-eat	Cereal,ready,eat	365		
+375	Shelf Stable Foods	Cereal	cook before eating (oatmeal, etc.)	Cereal,cook before eating,oatmeal,oats,oat,meal	365		
+376	Shelf Stable Foods	Chocolate syrup		Chocolate syrup,Chocolate,syrup	731		
+377	Shelf Stable Foods	Crackers		Crackers,cracker	244		122
+378	Shelf Stable Foods	Graham cracker/animal cracker		Graham cracker,animal cracker,Graham,cracker,animal	274		
+379	Shelf Stable Foods	Fruits, dried	raisins, apricots, mangoes, cranberries, etc.	Fruits,fruit,dried,raisins,raisin,apricots,apricot,mangoes,mangoe,cranberries,cranberry	183		
+380	Shelf Stable Foods	Gummy (fruit) snacks		fruit snack,gummy,fruit,snacks,snack,gummy snacks,fruit snacks,gummy snack	274		
+381	Shelf Stable Foods	Marshmallows		Marshmallows,Marshmallow	365		
+382	Shelf Stable Foods	Marshmallow crème		Marshmallow crème,Marshmallow,crème	152		
+383	Shelf Stable Foods	Milk	canned evaporated or condensed	Milk,can,canned,evaporated,condensed,evaporate,condense	365		
+384	Shelf Stable Foods	Molasses		Molasses	731		
+385	Shelf Stable Foods	Mushrooms	dried	Mushrooms,Mushroom,dried	731		
+386	Shelf Stable Foods	Nuts	jars or cans	Nuts,nut,jar,jars,cans,can	365		365
+387	Shelf Stable Foods	Peanut butter	commercial	Peanut butter,butter,commercial,peanut	731		
+388	Shelf Stable Foods	Pectin		Pectin			
+389	Shelf Stable Foods	Popcorn	dry kernels in jar	Popcorn,dry kernels in jar,jar,dry kernels,kernels,in jar,kernel,chips,chip	731		
+390	Shelf Stable Foods	Popcorn	commercially popped in bags	Popcorn,commercially,popped in bags,bags,bag,in bags	91		
+391	Shelf Stable Foods	Popcorn	microwave packets	Popcorn,microwave packets,packets,microwave,packet	365		
+392	Shelf Stable Foods	Potato chips		Potato chips,potato,chips,chip,potatoes	61		
+393	Shelf Stable Foods	Potatoes	instant	Potatoes,Potato,instant	457		
+394	Shelf Stable Foods	Pretzels		Pretzels,Pretzel	274		
+395	Shelf Stable Foods	Pudding mixes		Pudding mixes,Pudding,mixes,mix	365		
+396	Shelf Stable Foods	Soup mixes	dry bouillon	Soup mixes,mixes,mix,soup,dry bouillon,bouillon	365		
+397	Shelf Stable Foods	Sun dried tomatoes	jar	Sun dried tomatoes,dried tomatoes,sun,sun dried,dried,tomatoes,tomato	365		
+398	Shelf Stable Foods	Syrup		Syrup	365		
+399	Shelf Stable Foods	Toaster pastries		Toaster pastries,pastry,Toaster,pastries	365		
+400	Beverages	Coffee	whole beans	Coffee,whole beans,beans,whole,bean	152		
+401	Beverages	Coffee	home ground, non-vacuum	Coffee,home ground,non vacuum,ground,home,vacuum	152		731
+402	Beverages	Coffee	instant	Coffee,instant	365		
+403	Beverages	Diet powder mixes and drink mixes		Diet powder mixes,drink mixes,mixes,drink,powder mixes,diet powder,mix	731		
+404	Beverages	Fruit Juice in cartons, fruit drinks, punch		Fruit Juice in cartons,fruit drinks,punch,fruit,fruit juice,juice in cartons,cartons,carton,drinks,drink	21		
+405	Beverages	Juice, boxes		Juice, boxes,box			
+406	Beverages	Nectar	papaya, mango, guava, or guavabana	Nectar,papaya,mango,guava,guavabana,mangoes	548		
+407	Beverages	Soda	carbonated cola drinks, mixers, diet sodas; bottles or cans	Soda,carbonated cola drinks,mixers,diet sodas,bottles,cans,cola drinks,drinks,drink,cola,carbonated,carbonated cola,mixer,diet,sodas,bottle,can			
+408	Beverages	Soy or rice beverage		Soy,rice beverage,rice,beverage			
+410	Beverages	Tea	bags	Tea,bags,bag	1096		
+411	Beverages	Tea	instant	Tea,instant	1096		
+412	Beverages	Tea	loose	Tea,loose	731		
+413	Beverages	Water	commercially bottled	Water,commercially bottled,bottled,commercially,bottle,commercial	36500		
+414	Produce / Fresh Fruits	Kumquats		Kumquats		21	
+415	Produce / Fresh Vegetables	Bagged greens	leaf, spinach, lettuce, etc.	Bagged greens,leaf,spinach,lettuce,bagged,greens,green		5	
+416	Condiments, Sauces & Canned Goods	Tahini		Tahini	365		
+190	Deli & Prepared Foods	Egg salad		Egg salad,egg,salad		4	
+191	Deli & Prepared Foods	Potato salad		Potato salad,potato,salad		5	
+417	Deli & Prepared Foods	Seafood salads	(tuna salad, shrimp salad, salmon salad, mixed seafood salad, etc.)	Seafood salads,tuna salad, shrimp salad, salmon salad, mixed seafood salad,seafood,salads,salad,tuna,shrimp,salmon,mixed,mixed seafood,seafood salad,		4	
+418	Deli & Prepared Foods	Chicken salad		Chicken salad,chicken,salad		4	
+419	Deli & Prepared Foods	Ham salad		Ham salad,ham,salad		4	
+420	Deli & Prepared Foods	Pasta salad		Pasta salad,pasta,salad		5	
+421	Dairy Products & Eggs	Soy milk		Soy milk,soy,milk			
+422	Produce / Fresh Vegetables	Yams/sweet potatoes		Yams,sweet potatoes,potatoes,potato,yam	21		
+423	Produce / Fresh Vegetables	Kale		Kale		5	365
+425	Grains, Beans & Pasta	Quinoa	uncooked	Quinoa,cooked,uncooked,cook	1096		
+426	Grains, Beans & Pasta	Quinoa	cooked	Quinoa,cook,cooked		7	365
+427	Dairy Products & Eggs	Almond milk		Almond milk,milk,almond			
+428	Dairy Products & Eggs	Rice milk		Rice milk,rice,milk			
+429	Dairy Products & Eggs	Coconut milk		Coconut milk,coconut,milk			
+430	Dairy Products & Eggs	Coffee creamer	powdered	Coffee creamer,creamer,cream,coffee,powdered,powder	731		
+431	Poultry / Cooked or Processed	Turkey bacon		Turkey bacon,turkey,bacon		14	122
+432	Shelf Stable Foods	Fruit cocktail	canned	Fruit cocktail,cocktail,fruit,canned,can	548		
+433	Condiments, Sauces & Canned Goods	Black bean sauce		Black bean sauce,sauce,bean,black,black bean,bean sauce	731		
+434	Condiments, Sauces & Canned Goods	Oyster sauce		Oyster sauce,oyster,sauce	731		
+435	Condiments, Sauces & Canned Goods	Hoisin sauce		Hoisin sauce,sauce,Hoisin	731		
+436	Meat / Smoked or Processed	Pork roll		Pork roll,Pork,roll			
+437	Shelf Stable Foods	Almonds	shell	Almonds,Almond,shell	183	487	609
+438	Shelf Stable Foods	Almonds	no shell	Almonds,Almond,no shell,shell	122	244	304
+439	Shelf Stable Foods	Cashews	no shell	Cashews,Cashew,no shell,shell	28	183	365
+440	Shelf Stable Foods	Macadamias	no shell	Macadamias,Macadamia,no shell,shell	28	365	731
+441	Shelf Stable Foods	Peanuts	shell	Peanuts,Peanut,shell,nut	122	365	731
+442	Shelf Stable Foods	Peanuts	no shell	Peanuts,Peanut,no shell,shell,nut	28	365	731
+443	Shelf Stable Foods	Pecans	shell	Pecans,Pecan,shell	28	365	731
+444	Shelf Stable Foods	Pecans	no shell	Pecans,Pecan,no shell,shell	28	274	731
+445	Shelf Stable Foods	Pistachios	shell or no shell	Pistachios,shell,no shell,Pistachio,pista	21	365	731
+446	Shelf Stable Foods	Walnuts	shell or no shell	Walnuts,shell,no shell,walnut	28	365	731
+447	Beverages	Lime juice		Lime juice,lime,juice	548		
+448	Beverages	Lemon juice		Lemon juice,lemon,juice	548		
+449	Baked Goods / Bakery	Bagel	fresh baked	Bagel,fresh baked,baked	2		91
+450	Baked Goods / Bakery	Bagel	commercially frozen	Bagel,commercially frozen,frozen			91
+451	Baked Goods / Bakery	Muffin	homemade - including bran, blueberry, banana, corn, chocolate chip	Muffin,homemade including bran,homemade,bran,blueberry,banana,corn,chocolate chip,including bran,chocolate,chip	7		91
+452	Baked Goods / Bakery	Muffin	commercially packaged	Muffin,commercially packaged,packaged	7		91
+453	Baked Goods / Bakery	Muffin	mix, dry, commercially packaged	Muffin,mix,dry,commercially packaged,packaged,commercially,commercial	274		
+454	Shelf Stable Foods	Coconut oil		Coconut oil,coconut,oil	1096		
+455	Beverages	Orange juice	commercially packaged carton	Orange juice,commercially packaged carton,orange,juice,commercially,packaged,carton,packaged carton,commercially packaged,commercial			365
+456	Beverages	Orange juice	commercially frozen concentrate	Orange juice,commercially frozen concentrate,orange,juice,commercially,frozen,concentrate,commercially frozen,frozen concentrate			365
+457	Beverages	Orange juice	freshly squeezed	Orange juice,orange,juice,freshly squeezed,squeezed,freshly,fresh,sqeeze		3	21
+458	Shelf Stable Foods	Roasted red peppers	jar	Roasted red peppers,roasted,red,peppers,jar,Roasted red,red peppers,pepper		183	
+459	Baked Goods / Baking and Cooking	Whole wheat flour		Whole wheat flour,Whole,wheat,flour,wheat flour,whole wheat	365	731	731
+460	Grains, Beans & Pasta	Whole wheat bread	homemade	Whole wheat bread,Whole,wheat,bread,homemade,whole wheat,wheat bread	5		91
+461	Grains, Beans & Pasta	Whole wheat bread	commercially baked & pre-sliced	Whole wheat flour,Whole,wheat,flour,wheat flour,whole wheat,commercially baked,pre sliced,sliced,slice,baked,commercially,commercial	5		91
+462	Beverages	Red wine		Red wine,red,wine	1826		
+463	Beverages	White wine		White wine,white,wine	731		
+464	Shelf Stable Foods	Dry stuffing mix	commercially packaged	Dry stuffing mix,Dry stuffing,stuffing mix,Dry,stuffing,mix,commercially packaged,packaged,commercially,commercial,pack	365		
+465	Dairy Products & Eggs	Powdered milk		Powdered milk,Powdered,milk,powder	1826		
+466	Shelf Stable Foods	Almond butter		Almond butter,Almond,butter	365		
+467	Shelf Stable Foods	Cashew butter		Cashew butter,Cashew,butter	91		
+468	Shelf Stable Foods	Salt	table, plain, or iodized	Salt,table,plain,iodized	36500		
+469	Shelf Stable Foods	Black pepper	ground, dried, commercially bottled or purchased in bulk	Black pepper,black,pepper,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	731		
+470	Shelf Stable Foods	Black pepper	cracked, dried, commercially bottled or purchased in bulk	Black pepper,black,pepper,crack,cracked,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	1096		
+471	Shelf Stable Foods	Cajun seasoning blend	ground, dried, commercially bottled or purchased in bulk	Cajun seasoning blend,Cajun,seasoning,blend,Cajun seasoning,seasoning blend,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	731		
+472	Shelf Stable Foods	Cinnamon	ground, dried, commercially bottled or purchased in bulk	Cinnamon,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	1461		
+473	Shelf Stable Foods	Cumin	ground, dried, commercially bottled or purchased in bulk, opened or unopened	Cumin,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase,opened,unopened,open,unopen	1461		
+474	Shelf Stable Foods	Garlic powder	dried, commercially bottled or purchased in bulk	Garlic powder,garlic,powder,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	1461		
+475	Shelf Stable Foods	Onion powder	dried, commercially bottled or purchased in bulk	Onion powder,onion,powder,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	1461		
+476	Shelf Stable Foods	Nutmeg	ground, dried, commercially bottled or purchased in bulk	Nutmeg,ground,dried,commercially bottled,commercially,bottled,bottle,commercial,purchased in bulk,bulk,purchased,purchase	1461		
+477	Dairy Products & Eggs	Nacho cheese	store bought	Nacho cheese,nacho,cheese,store bought,store	731		91
+478	Produce / Fresh Fruits	Star fruit		Star fruit,fruit,fruits	7	14	365
+479	Produce / Fresh Fruits	Prickly pear		Prickly pear,pear,pickle	5	14	365
+480	Produce / Fresh Fruits	Pitaya/dragon fruit		Pitaya,dragon fruit,fruit,fruits	5	21	365
+481	Produce / Fresh Fruits	Strawberries		Strawberries,strawberry		3	365
+482	Produce / Fresh Fruits	Raspberries		Raspberries,raspberry		3	365
+483	Produce / Fresh Fruits	Cherries		Cherries,cherry		3	365
+484	Condiments, Sauces & Canned Goods	Broth	homemade	Broth,homemade		4	91
+485	Condiments, Sauces & Canned Goods	Beef broth/stock/consommé	commercially produced	Beef broth, beef stock,beef consommé,consommé,commercially produced		7	91
+486	Condiments, Sauces & Canned Goods	Chicken broth/stock/consommé	commercially produced	Chicken broth,chicken stock,consommé,commercially produced		7	91
+487	Condiments, Sauces & Canned Goods	Vegetable stock/broth	commercially produced	Vegetable stock,Vegetable broth,broth,commercial vegetable stock,commercial vegetable broth,vegetable		7	91
+488	Shelf Stable Foods	Peanut butter	commercially produced, containing hydrogenated fat or other stabilizers	Peanut butter,butter,commercial peanut butter, hydrogenated fat,fat,stabilizers,stabilizer	274	365	
+489	Shelf Stable Foods	Peanut butter	natural	Peanut butter,butter,natural		365	
+490	Dairy Products & Eggs	Ricotta		Ricotta		14	
+491	Produce / Fresh Vegetables	Baby carrots		Baby carrots, carrot,baby carrot	4	28	91
+492	Produce / Fresh Vegetables	Jicama	fresh	Jicama,fresh	122	21	
+493	Produce / Fresh Vegetables	Kimchi		Kimchi		365	
+494	Produce / Fresh Vegetables	Kohlrabi		Kohlrabi		7	365
+495	Produce / Fresh Fruits	Watermelon		Watermelon	2	4	365
+496	Produce / Fresh Fruits	Cantaloupe		Cantaloupe	4	15	365
+497	Produce / Fresh Fruits	Honeydew		Honeydew	7	4	365
+498	Grains, Beans & Pasta	Peanuts	boiled, shelled	Peanuts,boiled, shelled,peanut	1096		36500
+499	Grains, Beans & Pasta	Refried beans		Refried beans,refried bean	1096		
+500	Condiments, Sauces & Canned Goods	Relish		Relish	913	274	
+501	Shelf Stable Foods	Tomato paste		Tomato paste	822		91
+502	Shelf Stable Foods	Tapenade		Tapenade	274	274	
+503	Shelf Stable Foods	Flaxseed	whole seed	Flaxseed,whole seed,seed	731		
+504	Shelf Stable Foods	Flaxseed	ground	Flaxseed,ground		365	365
+505	Produce / Fresh Vegetables	Lemongrass		Lemongrass		9	183
+506	Produce / Fresh Vegetables	Cilantro		Cilantro	14	21	
+507	Produce / Fresh Vegetables	Mint		Mint	14	21	
+508	Produce / Fresh Vegetables	Basil	dried	Basil,dried	365		
+509	Produce / Fresh Vegetables	Basil	fresh	Basil,fresh	5	10	
+510	Produce / Fresh Vegetables	Oregano		Oregano	14	21	
+511	Produce / Fresh Vegetables	Rosemary		Rosemary	14	21	
+512	Produce / Fresh Vegetables	Chives		Chives	14	21	
+513	Produce / Fresh Vegetables	Thyme		Thyme	14	21	
+514	Deli & Prepared Foods	Turkey	pre-packaged, luncheon/deli meat	Turkey,pre-packaged,luncheon/deli meat,packaged,luncheon,deli		14	61
+515	Deli & Prepared Foods	Ham	pre-packaged, luncheon/deli meat	Ham,pre-packaged,luncheon/deli meat,packaged,luncheon,deli		14	61
+516	Deli & Prepared Foods	Salami	pre-packaged, luncheon/deli meat	Salami,pre-packaged,luncheon meat,deli meat,packaged,luncheon/deli,pre		14	61
+517	Deli & Prepared Foods	Chicken	pre-packaged, luncheon/deli meat	Chicken,pre-packaged,luncheon meat,deli meat,packaged		14	61
+518	Deli & Prepared Foods	Canadian bacon	whole	Canadian bacon,bacon,whole		14	61
+519	Deli & Prepared Foods	Canadian bacon	sliced	Canadian bacon,bacon,sliced		80	365
+520	Shelf Stable Foods	Canola oil		Canola oil,canola	365		
+521	Shelf Stable Foods	Almond oil		Almond oil,almond	365	731	
+522	Shelf Stable Foods	Sunflower oil		Sunflower oil,oil,sunflower	365		
+523	Shelf Stable Foods	Grapeseed oil		Grapeseed oil,grapeseed,oil	365		
+524	Condiments, Sauces & Canned Goods	Duck fat		Duck fat,duck		30	
+525	Condiments, Sauces & Canned Goods	Bacon grease		Bacon grease,bacon,grease		183	365
+526	Condiments, Sauces & Canned Goods	Frying oil	re-used	Frying oil,re-used oil,oil		30	274
+527	Baked Goods / Baking and Cooking	Almond extract		Almond extract	731		
+528	Baked Goods / Baking and Cooking	Cinnamon extract		Cinnamon extract	731		
+529	Baked Goods / Baking and Cooking	Lemon extract		Lemon extract,lemon	731		
+530	Baked Goods / Baking and Cooking	Pure vanilla extract		vanilla,vanila extract	731		
+531	Baked Goods / Baking and Cooking	Butter flavor		Butter flavor,butter	731		
+532	Baked Goods / Baking and Cooking	Coconut flavor		Coconut flavor,coconut	731		
+533	Shelf Stable Foods	"Genuine" Maple syrup	unopened, glass	Genuine Maple syrup,syrup,unopened, glass	1461	36500	
+534	Shelf Stable Foods	"Genuine" Maple syrup	unopened, plastic	Genuine Maple syrup,syrup,unopened, plastic	731	731	
+536	Beverages	Lemon juice	fresh squeezed	Lemon juice,juice,fresh squeezed,squeezed,juices		6	365
+537	Beverages	Apple juice	fresh squeezed	Apple juice,juice,fresh squeezed,squeezed,juices,apple		6	365
+538	Beverages	Carrot juice	fresh squeezed	Carrot juice,juice,fresh squeezed,squeezed,juices		6	365
+539	Beverages	Hard liquors		Hard liquors,liquor	36500		
+540	Beverages	Cream liquors	unopened	Cream liquors,liquors,unopened,liquor	244		
+541	Beverages	Coffee	commercial ground, non-vacuum	Coffee,commercial ground, non-vacuum	731		365
+542	Baked Goods / Bakery	Macaroons	french	Macaroons,Macaroon,french	2		91
+543	Dairy Products & Eggs	Milk	lactose-free	Milk,lactose,lactose-free			
+544	Dairy Products & Eggs	String Cheese		String Cheese,cheese		152	
+545	Dairy Products & Eggs	Vegan Cheddar Cheese		Vegan Cheddar Cheese,cheese,cheddar		122	
+546	Dairy Products & Eggs	Quark	fresh cheese	Quark,fresh cheese,cheese		10	
+547	Produce / Fresh Vegetables	Zucchini	fresh, whole	Zucchini,fresh, whole		7	304
+548	Produce / Fresh Vegetables	Hot peppers		Hot peppers,pepper		7	274
+549	Produce / Fresh Vegetables	Bean sprouts		Bean sprouts,bean,sprouts		10	
+550	Produce / Fresh Vegetables	Swiss chard		Swiss chard,chard		14	
+551	Baked Goods / Refrigerated Dough	Puff pastry		Puff pastry,pastry,pastries,puff			365
+552	Baked Goods / Refrigerated Dough	Biscuits	refrigerated	Biscuits,Biscuits,refrigerated			
+553	Grains, Beans & Pasta	Tortillas	corn	Tortillas,corn	45	90	
+554	Baked Goods / Refrigerated Dough	Pie crust	refrigerated	Pie crust,crust,refrigerated,pie			61
+555	Shelf Stable Foods	Granola		Granola	274		
+556	Shelf Stable Foods	Pork rinds		Pork rinds,pork,rinds	122		
+557	Condiments, Sauces & Canned Goods	Apple cider vinegar		Apple cider vinegar,Apple cider, vinegar,cider,apple	36500		
+558	Beverages	Nutrition supplement drinks	canned	Nutrition supplement drinks,drinks,canned,supplement,Boost,Ensure	1826		
+559	Condiments, Sauces & Canned Goods	Hot sauce		Hot sauce,sauce	183		
+560	Condiments, Sauces & Canned Goods	Thai red curry paste		Thai red curry paste,red curry paste,curry paste,paste,curry	731		
+561	Baked Goods / Baking and Cooking	Yeast	packaged	Yeast,packaged	731		183
+562	Produce / Fresh Fruits	Applesauce	homemade	Applesauce,homemade		21	365
+563	Meat / Smoked or Processed	Pate	meat	Pate,meat		7	
+564	Poultry / Cooked or Processed	Pate	poultry	Pate,poultry		7	
+565	Condiments, Sauces & Canned Goods	Cranberry sauce	canned	Cranberry sauce,sauce,canned	731		
+566	Condiments, Sauces & Canned Goods	Cranberry sauce	homemade	Cranberry sauce,sauce,homemade		10	
+567	Beverages	Vegetable juice	shelf-stable	Vegetable juice,stable,shelf,shelf-stable	548		
+568	Beverages	Vegetable juice	commercial, sold refrigerated	Vegetable juice,commercial,refrigerated,vegetable		30	
+569	Beverages	Vegetable juice	homemade	Vegetable juice,juices,homemade,vegetable			
+570	Produce / Fresh Vegetables	Marinated vegetables	in oil	Marinated vegetables,vegetables,oil,vegetable		4	
+571	Food Purchased Frozen	Pizza	frozen	Pizza,frozen		4	365
+572	Deli & Prepared Foods	Salsa	fresh	Salsa,fresh		7	
+573	Shelf Stable Foods	Chia seeds		Chia seeds,chia,seed,seeds	548		
+574	Baked Goods / Bakery	Bread	homemade	Bread,Breads,homemade	5	91	
+575	Grains, Beans & Pasta	Amaranth	whole grain	Amaranth,whole grain,grain	122		244
+576	Baked Goods / Baking and Cooking	Amaranth	flour, meal	Amaranth,flour,meal	61		122
+577	Grains, Beans & Pasta	Barley	whole grain	Barley,whole grain,grain	183		365
+578	Baked Goods / Baking and Cooking	Barley	flour, meal	Barley,flour, meal	91		183
+579	Grains, Beans & Pasta	Buckwheat	whole grain	Buckwheat,whole grain,grain	61		122
+580	Baked Goods / Baking and Cooking	Buckwheat	flour, meal	Buckwheat,flour, meal,meal	30		61
+581	Grains, Beans & Pasta	Farro	whole grain	Farro,whole grain,grain	183		365
+582	Baked Goods / Baking and Cooking	Farro	flour, meal	Farro,flour, meal	91		183
+583	Grains, Beans & Pasta	Millet	whole grain	Millet,whole grain,grain	61		122
+584	Baked Goods / Baking and Cooking	Millet	flour, meal	Millet,flour, meal	30		61
+585	Grains, Beans & Pasta	Oats	whole grain	Oat,Oats,whole grain,grain	122		244
+586	Baked Goods / Baking and Cooking	Oats	flour, meal	Oats,Oat,flour, meal	61		122
+587	Grains, Beans & Pasta	Rye	whole grain	Rye,whole grain,grain	183		365
+588	Baked Goods / Baking and Cooking	Rye	flour, meal	Rye,flour, meal	91		183
+589	Grains, Beans & Pasta	Sorghum	whole grain	Sorghum,whole grain,grain	122		244
+590	Baked Goods / Baking and Cooking	Sorghum	flour, meal	Sorghum,flour, meal	61		122
+591	Grains, Beans & Pasta	Spelt	whole grain	Spelt,whole grain,grain	183		365
+592	Baked Goods / Baking and Cooking	Spelt	flour, meal	Spelt,flour, meal	91		183
+593	Grains, Beans & Pasta	Teff	whole grain	Teff,whole grain,grain	122		244
+594	Baked Goods / Baking and Cooking	Teff	flour, meal	Teff,flour, meal	61		122
+595	Meat / Fresh	Rabbit	whole, fresh	Rabbit,whole, fresh		2	274
+596	Produce / Fresh Vegetables	Spaghetti squash	whole	Spaghetti squash,squash,whole	61	14	
+597	Produce / Fresh Vegetables	Spaghetti squash	cut	Spaghetti squash,squash,cut		5	
+598	Baked Goods / Baking and Cooking	Garam masala		Garam masala	365		
+599	Condiments, Sauces & Canned Goods	Tomato sauce	spaghetti, pizza	Tomato sauce,sauce,spaghetti, pizza			
+600	Produce / Fresh Vegetables	Cherry tomatoes		Cherry, tomatoes,tomato	10	5	
+601	Shelf Stable Foods	Coconut cream	canned	coconut cream,coconut,cream,canned,can	1826		91
+602	Shelf Stable Foods	Coconut milk	canned	coconut milk,coconut,milk,canned,can	1826		91
+603	Deli & Prepared Foods	Coleslaw	homemade, prepared	coleslaw,homemade,homemade coleslaw,prepared,prepared coleslaw		5	
+604	Shelf Stable Foods	Pumpkin seeds	raw, no shell	pumpkin,pumpkin seed,pumpkin seeds,seed,seeds	183	183	
+605	Shelf Stable Foods	Pumpkin seeds	raw, in-shell	pumpkin,pumpkin seed,pumpkin seeds,seed,seeds	183		
+606	Shelf Stable Foods	Pumpkin seeds	roasted, no-shell	pumpkin,pumpkin seed,pumpkin seeds,seed,seeds	183		
+607	Shelf Stable Foods	Pumpkin seeds	roasted, in-shell	pumpkin,pumpkin seed,pumpkin seeds,seed,seeds	183		
+608	Shelf Stable Foods	Sunflower seeds	raw, unsalted, no shell	sunflower,sunflower seed,sunflower seeds,seed,seeds	365		
+609	Shelf Stable Foods	Sunflower seeds	roasted, no shell	sunflower,sunflower seed,sunflower seeds,seed,seeds,kernal,shell	365		
+610	Shelf Stable Foods	Sunflower seeds	roasted, salted, in shell	sunflower,sunflower seed,sunflower seeds,seed,seeds			
+611	Produce / Fresh Vegetables	Parsley	fresh	parsley		3	122
+612	Shelf Stable Foods	Sesame oil		sesame oil,sesame,oil	731		
+613	Shelf Stable Foods	Sesame seeds		sesame seeds,sesame,seeds,seed	1826		
+614	Shelf Stable Foods	Capers	in jar	capers,caper,jar capers,in jar,jar			
+615	Shelf Stable Foods	Chocolate hazlenut spread		hazelnut spread, spread, hazelnut, chocolate spread, chocolate,Nutella,cocoa,cocoa spread			
+616	Shelf Stable Foods	Roasted nuts (peanuts, cashews, almonds)		roasted nuts,roasted,nuts,roasted peanuts,roasted almonds,roasted cashews,almonds,cashews,peanuts			
+617	Shelf Stable Foods	Tuna	packet	tuna packet,tuna,packet,retort,retort packaging	548		
+618	Shelf Stable Foods	Tuna	canned	canned tuna,tuna,canned	1096		
+619	Shelf Stable Foods	Seafood	canned	canned seafood,seafood,canned	365		
+620	Dairy Products & Eggs	Pimento cheese	packaged	pimento cheese,pimento,cheese			
+621	Meat / Fresh	Bison	whole	bison whole,bison,whole		5	274
+622	Meat / Fresh	Bison	ground	ground bison,bison,ground		2	122
+623	Condiments, Sauces & Canned Goods	Salad dressing	creamy	creamy salad dressing,salad,dressing,salad dressing,creamy	183		
+624	Condiments, Sauces & Canned Goods	Salad dressing	vinaigrette,homemade	salad dressing,vinaigrette,salad,dressing,homemade		21	
+625	Condiments, Sauces & Canned Goods	Salad dressing	vinaigrette	salad dressing,vinaigrette,salad,dressing	183		
+626	Condiments, Sauces & Canned Goods	Salad dressing	dry,packaged	salad dressing,salad,dressing,dry,packaged,package,powdered,powder			
+627	Shelf Stable Foods	Grits	boxed	boxed grits,grits,boxed,box	365		
+628	Dairy Products & Eggs	Cheese Curds	fresh, unaged	cheese curd,cheese,curd,curds,cheese curds		14	122
+629	Deli & Prepared Foods	Vegetable soup	homemade	vegetable soup,vegetable,soup		4	91
+630	Meat / Fresh	Chorizo	fresh	fresh chorizo,chorizo		2	61
+631	Meat / Smoked or Processed	Chorizo	smoked and processed, uncooked	smoked chorizo,chorizo,processed chorizo,smoked,processed,uncooked,uncooked processed chorizo,uncooked smoked chorizo		7	61
+632	Meat / Smoked or Processed	Chorizo	smoked and processed, cooked	smoked chorizo,chorizo,processed chorizo,smoked,processed,cooked,cooked processed chorizo,cooked smoked chorizo	365		183
+633	Shelf Stable Foods	Beets	pickled	pickled beets,beets,pickled	365		
+634	Baked Goods / Refrigerated Dough	Cinnamon rolls	unbaked, tube	cinnamon rolls,cinnamon roll,cinnamon,roll,rolls			
+635	Baked Goods / Baking and Cooking	Cinnamon rolls	baked	cinnamon rolls,cinnamon roll,cinnamon,roll,rolls	3		91
+636	Condiments, Sauces & Canned Goods	Cooking wine		cooking wine,wine,cooking			
+637	Grains, Beans & Pasta	Bulgur		bulgur	365		
+638	Meat / Fresh	Bratwurst	fresh	fresh brautwurst,brautwurst,fresh		3	91
+639	Meat / Smoked or Processed	Bratwurst	smoked and processed	smoked brautwurst,processed brautwurst,bratwurst,smoked,processed		7	91
+640	Produce / Fresh Vegetables	Edamame	fresh	edamame,fresh,fresh edamame,soybeans,soybean		5	
+641	Food Purchased Frozen	Edamame	frozen	edamame,frozen,frozen edamame,soybean,soybeans			731
+642	Shelf Stable Foods	Edamame	salted, dry roasted, out of pod	edamame,soybean,soybeans,salted,roasted,dry roasted	365	183	
+643	Shelf Stable Foods	Breadcrumbs	commercial	breadcrumbs,breadcrumb	183		
+644	Shelf Stable Foods	Milk	shelf-stable	shelf stable milk,milk,shelf,stable,UHT,ultrapasteurized,aseptic packaging	365		
+645	Deli & Prepared Foods	Salsa	homemade, fresh	homemade salsa,homemade,salsa		7	365
+646	Condiments, Sauces & Canned Goods	Salsa	homemade, canned	homemade salsa,homemade,salsa	365		
+647	Condiments, Sauces & Canned Goods	Tomato Sauce	homemade, canned	homemade tomato sauce,homemade sauce,homemade spaghetti sauce,spaghetti sauce,tomato sauce,homemade	365		
+648	Condiments, Sauces & Canned Goods	Barbecue Sauce	homemade, canned	homemade barbecue sauce,homemade sauce,homemade BBQ sauce,BBQ sauce,barbecue sauce	365		
+649	Dairy Products & Eggs	Ghee		ghee,clarified butter,clarified,butter	244	731	
+650	Shelf Stable Foods	Corn syrup		corn syrup,corn,syrup	1096		
+651	Shelf Stable Foods	Nutrition supplement drinks	bottled	Nutrition supplement drinks,drinks,bottled,supplement			
+652	Shelf Stable Foods	Instant breakfast drinks	bottled	instant breakfast drinks,instant,breakfast,drinks,instant breakfast,instant drink,carnation,bottled instant breakfast drink,bottled instant breakfast,bottled breakfast	183		
+653	Shelf Stable Foods	Pine nuts		pine nuts,pine nut,pine,nut,nuts	21	91	274
+654	Baked Goods / Baking and Cooking	Coconut flour		coconut flour,coconut,flour		365	365
+655	Shelf Stable Foods	Pecans	chopped	chopped pecans,pecan,pecans,chopped		365	731
+656	Shelf Stable Foods	Polenta	shelf-stable	polenta,shelf stable,shelf stable polenta			
+657	Food Purchased Frozen	Polenta	frozen	polenta,frozen,frozen polenta			365
+658	Shelf Stable Foods	Cereal or granola bars		bars,bar,granola bars,granola bar,granola,cereal bars,cereal bar,nutrition bars,nutrition bar,energy bars,energy bar,health bars,health bar,fruit bars,fruit bar,snack bars,snack barsnack,,nut bars,nut bar,seed bars,seed bar,crunchy bars,crunchy bar,breakfast,breakfast bar,breakfast bars	365		
+659	Shelf Stable Foods	Milk	ultra-pasteurized	ultra pasteurized milk,milk,pasteurized,ultra		91	
+660	Beverages	Coconut water		coconut water,coconut,water	365		
+661	Produce / Fresh Vegetables	Celery root		celeriac,celery root,celery		7	
+662	Beverages	Apple cider	fresh	apple cider,apple,cider	3	21	36500
+663	Beverages	Yuzu juice		yuzu juice,yuzu,juice	183	365	731
+664	Beverages	Yuzu	fruit, fresh	yuzu,yuzu fruit		7	36500
+665	Meat / Smoked or Processed	Pastrami		pastrami		40	
+666	Food Purchased Frozen	Kugel	commercial	kugel,commercial,commercial kugel			365
+667	Deli & Prepared Foods	Kugel	homemade	kugel,homemade,homemade kugel		4	30
+668	Shelf Stable Foods	Avocado Oil		avodaco oil,avocado,oil	731		
+669	Condiments, Sauces & Canned Goods	Balsamic vinegar		balsamic vinegar,balsamic,vinegar	1826		
+670	Condiments, Sauces & Canned Goods	Aioli	homemade	garlic aioli,aioli,garlic,mayonnaise,mayo,garlic mayo,garlic mayonnaise,mayo		4	
+671	Condiments, Sauces & Canned Goods	Salad dressing	homemade	homemade salad dressing,homemade,salad dressing,salad,dressing			
+672	Shelf Stable Foods	Base	beef, vegetable	beef base,vegetable base,base,beef,vegetable			
+673	Condiments, Sauces & Canned Goods	Anchovies	canned	anchovies,anchovy,canned anchovies	1826		61
+674	Produce / Fresh Vegetables	Radicchio		radicchio		21	
+675	Meat / Smoked or Processed	Prosciutto		prosciutto		91	30
+676	Meat / Smoked or Processed	Ham	uncured, fresh, cooked	ham,uncured,fresh,cooked,uncured ham,fully cooked,fully cooked uncured ham		4	122
+677	Meat / Fresh	Ham	uncured, fresh, uncooked	ham,uncured,fresh,uncooked,uncured ham,uncured ham uncooked		5	183
+678	Produce / Fresh Vegetables	Arugula		arugula,greens,salad greens,salad		7	
+679	Grains, Beans & Pasta	Mung bean	sprouts	sprouted mung beans,sprouted mung bean,sprout,mung beans,mung bean,mung,bean,mungbean,sprouts		42	
+680	Grains, Beans & Pasta	Mung bean	dry, food-grade bags	mung beans,mung bean,mung,bean,dry mung beans,dry,bag,bagged mung beans	365	365	365
+681	Grains, Beans & Pasta	Mung bean	dry, vacuum-sealed	mung beans,mung bean,mung,bean,dry mung beans,dry,vacuum sealed,vacuum sealed mung beans	3653		
+682	Shelf Stable Foods	Croutons		croutons,crouton,bread	183	183	365
+683	Meat / Smoked or Processed	Bacon	uncured	uncured bacon,nitrite-free bacon,natural bacon,uncured,nitrite-free,nitrite,natural,bacon		7	28
+684	Shelf Stable Foods	Mustard	dried, ground	mustard,dried mustard,ground mustard,dried ground mustard	183		731

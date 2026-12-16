@@ -1,0 +1,115 @@
+{
+ "type": "flowchart",
+ "motion": "trace",
+ "title": "Assessment: what the facts mean",
+ "subtitle": "Where this sits: 1 Readiness, 2 Tests, 3 Risk, then Planning",
+ "nodes": [
+  {
+   "id": "dash",
+   "label": "Dashboard",
+   "row": 0,
+   "col": 1,
+   "shape": "terminal",
+   "sub": "row per lifeline"
+  },
+  {
+   "id": "rdy",
+   "label": "Readiness",
+   "row": 1,
+   "col": 1,
+   "sub": "days, lifelines, pathways",
+   "focal": true
+  },
+  {
+   "id": "hd",
+   "label": "Hunker-Down Test",
+   "row": 2,
+   "col": 0,
+   "sub": "what runs out first"
+  },
+  {
+   "id": "bo",
+   "label": "Bug-Out Test",
+   "row": 2,
+   "col": 2,
+   "sub": "kits now, or with time; runs kept"
+  },
+  {
+   "id": "risk",
+   "label": "Risk",
+   "row": 3,
+   "col": 1,
+   "sub": "likelihood x severity"
+  },
+  {
+   "id": "goal",
+   "label": "Make it a goal",
+   "row": 4,
+   "col": 0,
+   "sub": "Goals"
+  },
+  {
+   "id": "plan",
+   "label": "Planning",
+   "row": 4,
+   "col": 1,
+   "shape": "terminal"
+  },
+  {
+   "id": "rep",
+   "label": "Reports",
+   "row": 4,
+   "col": 2,
+   "sub": "read or print",
+   "icon": "document"
+  }
+ ],
+ "edges": [
+  [
+   "dash",
+   "rdy",
+   "",
+   "primary"
+  ],
+  [
+   "rdy",
+   "hd",
+   "",
+   "primary"
+  ],
+  [
+   "rdy",
+   "bo"
+  ],
+  [
+   "hd",
+   "risk",
+   "",
+   "primary"
+  ],
+  [
+   "bo",
+   "risk"
+  ],
+  [
+   "risk",
+   "plan",
+   "",
+   "primary"
+  ],
+  [
+   "hd",
+   "goal",
+   "gaps"
+  ],
+  [
+   "bo",
+   "goal",
+   "gaps"
+  ],
+  [
+   "risk",
+   "rep"
+  ]
+ ]
+}

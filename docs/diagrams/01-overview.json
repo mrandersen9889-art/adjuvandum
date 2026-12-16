@@ -1,0 +1,128 @@
+{
+ "type": "flowchart",
+ "motion": "trace",
+ "title": "Adjuvandum: the whole flow",
+ "subtitle": "The sidebar order is the work order: facts, then what they mean, then the answers",
+ "nodes": [
+  {
+   "id": "in",
+   "label": "Sign in",
+   "row": 0,
+   "col": 1,
+   "shape": "terminal",
+   "icon": "key"
+  },
+  {
+   "id": "dash",
+   "label": "Dashboard",
+   "row": 1,
+   "col": 1,
+   "icon": "home"
+  },
+  {
+   "id": "par",
+   "label": "Parameters",
+   "row": 2,
+   "col": 1,
+   "sub": "people, supplies"
+  },
+  {
+   "id": "ass",
+   "label": "Assessment",
+   "row": 3,
+   "col": 1,
+   "sub": "readiness, tests, risk",
+   "focal": true
+  },
+  {
+   "id": "plan",
+   "label": "Planning",
+   "row": 4,
+   "col": 1,
+   "sub": "plans, tasks, goals"
+  },
+  {
+   "id": "ev",
+   "label": "Event comes?",
+   "row": 5,
+   "col": 1,
+   "shape": "decision"
+  },
+  {
+   "id": "stay",
+   "label": "Emergency mode",
+   "row": 6,
+   "col": 0,
+   "sub": "hunker down",
+   "icon": "flag"
+  },
+  {
+   "id": "go",
+   "label": "Bug out",
+   "row": 6,
+   "col": 2,
+   "sub": "leave home",
+   "icon": "car"
+  },
+  {
+   "id": "lib",
+   "label": "Library",
+   "row": 2,
+   "col": 0,
+   "sub": "look things up",
+   "kind": "muted"
+  }
+ ],
+ "edges": [
+  [
+   "in",
+   "dash",
+   "",
+   "primary"
+  ],
+  [
+   "dash",
+   "par",
+   "",
+   "primary"
+  ],
+  [
+   "par",
+   "ass",
+   "",
+   "primary"
+  ],
+  [
+   "ass",
+   "plan",
+   "",
+   "primary"
+  ],
+  [
+   "plan",
+   "ev",
+   "",
+   "primary"
+  ],
+  [
+   "ev",
+   "stay",
+   "stay"
+  ],
+  [
+   "ev",
+   "go",
+   "leave"
+  ],
+  [
+   "ev",
+   "dash",
+   "not yet"
+  ],
+  [
+   "lib",
+   "par",
+   "reference"
+  ]
+ ]
+}

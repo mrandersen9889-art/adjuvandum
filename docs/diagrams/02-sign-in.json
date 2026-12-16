@@ -1,0 +1,41 @@
+{
+  "type": "flowchart",
+  "motion": "trace",
+  "title": "Signing in",
+  "subtitle": "Unlock and Setup screens",
+  "nodes": [
+    {"id":"open","label":"Open the app","row":0,"col":1,"shape":"terminal"},
+    {"id":"has","label":"Household on this computer?","row":1,"col":1,"shape":"decision"},
+    {
+      "id": "pin",
+      "label": "Type PIN",
+      "row": 2,
+      "col": 1,
+      "sub": "last household shown first",
+      "focal": true,
+      "icon": "key"
+    },
+    {"id":"new","label":"Set up new","row":2,"col":2,"sub":"PIN + recovery key"},
+    {
+      "id": "other",
+      "label": "Other ways in",
+      "row": 3,
+      "col": 0,
+      "sub": "recovery key, restore, move, bring back"
+    },
+    {"id":"byb","label":"Before you begin","row":3,"col":2,"sub":"ZIP, where you live"},
+    {"id":"dash","label":"Dashboard","row":4,"col":1,"shape":"terminal"},
+    {"id":"demo","label":"Tutorial practice","row":4,"col":0,"sub":"PIN: practice","kind":"muted"}
+  ],
+  "edges": [
+    ["open","has","","primary"],
+    ["has","pin","yes","primary"],
+    ["has","new","no"],
+    ["pin","dash","","primary"],
+    ["pin","other","forgot or moving"],
+    ["new","byb"],
+    ["byb","dash"],
+    ["other","dash"],
+    ["demo","dash","practice household"]
+  ]
+}

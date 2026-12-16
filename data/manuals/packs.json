@@ -1,0 +1,11 @@
+{
+  "about": "How the Library's books travel (2026-12-03): six downloads, each under the 2 GB a GitHub release file may hold. A book belongs to the first pack with a shelf its topic starts with. scripts/pack-library.mjs builds the zips; the app reads this file to say which packs a computer still needs.",
+  "packs": [
+    { "number": 1, "name": "Sacred Theology", "zip": "Adjuvandum-Library-1-Sacred-Theology.zip", "shelves": ["Sacred Theology"] },
+    { "number": 2, "name": "The Arts of Learning", "zip": "Adjuvandum-Library-2-Arts-of-Learning.zip", "shelves": ["The Arts of Learning"] },
+    { "number": 3, "name": "Theoretical Knowledge", "zip": "Adjuvandum-Library-3-Theoretical-Knowledge.zip", "shelves": ["Theoretical Knowledge"] },
+    { "number": 4, "name": "Practical Knowledge", "zip": "Adjuvandum-Library-4-Practical-Knowledge.zip", "shelves": ["Practical Knowledge"] },
+    { "number": 5, "name": "Productive Knowledge, part 1: farm, table, medicine and cloth", "zip": "Adjuvandum-Library-5-Farm-Table-Medicine-Cloth.zip", "shelves": ["Productive Knowledge › Agriculture", "Productive Knowledge › Hunting and the table", "Productive Knowledge › Medicine", "Productive Knowledge › Fabric-making"] },
+    { "number": 6, "name": "Productive Knowledge, part 2: building, tools, machines, travel and games", "zip": "Adjuvandum-Library-6-Building-Tools-Travel.zip", "shelves": ["Productive Knowledge"] }
+  ]
+}

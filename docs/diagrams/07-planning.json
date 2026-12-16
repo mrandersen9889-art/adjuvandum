@@ -1,0 +1,35 @@
+{
+  "type": "flowchart",
+  "motion": "trace",
+  "title": "Planning: the answers",
+  "subtitle": "Plans for each event; drills repeat inside Plans; goals feed the shopping list",
+  "nodes": [
+    {
+      "id": "plans",
+      "label": "Emergency Plans",
+      "row": 0,
+      "col": 1,
+      "sub": "one per event",
+      "focal": true,
+      "icon": "document"
+    },
+    {"id":"roles","label":"Who does what","row":1,"col":0,"sub":"roles in every plan"},
+    {"id":"print","label":"One-page plan","row":1,"col":2,"sub":"print, drill log"},
+    {"id":"tasks","label":"Tasks","row":2,"col":1,"sub":"recurring work; posts what it uses"},
+    {"id":"goals","label":"Goals","row":3,"col":1,"sub":"72 hours to 5 years"},
+    {"id":"shop","label":"Shopping trip","row":4,"col":0,"sub":"buy toward goals","icon":"cart"},
+    {"id":"skills","label":"Skills","row":4,"col":1,"sub":"practice in Library"},
+    {"id":"give","label":"Giving","row":4,"col":2,"sub":"above 3 months supply","icon":"gift"},
+    {"id":"leave","label":"Kits, Bug out","sub":"links on leaving plans only","row":2,"col":2}
+  ],
+  "edges": [
+    ["plans","roles"],
+    ["plans","print"],
+    ["tasks","goals","","primary"],
+    ["goals","skills","","primary"],
+    ["goals","give","surplus"],
+    ["plans","leave","fire, evacuation"],
+    ["goals","shop","both ways linked"],
+    ["tasks","goals","","primary"]
+  ]
+}

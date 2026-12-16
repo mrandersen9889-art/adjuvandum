@@ -1,0 +1,26 @@
+{
+  "type": "flowchart",
+  "motion": "trace",
+  "title": "Bugging out",
+  "subtitle": "Leaving home with kits and vehicle",
+  "nodes": [
+    {"id":"kits","label":"Kits","row":0,"col":1,"sub":"what goes, weights"},
+    {"id":"loc","label":"Locations","row":1,"col":0,"sub":"places ticked for bug-out"},
+    {"id":"veh","label":"Vehicles","row":0,"col":2,"sub":"fuel kept for leaving","icon":"car"},
+    {"id":"test","label":"Bug-Out Test","row":1,"col":1,"sub":"1, 3, 7, 30 days","focal":true},
+    {"id":"ok","label":"Ready enough?","row":2,"col":1,"shape":"decision"},
+    {"id":"fix","label":"Goals","row":2,"col":0,"sub":"fill kit gaps"},
+    {"id":"bo","label":"Bug out","row":3,"col":1,"sub":"grab list, who carries what"},
+    {"id":"go","label":"Go","row":4,"col":1,"shape":"terminal"}
+  ],
+  "edges": [
+    ["loc","test"],
+    ["kits","test","","primary"],
+    ["veh","test"],
+    ["test","ok","","primary"],
+    ["ok","fix","no"],
+    ["fix","kits","pack more"],
+    ["ok","bo","yes","primary"],
+    ["bo","go","","primary"]
+  ]
+}

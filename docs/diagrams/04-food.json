@@ -1,0 +1,115 @@
+{
+ "type": "flowchart",
+ "motion": "trace",
+ "title": "Food going out",
+ "subtitle": "Food leaves stock only for a stated reason",
+ "nodes": [
+  {
+   "id": "stock",
+   "label": "Food in stock",
+   "row": 0,
+   "col": 1,
+   "shape": "terminal"
+  },
+  {
+   "id": "why",
+   "label": "Why is it leaving?",
+   "row": 1,
+   "col": 1,
+   "shape": "decision"
+  },
+  {
+   "id": "meal",
+   "label": "Meals",
+   "row": 2,
+   "col": 0,
+   "sub": "3 steps; snack counts",
+   "focal": true
+  },
+  {
+   "id": "burn",
+   "label": "Cooked on a burner?",
+   "row": 3,
+   "col": 0,
+   "shape": "decision"
+  },
+  {
+   "id": "fuel",
+   "label": "Take fuel out",
+   "row": 4,
+   "col": 0,
+   "sub": "optional"
+  },
+  {
+   "id": "give",
+   "label": "Giving",
+   "row": 2,
+   "col": 1,
+   "sub": "gift record"
+  },
+  {
+   "id": "lost",
+   "label": "Spoiled, lost, stolen",
+   "row": 2,
+   "col": 2,
+   "sub": "also pet food, traded, count fix"
+  },
+  {
+   "id": "dash",
+   "label": "How we are eating",
+   "row": 4,
+   "col": 1,
+   "shape": "terminal",
+   "sub": "Dashboard + report"
+  }
+ ],
+ "edges": [
+  [
+   "stock",
+   "why",
+   "",
+   "primary"
+  ],
+  [
+   "why",
+   "meal",
+   "eaten",
+   "primary"
+  ],
+  [
+   "why",
+   "give",
+   "given"
+  ],
+  [
+   "why",
+   "lost",
+   "other"
+  ],
+  [
+   "meal",
+   "burn",
+   "",
+   "primary"
+  ],
+  [
+   "burn",
+   "fuel",
+   "yes"
+  ],
+  [
+   "burn",
+   "dash",
+   "no",
+   "primary"
+  ],
+  [
+   "fuel",
+   "dash"
+  ],
+  [
+   "give",
+   "dash"
+  ]
+ ]
+}

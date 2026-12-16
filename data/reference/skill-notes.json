@@ -1,0 +1,2031 @@
+{
+  "_about": "One line for each skill in skills.json: what it is (about), a first step (start), and where to read (read: a Library manual key, manual-..., or a starter guide key from guides.json; null when the Library has nothing fitting yet). Written for this app on 2026-12-01 at the author's request (one line, plus how to start); every entry needs the household's review. Safety rules hold here as everywhere: foraging and mushrooms only with an expert, never the carrot family, firearms locked away from children.",
+  "status": "draft, needs review",
+  "notes": {
+    "Water purification": {
+      "about": "Making doubtful water safe to drink: settle, filter, then boil, bleach or disinfect.",
+      "start": "Boil and bleach a gallon by the card, then practice both on a camping trip.",
+      "read": "water-boil-bleach-card"
+    },
+    "Water storage and rotation": {
+      "about": "Keeping a gallon per person per day in clean, sealed, dated containers, and turning it over.",
+      "start": "Fill and date containers for three days' water, and set a yearly refill reminder.",
+      "read": "water-store"
+    },
+    "Rainwater harvesting": {
+      "about": "Catching roof runoff in barrels or cisterns, with a first-flush diverter, for garden and backup water.",
+      "start": "Set one barrel under a downspout and learn the local rules on collecting rain.",
+      "read": "water-crude-means"
+    },
+    "Well and pump maintenance": {
+      "about": "Keeping a well, its pump and pressure tank working, and drawing water when the power is out.",
+      "start": "Find your well cap, pump and tank, and learn how a hand pump could be fitted.",
+      "read": "manual-pc-wells"
+    },
+    "Finding and assessing wild water": {
+      "about": "Locating water outdoors (springs, seeps, streams, dew) and judging what it needs before drinking.",
+      "start": "Read the water chapter of the survival manual, then walk a nearby watershed with it.",
+      "read": "manual-fm-21-76"
+    },
+    "Building water filters": {
+      "about": "Making sand, charcoal and cloth filters that clear water before it is disinfected.",
+      "start": "Build a bucket charcoal-sand filter by the guide and test it with muddy water.",
+      "read": "charcoal-sand-filter"
+    },
+    "Solar water disinfection": {
+      "about": "Setting clear bottles of clear water in full sun for six hours or more (SODIS) to kill germs.",
+      "start": "Try one bottle on a sunny day and note the time it takes; it does not remove chemicals.",
+      "read": "water-make-safe"
+    },
+    "Gray-water reuse": {
+      "about": "Using sink, bath and laundry water again for flushing and watering non-food plants.",
+      "start": "Save a bucket of bath water to flush a toilet during the next outage.",
+      "read": "manual-fb-1227-sewage"
+    },
+    "Spring development and gravity water": {
+      "about": "Boxing in a spring and piping it downhill so water flows without power.",
+      "start": "Read the spring-box guide and look for any seep or spring on land you can use.",
+      "read": "spring-box"
+    },
+    "Fire starting": {
+      "about": "Lighting and keeping a fire with matches, ferro rod, flint and steel, or a lens, in wet weather too.",
+      "start": "Light five fires in a row with one match each, using tinder you gathered.",
+      "read": "manual-atp-3-50-21"
+    },
+    "Wood stove and fireplace use": {
+      "about": "Heating and cooking with wood safely: drafting, banking overnight, ash removal and clearances.",
+      "start": "Learn your stove's damper and draft, and keep a carbon monoxide alarm near it.",
+      "read": "manual-fb-1889-fireplaces"
+    },
+    "Firewood cutting and seasoning": {
+      "about": "Felling, bucking, splitting and drying wood a year ahead, and knowing which species burn best.",
+      "start": "Split and stack a half cord off the ground and under cover, and date it.",
+      "read": "manual-cheyney-farm-woodlot"
+    },
+    "Chainsaw use and care": {
+      "about": "Running a chainsaw safely: chaps, kickback, sharpening the chain, mixing fuel and felling cuts.",
+      "start": "Take a chainsaw safety course, and never cut alone; start with bucking downed logs.",
+      "read": "manual-pinchot-primer-forestry-2"
+    },
+    "Ax and splitting maul use": {
+      "about": "Chopping and splitting with hand tools: stance, swing, sharpening and replacing a handle.",
+      "start": "Split a pile of rounds with a maul, then sharpen your ax by the book.",
+      "read": "manual-ax-to-grind"
+    },
+    "Insulating and winterizing a home": {
+      "about": "Keeping heat in: sealing drafts, insulating, and closing off rooms to heat one living space.",
+      "start": "Walk the house on a cold day with a candle to find drafts, and seal three.",
+      "read": "manual-senner-heating-farm-home"
+    },
+    "Carbon monoxide safety": {
+      "about": "Preventing poisoning from generators, stoves, heaters and grills, and knowing the signs.",
+      "start": "Read the card, fit a battery CO alarm on each floor, and never run fuel engines indoors.",
+      "read": "co-card"
+    },
+    "Lantern and lamp care": {
+      "about": "Running oil, kerosene and battery lanterns: wicks, mantles, fuel storage and safe placement.",
+      "start": "Light and trim an oil lamp, and store its fuel away from the living space.",
+      "read": "basic-kit"
+    },
+    "Candle making for light": {
+      "about": "Making candles from tallow or beeswax for light when there is no power.",
+      "start": "Dip a few tallow candles by the card and time how long one burns.",
+      "read": "tallow-candles-card"
+    },
+    "Solar and battery systems": {
+      "about": "Sizing and running solar panels, charge controllers, batteries and inverters for a home or a few loads.",
+      "start": "Run one light and a radio from a small panel and battery, and log a week of output.",
+      "read": "off-grid-power-basics"
+    },
+    "Generator operation": {
+      "about": "Running a generator outdoors and safely: fueling cold, transfer switches or cords, load and upkeep.",
+      "start": "Start it every month under load, outside, far from windows, with a CO alarm inside.",
+      "read": "co-safety"
+    },
+    "Battery care and charging": {
+      "about": "Keeping lead-acid, lithium and AA/AAA cells charged, stored and rotated so they work when needed.",
+      "start": "List every battery size the household uses and keep rechargeables with a charger.",
+      "read": "off-grid-power-basics"
+    },
+    "Fuel storage and stabilizing": {
+      "about": "Storing gasoline, diesel, propane and kerosene safely, with stabilizer and rotation.",
+      "start": "Date your fuel cans, add stabilizer, and rotate them into the car every six months.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Load planning (what can run on what)": {
+      "about": "Working out which appliances a generator, battery or panel can run, and for how long.",
+      "start": "Write down the watts of your must-run items and add them up against your power source.",
+      "read": "off-grid-power-basics"
+    },
+    "Wind and micro-hydro power": {
+      "about": "Making electricity from wind or a small stream, and judging whether a site can support it.",
+      "start": "Read the guidebook's site chapter, then measure wind or stream flow for a season.",
+      "read": "manual-small-wind-guidebook"
+    },
+    "Off-grid living": {
+      "about": "Running a household without the grid: power, water, heat, waste and food as one system.",
+      "start": "Spend a weekend with the main breaker off and write down every gap you find.",
+      "read": "pioneer-homestead-system"
+    },
+    "Gardening": {
+      "about": "Growing vegetables and herbs: soil, sowing, watering, weeding and harvest through the seasons.",
+      "start": "Plant a small bed of easy crops (beans, squash, greens) and keep a garden notebook.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Seed saving": {
+      "about": "Keeping seed from open-pollinated plants true to type, dried and stored for next year.",
+      "start": "Save seed from beans or tomatoes this year; label, dry and store them cool and dark.",
+      "read": "manual-tracy-saving-seeds"
+    },
+    "Seed starting": {
+      "about": "Raising seedlings indoors or in a cold frame and hardening them off to transplant.",
+      "start": "Start a tray of tomatoes or cabbage six weeks before your last frost.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Composting": {
+      "about": "Turning kitchen scraps, leaves and manure into soil, with the right mix and moisture.",
+      "start": "Build one bin and layer browns and greens; turn it monthly.",
+      "read": "manual-king-soil"
+    },
+    "Soil building": {
+      "about": "Raising fertility with compost, manure, cover crops, rotation and ash, without bought fertilizer.",
+      "start": "Have one bed's soil tested, then add compost and a cover crop.",
+      "read": "manual-farmers-forty-centuries"
+    },
+    "Season extension (cold frames, row covers)": {
+      "about": "Growing earlier and later with cold frames, hot beds, row covers and mulch.",
+      "start": "Build a simple cold frame from an old window and sow greens in early spring.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Orchard and fruit tree care": {
+      "about": "Planting, feeding, pruning and protecting fruit trees and bushes for years of harvest.",
+      "start": "Plant two compatible fruit trees and learn their winter pruning.",
+      "read": "manual-bailey-nursery-book"
+    },
+    "Grafting and pruning": {
+      "about": "Joining scion to rootstock, and cutting trees and vines for shape, health and fruit.",
+      "start": "Prune one tree with the book in hand; try whip grafts on spare rootstock.",
+      "read": "manual-bailey-pruning-book"
+    },
+    "Permaculture design": {
+      "about": "Designing land so plants, animals, water and people support each other with little outside input.",
+      "start": "Map your land's sun, water and wind, then read Tree Crops for perennial food ideas.",
+      "read": "manual-tree-crops"
+    },
+    "Container and balcony gardening": {
+      "about": "Growing food and herbs in pots, buckets and boxes where there is no yard.",
+      "start": "Grow lettuce and a tomato in two buckets on a sunny step.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Greenhouse growing": {
+      "about": "Using a greenhouse or high tunnel for seedlings, winter greens and long-season crops.",
+      "start": "Start with a small hoop house over one bed and track its temperatures.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Pest control without chemicals": {
+      "about": "Protecting crops by rotation, hand-picking, barriers, companion plants and helpful insects.",
+      "start": "Walk the garden twice a week and hand-pick pests; learn the five worst in your area.",
+      "read": "manual-fb-856-garden-pests"
+    },
+    "Mushroom cultivation": {
+      "about": "Growing known mushrooms on logs, straw or sawdust from bought spawn, so there is no guessing.",
+      "start": "Inoculate a few oak logs with shiitake or a bucket of straw with oyster spawn.",
+      "read": "manual-fb-1587-mushrooms"
+    },
+    "Sprouting and microgreens": {
+      "about": "Sprouting seeds in a jar or tray for fresh greens in days, even in winter.",
+      "start": "Sprout a tablespoon of lentils or alfalfa in a jar, rinsing twice a day.",
+      "read": null
+    },
+    "Flower gardening": {
+      "about": "Growing flowers for beauty, cutting, pollinators and the table.",
+      "start": "Plant a row of zinnias or marigolds beside the vegetables to draw pollinators.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Using wood ash in the garden": {
+      "about": "Spreading wood ash to raise soil pH and add potash, and knowing when not to.",
+      "start": "Read the card, test your soil pH first, and keep ash off potatoes and acid-lovers.",
+      "read": "wood-ash-garden-card"
+    },
+    "Farming and animal care": {
+      "about": "Keeping livestock and field crops: feed, shelter, water, health and the year's work.",
+      "start": "Spend a season helping on a working farm, or start with a few laying hens.",
+      "read": "manual-morris-ten-acres-enough"
+    },
+    "Raising chickens": {
+      "about": "Keeping hens for eggs and meat: coop, feed, water, predators and health.",
+      "start": "Start with four to six hens and a secure coop; keep a daily egg record.",
+      "read": "manual-fb-1508-poultry"
+    },
+    "Raising rabbits": {
+      "about": "Raising rabbits for meat and fur: hutches, feed, breeding and humane processing.",
+      "start": "Begin with one buck and two does of a meat breed, and keep breeding records.",
+      "read": "manual-fb-1090-rabbits"
+    },
+    "Goat keeping and milking": {
+      "about": "Keeping dairy goats: fencing, feed, hoof care, kidding and twice-daily milking.",
+      "start": "Spend time with a goat keeper at milking, then start with two does.",
+      "read": "manual-fb-920-goats"
+    },
+    "Beekeeping": {
+      "about": "Keeping honeybees for honey, wax and pollination: hives, inspections, swarms and winter care.",
+      "start": "Join a local beekeepers' club and help with hive inspections before buying bees.",
+      "read": "manual-beekeeping-us"
+    },
+    "Fencing and paddocks": {
+      "about": "Building and mending fence (woven, barbed, electric) and planning paddocks for grazing.",
+      "start": "Walk and repair a stretch of fence, and learn to set a corner brace.",
+      "read": "manual-fb-1832-fences"
+    },
+    "Animal first aid": {
+      "about": "Treating wounds, bloat, lameness and birthing trouble in livestock until help comes.",
+      "start": "Put together an animal first-aid kit and learn normal temperature and pulse for your animals.",
+      "read": "manual-usda-diseases-cattle"
+    },
+    "Breeding and record-keeping": {
+      "about": "Choosing breeding stock and keeping records of births, yields, health and lineage.",
+      "start": "Keep a simple notebook for each animal: dates, weights, yields and treatments.",
+      "read": "manual-plumb-types-breeds"
+    },
+    "Haymaking and feed storage": {
+      "about": "Cutting, drying and storing hay and grain so animals eat through winter.",
+      "start": "Help bring in a cutting of hay and learn how dry is dry enough to stack.",
+      "read": "manual-mcclure-haymaking"
+    },
+    "Horse care and riding": {
+      "about": "Feeding, grooming, hoof care, tack and riding or driving a horse.",
+      "start": "Take riding lessons and help muck out and groom at a stable.",
+      "read": "manual-usda-diseases-horse"
+    },
+    "Dog training": {
+      "about": "Teaching a dog to come, stay, guard, herd or track, with patience and consistency.",
+      "start": "Teach one command a week, five minutes twice a day, starting with recall.",
+      "read": null
+    },
+    "Aquaponics": {
+      "about": "Raising fish and vegetables together in one recirculating system.",
+      "start": "Read the guide and set up a small tank with a grow bed over it.",
+      "read": "aquaponics-basics"
+    },
+    "Foraging (with expert identification)": {
+      "about": "Gathering wild food only when an expert has confirmed the plant, never by photo or app alone.",
+      "start": "Go out with an experienced forager or extension class; never eat a carrot-family plant.",
+      "read": "carrot-family-card"
+    },
+    "Mushroom identification (with an expert)": {
+      "about": "Telling mushrooms apart by spore print, gills, habitat and look-alikes, always confirmed by an expert.",
+      "start": "Join a mycological society walk; do the app's checklist before logging any find.",
+      "read": "mushroom-checklist-card"
+    },
+    "Wild edible plant identification": {
+      "about": "Knowing a few safe wild plants for certain, with their poisonous look-alikes.",
+      "start": "Learn three unmistakable plants (dandelion, cattail, blackberry) with an expert first.",
+      "read": "manual-fm-21-76-1"
+    },
+    "Nut gathering and processing": {
+      "about": "Collecting, curing, cracking and storing acorns, walnuts, hickory and other nuts.",
+      "start": "Gather black walnuts or hickory nuts this fall; cure and crack a batch.",
+      "read": "manual-tree-crops"
+    },
+    "Berry picking": {
+      "about": "Finding and picking wild and garden berries in season, knowing the safe ones for certain.",
+      "start": "Learn blackberries and raspberries first; they have no deadly look-alikes in North America.",
+      "read": null
+    },
+    "Maple sugaring": {
+      "about": "Tapping maples (and other trees) in late winter and boiling sap down to syrup and sugar.",
+      "start": "Tap two or three sugar maples with spiles and boil the sap outdoors.",
+      "read": "manual-maple-sirup"
+    },
+    "Botany": {
+      "about": "Studying plants: their parts, families and how to key them out.",
+      "start": "Learn the parts of a flower and key out ten plants near home with a field guide.",
+      "read": "manual-comstock-nature-study"
+    },
+    "Tree identification": {
+      "about": "Knowing trees by bark, buds, leaves and form, in every season.",
+      "start": "Learn ten trees on your street or land, in summer and again in winter.",
+      "read": "manual-pinchot-primer-forestry-1"
+    },
+    "Hunting and fishing": {
+      "about": "Taking game and fish lawfully and ethically for food.",
+      "start": "Take your state's hunter education course and buy a license.",
+      "read": "manual-atp-3-50-21"
+    },
+    "Fishing": {
+      "about": "Catching fish with rod, line, net or trap, and cleaning them.",
+      "start": "Learn three knots and fish a local pond with a simple bobber rig.",
+      "read": "manual-rhead-fish-fishing"
+    },
+    "Fly fishing and tying": {
+      "about": "Casting a fly line and tying flies that imitate insects.",
+      "start": "Take a casting lesson and tie a woolly bugger.",
+      "read": "manual-rhead-fish-fishing"
+    },
+    "Ice fishing": {
+      "about": "Fishing through ice safely: ice thickness, augers, tip-ups and staying warm.",
+      "start": "Go with someone experienced and learn safe ice thickness before stepping out.",
+      "read": null
+    },
+    "Deer and big-game hunting": {
+      "about": "Hunting deer and larger game: scouting, shot placement, tracking and recovery.",
+      "start": "Pass hunter education, practice at the range, and hunt first with a mentor.",
+      "read": "manual-fm-23-9"
+    },
+    "Small-game hunting": {
+      "about": "Hunting squirrel, rabbit and birds with shotgun, .22 or bow.",
+      "start": "Hunt squirrels with a mentor; they teach stalking and patience.",
+      "read": "manual-fm-23-9"
+    },
+    "Bowhunting": {
+      "about": "Hunting with bow and arrow: tuning, practice to a sure range, and ethical shots.",
+      "start": "Take a bowhunter education course and shoot every week to a set distance.",
+      "read": "manual-pope-bow-and-arrow"
+    },
+    "Trapping": {
+      "about": "Setting traps lawfully for fur and food, and checking them daily.",
+      "start": "Learn your state's trapping rules and run a few sets with an experienced trapper.",
+      "read": "manual-steel-traps"
+    },
+    "Field dressing game": {
+      "about": "Gutting, cooling and transporting game cleanly so the meat is safe.",
+      "start": "Help a hunter dress a deer, then do one yourself with them beside you.",
+      "read": "manual-fb-1186-pork"
+    },
+    "Tracking": {
+      "about": "Reading tracks and sign to follow animals or people.",
+      "start": "Study tracks in mud or snow near home every day for a week and sketch them.",
+      "read": "manual-scouting-patrolling-1943"
+    },
+    "Hunter safety": {
+      "about": "Safe handling of firearms and bows afield, and knowing your target and beyond.",
+      "start": "Take the state hunter education course; it is required in most states.",
+      "read": "manual-fm-23-9"
+    },
+    "Snares and deadfalls": {
+      "about": "Making snares and deadfall traps for survival food, where the law allows.",
+      "start": "Learn the laws first; practice building sets without baiting them.",
+      "read": "manual-harding-deadfalls-snares"
+    },
+    "Butchery": {
+      "about": "Breaking down a carcass into cuts, and keeping meat clean and cold.",
+      "start": "Watch a butcher, then break down a pork shoulder or a whole chicken.",
+      "read": "manual-fb-1186-pork"
+    },
+    "Poultry processing": {
+      "about": "Killing, scalding, plucking and cleaning birds humanely and safely.",
+      "start": "Help process a few birds with an experienced keeper.",
+      "read": "manual-fb-1508-poultry"
+    },
+    "Knife sharpening": {
+      "about": "Putting and keeping an edge on knives and tools with stones, steels and strops.",
+      "start": "Sharpen every kitchen knife on a two-sided stone and test it on paper.",
+      "read": null
+    },
+    "Sausage making": {
+      "about": "Grinding, seasoning, stuffing and curing meat into sausage.",
+      "start": "Make a batch of fresh breakfast sausage, then try links.",
+      "read": "manual-fb-1186-pork"
+    },
+    "Rendering fat and tallow": {
+      "about": "Melting fat into lard or tallow for cooking, candles and soap.",
+      "start": "Render a pound of beef suet slowly and strain it into a jar.",
+      "read": "tallow-candles-card"
+    },
+    "Curing and smoking meat": {
+      "about": "Preserving meat with salt, nitrite and smoke, following tested methods.",
+      "start": "Cure and smoke a small pork belly into bacon by a tested recipe.",
+      "read": "manual-fb-1186-pork"
+    },
+    "Food preservation and canning": {
+      "about": "Keeping food without a freezer: canning, drying, fermenting, curing and cold storage.",
+      "start": "Read Guide 1 on principles, then can one batch of tomatoes with an experienced canner.",
+      "read": "manual-usda-canning-1"
+    },
+    "Pressure canning": {
+      "about": "Canning low-acid foods (vegetables, meat, beans) in a pressure canner, the only safe way.",
+      "start": "Follow the USDA guide exactly for green beans, and check your gauge each year.",
+      "read": "manual-usda-canning-4"
+    },
+    "Water-bath canning": {
+      "about": "Canning high-acid foods (fruit, pickles, jam, acidified tomatoes) in boiling water.",
+      "start": "Can a batch of fruit by a tested recipe, adjusting the time for your altitude.",
+      "read": "manual-usda-canning-2"
+    },
+    "Canning": {
+      "about": "Keeping food in sealed jars, by water bath for high-acid foods and by pressure canner for low-acid ones.",
+      "start": "Can a batch of fruit by a tested recipe, adjusting the time for your altitude.",
+      "read": "manual-usda-canning-2"
+    },
+    "Dehydrating": {
+      "about": "Drying fruit, vegetables, herbs and meat for long, light storage.",
+      "start": "Dry apple slices in the oven or sun, then store some in a sealed jar.",
+      "read": "manual-fb-984-drying"
+    },
+    "Fermenting vegetables": {
+      "about": "Making sauerkraut, pickles and kimchi by lactic fermentation with salt.",
+      "start": "Make a quart of sauerkraut with cabbage and salt, and taste it each week.",
+      "read": "manual-usda-canning-6"
+    },
+    "Root cellaring": {
+      "about": "Keeping roots, squash and apples through winter in cool, damp, dark storage.",
+      "start": "Store a box of potatoes or carrots in damp sand in the coolest corner you have.",
+      "read": "manual-fb-1939-storage"
+    },
+    "Freeze-drying": {
+      "about": "Preserving food in a home freeze-dryer for very long, light storage.",
+      "start": "Learn the machine's cycle with fruit first, and seal results in mylar with absorbers.",
+      "read": null
+    },
+    "Salting and brining": {
+      "about": "Preserving with dry salt or brine, the oldest way to keep meat, fish and vegetables.",
+      "start": "Salt down a small batch of green beans or fish by a tested method.",
+      "read": "manual-tomlinson-common-salt"
+    },
+    "Jam and jelly making": {
+      "about": "Cooking fruit and sugar to set, and canning it for the shelf.",
+      "start": "Make one batch of strawberry jam and water-bath can it.",
+      "read": "manual-usda-canning-7"
+    },
+    "Pickling": {
+      "about": "Preserving vegetables in vinegar brine, canned or kept cold.",
+      "start": "Make a jar of quick refrigerator pickles, then can a tested recipe.",
+      "read": "manual-usda-canning-6"
+    },
+    "Pemmican making": {
+      "about": "Pounding dried meat with rendered fat (and berries) into a food that keeps for months.",
+      "start": "Make a small batch by the guide with lean dried beef and tallow.",
+      "read": "pemmican"
+    },
+    "Milling and baking": {
+      "about": "Turning stored grain into flour and flour into bread, without depending on a store.",
+      "start": "Grind a cup of wheat in a hand mill and bake it into one loaf.",
+      "read": "manual-fb-389-bread"
+    },
+    "Bread baking": {
+      "about": "Mixing, kneading, rising and baking yeast bread by hand.",
+      "start": "Bake one plain white loaf a week until it comes out the same every time.",
+      "read": "manual-fb-389-bread"
+    },
+    "Sourdough culture keeping": {
+      "about": "Keeping a wild-yeast starter alive and leavening bread with it, with no bought yeast.",
+      "start": "Start a starter with flour and water, feed it daily, and bake when it doubles.",
+      "read": "manual-fb-389-bread"
+    },
+    "Grain milling by hand": {
+      "about": "Grinding wheat, corn and other grain into flour or meal with a hand mill or stones.",
+      "start": "Buy a hand grain mill and grind a week's flour from stored wheat.",
+      "read": "manual-evans-young-millwright"
+    },
+    "Baking without power (Dutch oven, solar oven)": {
+      "about": "Baking with coals in a Dutch oven, in a clay oven, or in a solar oven.",
+      "start": "Bake biscuits in a Dutch oven over coals, counting coals on top and below.",
+      "read": "clay-bank-oven"
+    },
+    "Pastry and cake baking": {
+      "about": "Making pie crust, cakes and sweets for feasts, birthdays and morale.",
+      "start": "Make a pie crust from flour, fat and water, and bake a fruit pie.",
+      "read": null
+    },
+    "Hardtack and field bread": {
+      "about": "Baking hard, dry biscuit that keeps for months, and quick flatbreads.",
+      "start": "Bake a batch of hardtack by the card and store some to test.",
+      "read": "hardtack-card"
+    },
+    "Cooking from storage": {
+      "about": "Making good meals from shelf-stable stores: rice, beans, grains, canned and dried foods.",
+      "start": "Cook from your pantry alone for one week, and note what you ran short of.",
+      "read": "depression-thrift"
+    },
+    "Cooking over fire": {
+      "about": "Cooking on open fire, coals, a grill or a rocket stove, with heat control and safety.",
+      "start": "Cook one full meal over a fire, using coals rather than flame.",
+      "read": "manual-kephart-camping-woodcraft"
+    },
+    "Meal planning and rationing": {
+      "about": "Planning meals so stores last, nutrition holds, and reduced rations are fair.",
+      "start": "Plan a week of meals from your stores and check it against the app's Readiness days.",
+      "read": "manual-fb-1757-diets-family-income"
+    },
+    "Cooking for large groups": {
+      "about": "Feeding many people at once: scaling recipes, big pots, timing and hygiene.",
+      "start": "Cook for a parish supper or a work day, and scale one recipe to 50.",
+      "read": "manual-army-cook-1935"
+    },
+    "Cooking for allergies and special diets": {
+      "about": "Cooking safely for allergies, diabetes, infants and the sick, without cross-contact.",
+      "start": "Learn each household member's needs and make one safe meal everyone can eat.",
+      "read": null
+    },
+    "Cooking": {
+      "about": "Preparing everyday meals from basic ingredients.",
+      "start": "Learn five dishes from scratch that the household likes.",
+      "read": "manual-aunt-sammy-selections"
+    },
+    "Grilling and smoking": {
+      "about": "Cooking and flavoring meat and vegetables over coals and wood smoke.",
+      "start": "Smoke a chicken low and slow, keeping a steady temperature.",
+      "read": null
+    },
+    "Camp cooking": {
+      "about": "Cooking simply and cleanly outdoors on a small stove or fire.",
+      "start": "Cook breakfast on a camp stove in the yard, then on a camping trip.",
+      "read": "manual-kephart-camping-woodcraft"
+    },
+    "Cheese making": {
+      "about": "Turning milk into cheese with culture, rennet, salt and time.",
+      "start": "Make a soft cheese (ricotta or farmer's cheese), then try a pressed one.",
+      "read": "manual-fb-1734-cheese"
+    },
+    "Coffee and tea making": {
+      "about": "Brewing coffee and tea without electricity, and growing or substituting.",
+      "start": "Make coffee with a percolator or pour-over on a camp stove.",
+      "read": null
+    },
+    "Brewing": {
+      "about": "Making beer and ale from grain, hops, yeast and clean water.",
+      "start": "Brew one small batch from an extract kit, keeping everything clean.",
+      "read": "manual-booth-art-brewing"
+    },
+    "Vinegar making": {
+      "about": "Making vinegar from cider, wine or fruit scraps, for cooking, pickling and cleaning.",
+      "start": "Start vinegar from apple scraps by the card and keep a mother.",
+      "read": "vinegar-from-scraps-card"
+    },
+    "Wine and cider making": {
+      "about": "Pressing and fermenting apples and grapes into cider and wine.",
+      "start": "Ferment a gallon of fresh-pressed cider with a clean jug and airlock.",
+      "read": "manual-alwood-cider-making"
+    },
+    "Kombucha and kefir": {
+      "about": "Keeping live cultures that ferment sweet tea or milk into tangy drinks.",
+      "start": "Get a kefir grain or kombucha culture from a friend and keep it fed.",
+      "read": null
+    },
+    "First aid": {
+      "about": "Treating injuries and sudden illness until help arrives.",
+      "start": "Take a Red Cross or community first aid course and stock a kit.",
+      "read": "manual-fm-4-25-11"
+    },
+    "CPR and AED": {
+      "about": "Chest compressions, rescue breaths and using a defibrillator.",
+      "start": "Take a CPR and AED class and renew it every two years.",
+      "read": "manual-fm-4-25-11"
+    },
+    "Bleeding control (tourniquet, wound packing, pressure)": {
+      "about": "Stopping heavy bleeding with pressure, packing and a tourniquet.",
+      "start": "Take a Stop the Bleed class and keep a tourniquet in the kit and car.",
+      "read": "manual-fm-4-25-11"
+    },
+    "Wilderness first aid": {
+      "about": "First aid far from help: assessment, improvising, evacuation decisions.",
+      "start": "Take a wilderness first aid course (about 16 hours).",
+      "read": "manual-st-31-91b-sf-medical"
+    },
+    "Wound care and suturing": {
+      "about": "Cleaning, closing and dressing wounds, and spotting infection.",
+      "start": "Learn cleaning and closing with strips first; suturing only with medical training.",
+      "read": "manual-hospital-corpsman"
+    },
+    "Splinting and fracture care": {
+      "about": "Immobilizing sprains and breaks with splints and slings.",
+      "start": "Practice splinting an arm and a leg with improvised materials.",
+      "read": "manual-fm-4-25-11"
+    },
+    "Triage": {
+      "about": "Sorting the injured so the most urgent are helped first when help is short.",
+      "start": "Take FEMA's CERT course, which teaches simple triage.",
+      "read": "manual-fema-cert"
+    },
+    "Taking vital signs": {
+      "about": "Measuring pulse, breathing, blood pressure and temperature, and knowing normal.",
+      "start": "Take each household member's vitals when well and write them down.",
+      "read": "manual-hospital-corpsman"
+    },
+    "Medication management": {
+      "about": "Keeping, rotating and giving medicines safely: doses, timing, records and expiry.",
+      "start": "Make a medication list for each person and keep it with the kit.",
+      "read": "manual-ships-medicine-chest"
+    },
+    "Dental first aid": {
+      "about": "Handling toothache, lost fillings, broken and knocked-out teeth until a dentist.",
+      "start": "Add a temporary filling kit and clove oil to the first aid kit.",
+      "read": "manual-st-31-91b-sf-medical"
+    },
+    "Nursing care": {
+      "about": "Caring for the sick at home: comfort, feeding, hygiene, turning and watching for change.",
+      "start": "Read Nightingale's notes, then help care for someone ill under guidance.",
+      "read": "manual-home-hygiene-1922"
+    },
+    "Midwifery and childbirth support": {
+      "about": "Helping a woman through labor and birth, and caring for mother and newborn.",
+      "start": "Take an emergency childbirth course; read prenatal care before you need it.",
+      "read": "manual-jardine-midwifery"
+    },
+    "Mental health first aid": {
+      "about": "Helping someone in distress or crisis: listening, calming, and connecting to help.",
+      "start": "Take a Psychological First Aid or Mental Health First Aid course.",
+      "read": "manual-pfa-field-guide"
+    },
+    "Treating heat and cold injuries": {
+      "about": "Recognizing and treating heat exhaustion, heat stroke, hypothermia and frostbite.",
+      "start": "Learn the signs of each, and practice rewarming with a blanket and warm drinks.",
+      "read": "manual-fm-21-76"
+    },
+    "Infection control": {
+      "about": "Stopping illness from spreading: handwashing, isolation, cleaning and safe water.",
+      "start": "Set up a hand-washing station and a sick room plan for the household.",
+      "read": "manual-cdc-principles-epidemiology"
+    },
+    "Herbal medicine": {
+      "about": "Using known medicinal plants for minor complaints, safely and with cautions.",
+      "start": "Learn three common herbs (chamomile, peppermint, calendula) and their cautions.",
+      "read": "manual-usda-medicinal-plants-1930"
+    },
+    "Making salves and balms": {
+      "about": "Infusing herbs in oil and setting them with wax for skin.",
+      "start": "Make a calendula salve from infused oil and beeswax.",
+      "read": "manual-culpeper-herbal"
+    },
+    "Making tinctures": {
+      "about": "Extracting herbs in alcohol or glycerin, measured and labeled.",
+      "start": "Make one tincture of a well-known herb, labeled with date and strength.",
+      "read": "manual-millspaugh-medicinal-plants"
+    },
+    "Herbal teas and infusions": {
+      "about": "Brewing teas from leaves, flowers and roots for comfort and minor ills.",
+      "start": "Grow mint and chamomile and brew a cup from your own plants.",
+      "read": "manual-usda-medicinal-plants-1930"
+    },
+    "Medicinal herb growing": {
+      "about": "Raising medicinal herbs in the garden and drying them right.",
+      "start": "Plant a small bed of calendula, mint, sage and yarrow.",
+      "read": "manual-usda-medicinal-plants-1930"
+    },
+    "Essential oils": {
+      "about": "Using distilled plant oils carefully: diluted, never swallowed, kept from children.",
+      "start": "Learn dilution and safety for one oil before using any on skin.",
+      "read": null
+    },
+    "Childcare": {
+      "about": "Caring for children: safety, feeding, play, rest and teaching.",
+      "start": "Spend time helping with young children; take a pediatric first aid class.",
+      "read": "manual-your-child-one-to-six"
+    },
+    "Infant care": {
+      "about": "Feeding, sleep, hygiene and health of babies under one.",
+      "start": "Read the infant care book and learn safe formula preparation without power.",
+      "read": "manual-infant-care-1929"
+    },
+    "Babysitting": {
+      "about": "Watching others' children safely for a few hours.",
+      "start": "Take a babysitting course that includes first aid.",
+      "read": "manual-your-child-one-to-six"
+    },
+    "Elder care": {
+      "about": "Helping older people with daily life, medicine, mobility and company.",
+      "start": "Visit an elderly neighbor weekly and learn what they would need in an outage.",
+      "read": "manual-home-hygiene-1922"
+    },
+    "Caring for someone bedbound": {
+      "about": "Turning, washing, feeding and preventing bedsores for someone who cannot rise.",
+      "start": "Read the home nursing book and practice a bed bath and turning.",
+      "read": "manual-home-hygiene-1922"
+    },
+    "Special-needs care": {
+      "about": "Caring for a person with a disability or condition, and planning for their needs in a crisis.",
+      "start": "Write a one-page care plan with medicines, routines and what calms them.",
+      "read": "manual-samhsa-tip-57"
+    },
+    "Homeschooling": {
+      "about": "Teaching children at home, by plan, when schools are closed or by choice.",
+      "start": "Plan one week of lessons in reading, arithmetic and a subject you love.",
+      "read": "manual-mason-home-education"
+    },
+    "Breastfeeding support": {
+      "about": "Helping a mother establish and keep breastfeeding, the safest infant food in a crisis.",
+      "start": "Learn latch and positioning from a lactation consultant or support group.",
+      "read": "manual-infant-care-1929"
+    },
+    "Emergency sanitation (toilets, waste)": {
+      "about": "Handling toilet waste when the water stops: buckets, bags, lime and burial.",
+      "start": "Put together a two-bucket toilet kit with bags, sawdust and a lid.",
+      "read": "manual-fb-1227-sewage"
+    },
+    "Laundry by hand": {
+      "about": "Washing clothes without a machine: tubs, plunger, wringing and drying.",
+      "start": "Wash one load by hand with a plunger washer and a wringer.",
+      "read": "manual-fb-1497-laundering"
+    },
+    "Cleaning and disinfecting": {
+      "about": "Cleaning and disinfecting surfaces and wounds with soap and bleach mixed right.",
+      "start": "Learn the bleach dilution for surfaces and mix it fresh.",
+      "read": "manual-cdc-principles-epidemiology"
+    },
+    "Pest and rodent control": {
+      "about": "Keeping mice, rats and insects out of food stores and living space.",
+      "start": "Seal entry holes and store food in metal or glass; set traps.",
+      "read": "manual-fb-856-garden-pests"
+    },
+    "Composting toilets": {
+      "about": "Turning human waste into safe compost with sawdust, time and heat.",
+      "start": "Read the sanitation bulletin and build a bucket-and-sawdust toilet.",
+      "read": "manual-fb-1227-sewage"
+    },
+    "Carpentry": {
+      "about": "Building and repairing with wood: measuring, cutting, joining and finishing.",
+      "start": "Build a simple shelf or box with hand tools.",
+      "read": "manual-fm-5-426"
+    },
+    "Measuring and layout": {
+      "about": "Measuring, squaring and marking so parts fit the first time.",
+      "start": "Learn the 3-4-5 square check and lay out a small frame.",
+      "read": "manual-hodgson-modern-carpentry"
+    },
+    "Framing": {
+      "about": "Building walls, floors and roofs from studs, joists and rafters.",
+      "start": "Help on a shed build and frame one wall.",
+      "read": "manual-fm-5-426"
+    },
+    "Hand-tool woodworking": {
+      "about": "Working wood with saw, plane, chisel and brace, without power.",
+      "start": "Sharpen a chisel and plane, and cut a mortise and tenon.",
+      "read": "manual-moxon"
+    },
+    "Woodworking": {
+      "about": "Making and repairing things of wood: measuring, cutting, joining and finishing.",
+      "start": "Build a simple box with sawn, square cuts and glued, nailed joints.",
+      "read": "manual-moxon"
+    },
+    "Furniture making": {
+      "about": "Making tables, chairs, chests and beds that last.",
+      "start": "Build a stool or small table with sound joints.",
+      "read": "manual-moxon"
+    },
+    "Woodturning": {
+      "about": "Shaping wood on a lathe into bowls, handles and spindles.",
+      "start": "Take a turning class and make a tool handle.",
+      "read": null
+    },
+    "Wood carving and whittling": {
+      "about": "Carving spoons, toys and tools with a knife and gouges.",
+      "start": "Whittle a spoon from green wood with a sharp knife.",
+      "read": null
+    },
+    "Roofing repair": {
+      "about": "Patching shingles, flashing and leaks, safely at height.",
+      "start": "Learn ladder safety; patch a shed roof before the house.",
+      "read": "manual-edgar-roof-coverings"
+    },
+    "Door and window repair": {
+      "about": "Fixing hinges, locks, glass and frames, and boarding broken openings.",
+      "start": "Rehang a sagging door and replace one pane of glass.",
+      "read": "manual-hodgson-modern-carpentry"
+    },
+    "Drywall and plaster repair": {
+      "about": "Patching walls with drywall, joint compound or lime plaster.",
+      "start": "Patch a hole in drywall with a scrap and compound.",
+      "read": "manual-gillmore-limes-mortars"
+    },
+    "Cabinetry": {
+      "about": "Building cabinets, drawers and shelving for storage.",
+      "start": "Build one simple wall cabinet with a door.",
+      "read": "manual-hodgson-modern-carpentry"
+    },
+    "Boarding up and storm prep": {
+      "about": "Covering windows and doors, bracing and securing a house before a storm.",
+      "start": "Cut and label plywood for each window before storm season.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Timber framing": {
+      "about": "Building with heavy timbers joined by pegged joints.",
+      "start": "Help at a timber-frame raising or workshop.",
+      "read": "manual-sturt-wheelwrights-shop"
+    },
+    "Plumbing": {
+      "about": "Installing and repairing water and drain lines and fixtures.",
+      "start": "Learn where every shutoff is and fix one dripping faucet.",
+      "read": "manual-fm-3-34-471"
+    },
+    "Shutting off water and gas": {
+      "about": "Turning off the water main and gas meter quickly in an emergency.",
+      "start": "Find both shutoffs, tag them, and keep the right wrench beside the gas meter.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Fixing leaks and fixtures": {
+      "about": "Stopping drips, replacing washers and cartridges, and fixing toilets.",
+      "start": "Replace a toilet flapper and a faucet washer.",
+      "read": "manual-fm-3-34-471"
+    },
+    "Pipe fitting (PEX, copper, PVC)": {
+      "about": "Cutting and joining pipe with crimp rings, solder or cement.",
+      "start": "Join a short run of PEX and of PVC on the bench.",
+      "read": "manual-fm-3-34-471"
+    },
+    "Water heater maintenance": {
+      "about": "Draining, flushing and servicing a water heater, and using it as stored water.",
+      "start": "Find the drain valve and learn how to draw water from the tank in an outage.",
+      "read": "manual-fm-3-34-471"
+    },
+    "Drain and septic care": {
+      "about": "Keeping drains clear and a septic system working.",
+      "start": "Learn where your septic tank is and when it was last pumped.",
+      "read": "manual-fb-1227-sewage"
+    },
+    "Winterizing pipes": {
+      "about": "Keeping pipes from freezing, and draining a house that will be cold.",
+      "start": "Insulate exposed pipes and learn how to drain the house.",
+      "read": "manual-fm-3-34-471"
+    },
+    "Electrical": {
+      "about": "Understanding and safely working on household electricity.",
+      "start": "Learn your breaker panel and label every circuit.",
+      "read": "manual-neets-01"
+    },
+    "Home wiring basics": {
+      "about": "Replacing outlets, switches and fixtures, with the power off and tested.",
+      "start": "Replace one outlet with the breaker off, testing before you touch.",
+      "read": "manual-neets-04"
+    },
+    "Electrical safety and lockout": {
+      "about": "Making sure circuits are dead before work, and keeping others from turning them on.",
+      "start": "Buy a non-contact tester and use it every time.",
+      "read": "manual-neets-03"
+    },
+    "Using a multimeter": {
+      "about": "Measuring voltage, current, resistance and continuity.",
+      "start": "Check batteries and an extension cord with a multimeter.",
+      "read": "manual-neets-16"
+    },
+    "Low-voltage and 12-volt systems": {
+      "about": "Wiring 12-volt lights, pumps and radios from batteries and solar.",
+      "start": "Wire one 12-volt light to a battery with a fuse.",
+      "read": "manual-kuphaldt-circuits-dc"
+    },
+    "Appliance repair": {
+      "about": "Diagnosing and fixing household appliances: switches, elements, motors.",
+      "start": "Fix one broken lamp or toaster with a multimeter.",
+      "read": "manual-neets-05"
+    },
+    "Metalworking": {
+      "about": "Cutting, shaping, joining and finishing metal.",
+      "start": "Take a beginning metal shop or welding class.",
+      "read": "manual-fm-3-34-343"
+    },
+    "Welding": {
+      "about": "Joining metal with arc, MIG or gas welding.",
+      "start": "Take a welding class and run beads on scrap.",
+      "read": "manual-tm-9-237"
+    },
+    "Brazing and soldering": {
+      "about": "Joining metal with filler at lower heat: copper pipe, electronics, repairs.",
+      "start": "Solder a copper pipe joint and a wire splice.",
+      "read": "manual-tm-9-237"
+    },
+    "Machining and lathe work": {
+      "about": "Making and repairing parts on a lathe and mill.",
+      "start": "Take a machining class at a community college.",
+      "read": "manual-tc-9-524"
+    },
+    "Sheet metal work": {
+      "about": "Cutting, bending and joining sheet metal for ducts, flashing and boxes.",
+      "start": "Make a small box from galvanized sheet.",
+      "read": "manual-fm-3-34-343"
+    },
+    "Tool making and repair": {
+      "about": "Making, mending and rehandling tools.",
+      "start": "Rehandle a hammer or hoe and sharpen it.",
+      "read": "manual-ax-to-grind"
+    },
+    "Blacksmithing": {
+      "about": "Shaping hot iron and steel by hammer and anvil.",
+      "start": "Take a beginner's forging class and make a hook.",
+      "read": "manual-practical-blacksmithing"
+    },
+    "Forge building": {
+      "about": "Building a coal, charcoal or gas forge.",
+      "start": "Build a simple brake-drum forge with a blower.",
+      "read": "manual-practical-blacksmithing"
+    },
+    "Knife making": {
+      "about": "Forging or grinding, hardening and handling a knife.",
+      "start": "Grind a knife from a file under someone's guidance.",
+      "read": "manual-practical-blacksmithing"
+    },
+    "Tool hardening and tempering": {
+      "about": "Heat-treating steel so it holds an edge without breaking.",
+      "start": "Harden and temper a cold chisel and watch the colors.",
+      "read": "manual-practical-blacksmithing"
+    },
+    "Masonry": {
+      "about": "Building with stone, brick, block and mortar.",
+      "start": "Lay a short garden wall with mortar.",
+      "read": "manual-purchase-practical-masonry"
+    },
+    "Concrete work": {
+      "about": "Mixing, forming, pouring and finishing concrete.",
+      "start": "Pour a small slab or post footing.",
+      "read": "manual-navedtra-14043"
+    },
+    "Brick and block laying": {
+      "about": "Laying brick and block level and plumb in mortar.",
+      "start": "Lay a few courses of block on a footing.",
+      "read": "manual-purchase-practical-masonry"
+    },
+    "Stone wall building": {
+      "about": "Building dry-stone or mortared stone walls.",
+      "start": "Build a short dry-stone wall from field stone.",
+      "read": "manual-purchase-practical-masonry"
+    },
+    "Building an oven or rocket stove": {
+      "about": "Building a clay bake oven or an efficient rocket stove.",
+      "start": "Build a clay bank oven by the guide.",
+      "read": "clay-bank-oven"
+    },
+    "Chimney care": {
+      "about": "Inspecting and cleaning chimneys to prevent fires.",
+      "start": "Inspect your chimney each fall; learn to sweep it.",
+      "read": "manual-fb-1889-fireplaces"
+    },
+    "Whitewashing and limewash": {
+      "about": "Coating walls with lime wash to protect and brighten them.",
+      "start": "Mix whitewash by the card and coat a shed wall.",
+      "read": "whitewash-card"
+    },
+    "Small engine repair": {
+      "about": "Keeping mowers, saws, generators and pumps running.",
+      "start": "Change the oil, plug and air filter on one engine.",
+      "read": "manual-audels-gas-engine"
+    },
+    "Two-stroke engines": {
+      "about": "Running and fixing two-stroke engines: fuel mix, plug and carburetor.",
+      "start": "Clean the spark arrestor and plug on a chainsaw.",
+      "read": "manual-audels-gas-engine"
+    },
+    "Carburetor cleaning": {
+      "about": "Taking apart and cleaning a small engine carburetor.",
+      "start": "Clean a carburetor from an old mower.",
+      "read": "manual-audels-gas-engine"
+    },
+    "Lawn and garden equipment care": {
+      "about": "Sharpening, servicing and storing mowers, tillers and tools.",
+      "start": "Sharpen a mower blade and winterize the engine.",
+      "read": "manual-audels-gas-engine"
+    },
+    "Home repair": {
+      "about": "Fixing what breaks around the house before it gets worse.",
+      "start": "Keep a basic tool kit and fix one small thing a week.",
+      "read": "manual-farmer-own-builder"
+    },
+    "Tool maintenance": {
+      "about": "Cleaning, sharpening, oiling and storing tools so they last.",
+      "start": "Clean, sharpen and oil every hand tool once each fall.",
+      "read": "manual-ax-to-grind"
+    },
+    "Rope work and knots": {
+      "about": "Tying the right knot for each job, and caring for rope.",
+      "start": "Learn the bowline, clove hitch, taut-line hitch and sheet bend.",
+      "read": "manual-knots-verrill"
+    },
+    "Rigging and moving heavy loads": {
+      "about": "Moving heavy things safely with levers, rollers, pulleys and slings.",
+      "start": "Read the simple machines chapters and move a heavy stone with a lever.",
+      "read": "manual-basic-machines"
+    },
+    "Gluing, fastening and improvising repairs": {
+      "about": "Fixing things with glue, wire, tape, pins and what is at hand.",
+      "start": "Keep a repair box (epoxy, wire, duct tape, zip ties) and fix one broken item.",
+      "read": "manual-engineer-field-manual-1917"
+    },
+    "3D printing": {
+      "about": "Printing plastic parts from digital models to replace broken pieces.",
+      "start": "Print a replacement knob or clip from a free model.",
+      "read": null
+    },
+    "Model building": {
+      "about": "Building scale models: patience, small tools, reading plans.",
+      "start": "Build one kit with a child, following the plans step by step.",
+      "read": null
+    },
+    "Sewing and mending": {
+      "about": "Repairing and making clothes by hand: patches, buttons, seams and darning.",
+      "start": "Sew on a button, mend a seam and darn a sock.",
+      "read": "manual-fb-1925-abc-mending"
+    },
+    "Sewing": {
+      "about": "Joining and shaping cloth by hand or machine: seams, hems, patches and simple garments.",
+      "start": "Sew a straight seam and a hem by hand, then mend a torn shirt.",
+      "read": "manual-fb-1925-abc-mending"
+    },
+    "Textiles": {
+      "about": "Understanding fibers and cloth: what each is good for and how to care for it.",
+      "start": "Read the textiles book and sort your household's cloth by fiber.",
+      "read": "manual-woolman-textiles"
+    },
+    "Knitting": {
+      "about": "Making warm garments with needles and yarn.",
+      "start": "Knit a scarf in garter stitch, then a hat.",
+      "read": null
+    },
+    "Crocheting": {
+      "about": "Making fabric with one hook and yarn.",
+      "start": "Crochet a dishcloth in single crochet.",
+      "read": null
+    },
+    "Quilting": {
+      "about": "Piecing and quilting warm bedding from scraps.",
+      "start": "Piece a nine-patch block, then a small lap quilt.",
+      "read": null
+    },
+    "Spinning wool": {
+      "about": "Spinning fiber into yarn with a drop spindle or wheel.",
+      "start": "Spin a skein of wool on a drop spindle.",
+      "read": "manual-woolman-textiles"
+    },
+    "Weaving": {
+      "about": "Weaving cloth on a hand loom.",
+      "start": "Weave a strip on a simple frame or inkle loom.",
+      "read": "manual-hooper-hand-loom-weaving"
+    },
+    "Dyeing with plants": {
+      "about": "Coloring fiber with plants, roots and bark, with mordants.",
+      "start": "Dye a skein with onion skins and an alum mordant.",
+      "read": "manual-mairet-vegetable-dyes"
+    },
+    "Pattern making and tailoring": {
+      "about": "Drafting patterns and fitting garments to a person.",
+      "start": "Trace a pattern from a favorite shirt and sew a copy.",
+      "read": "manual-coates-sewing"
+    },
+    "Machine sewing": {
+      "about": "Sewing with a machine, including a treadle that needs no power.",
+      "start": "Sew a straight seam, a hem and a simple bag.",
+      "read": "manual-coates-sewing"
+    },
+    "Embroidery": {
+      "about": "Decorating cloth with stitched designs.",
+      "start": "Learn five stitches on a sampler.",
+      "read": null
+    },
+    "Upholstery": {
+      "about": "Re-covering and restuffing furniture.",
+      "start": "Re-cover a chair seat with new fabric and padding.",
+      "read": null
+    },
+    "Flax growing and linen": {
+      "about": "Growing flax and processing it into linen fiber.",
+      "start": "Read the guide and grow a small plot of fiber flax.",
+      "read": "flax-to-linen"
+    },
+    "Leatherworking": {
+      "about": "Cutting, stitching and finishing leather goods.",
+      "start": "Make a simple belt or sheath with hand stitching.",
+      "read": "manual-hasluck-harness-making"
+    },
+    "Shoe and boot repair": {
+      "about": "Resoling, restitching and caring for footwear.",
+      "start": "Glue and stitch a loose sole, and oil your boots.",
+      "read": "manual-leno-boot-shoemaking"
+    },
+    "Tanning hides": {
+      "about": "Turning raw hides into leather or rawhide.",
+      "start": "Tan one rabbit or squirrel skin by the bulletin.",
+      "read": "manual-fb-1334-tanning"
+    },
+    "Saddle and tack repair": {
+      "about": "Mending harness, saddles and straps.",
+      "start": "Restitch a broken strap with a stitching awl.",
+      "read": "manual-hasluck-harness-making"
+    },
+    "Pottery": {
+      "about": "Shaping and firing clay into useful vessels.",
+      "start": "Take a pottery class and make a few pinch pots.",
+      "read": "manual-potters-craft"
+    },
+    "Wheel throwing": {
+      "about": "Throwing pots on a potter's wheel.",
+      "start": "Take a wheel class and center clay until it is easy.",
+      "read": "manual-potters-craft"
+    },
+    "Kiln firing": {
+      "about": "Firing pottery in a kiln or pit to make it hard.",
+      "start": "Pit-fire a few pots, or help at a studio kiln firing.",
+      "read": "manual-potters-craft"
+    },
+    "Making storage crocks": {
+      "about": "Making glazed crocks for fermenting and storing food.",
+      "start": "Throw or coil a small crock and use a lead-free glaze.",
+      "read": "manual-potters-craft"
+    },
+    "Barrel-making": {
+      "about": "Making casks and buckets from wooden staves and hoops.",
+      "start": "Read the cooperage book and repair or rehoop a small bucket.",
+      "read": "manual-cooperage"
+    },
+    "Basket weaving": {
+      "about": "Weaving baskets from willow, reed or splint.",
+      "start": "Weave a small basket from reed by the book.",
+      "read": "manual-white-how-to-make-baskets"
+    },
+    "Broom making": {
+      "about": "Making brooms from broom corn and a handle.",
+      "start": "Make a hearth broom by the book.",
+      "read": "manual-broom-corn-and-brooms"
+    },
+    "Candle and soap making": {
+      "about": "Making candles and soap from fat, wax and lye.",
+      "start": "Make tallow candles, then a batch of soap with a tested recipe.",
+      "read": "manual-soap-making"
+    },
+    "Cold-process soap": {
+      "about": "Making soap from oils and measured lye, with goggles and gloves.",
+      "start": "Make one batch by weight with a lye calculator and safety gear.",
+      "read": "manual-soap-making"
+    },
+    "Lye making from ash": {
+      "about": "Leaching lye from hardwood ash for soap.",
+      "start": "Read the guide and leach lye from hardwood ash; test its strength.",
+      "read": "lye-soap-from-ash"
+    },
+    "Beeswax products": {
+      "about": "Making candles, salves and wraps from beeswax.",
+      "start": "Pour a beeswax candle and make a lip balm.",
+      "read": "manual-brannt-soap-candles"
+    },
+    "Ham radio operation": {
+      "about": "Talking far by amateur radio, licensed, on many bands.",
+      "start": "Study for the Technician license and pass the exam.",
+      "read": "manual-tm-11-455"
+    },
+    "GMRS radio": {
+      "about": "Family radio with more power and repeaters, under a simple FCC license.",
+      "start": "Get a GMRS license (no exam) and set channels with the household.",
+      "read": "manual-tm-11-455"
+    },
+    "FRS and walkie-talkie use": {
+      "about": "Short-range talk on license-free radios.",
+      "start": "Agree on a channel and check-in times, and test range around home.",
+      "read": null
+    },
+    "Antenna building": {
+      "about": "Building antennas that make any radio reach farther.",
+      "start": "Build a simple dipole for a ham band and test it.",
+      "read": "manual-neets-10"
+    },
+    "Morse code": {
+      "about": "Sending and receiving code, which gets through when voice cannot.",
+      "start": "Learn the letters by sound, 15 minutes a day.",
+      "read": "manual-tm-11-455"
+    },
+    "Net control and message handling": {
+      "about": "Running an on-air net and passing messages accurately.",
+      "start": "Check in to a local ARES or emergency net each week.",
+      "read": "manual-tm-11-455"
+    },
+    "Scanner and weather radio use": {
+      "about": "Listening to weather alerts and local services by scanner.",
+      "start": "Program a weather radio for your county's SAME code.",
+      "read": "manual-tm-11-455"
+    },
+    "Electronics repair and soldering": {
+      "about": "Fixing radios and gadgets: soldering, testing, replacing parts.",
+      "start": "Solder a small kit (a radio or light) together.",
+      "read": "manual-neets-12"
+    },
+    "Shortwave listening": {
+      "about": "Hearing distant broadcasts and news on shortwave.",
+      "start": "Listen each evening for a week and log what you hear.",
+      "read": "manual-neets-17"
+    },
+    "Mesh and off-grid messaging": {
+      "about": "Sending text through radios that relay among themselves, without towers.",
+      "start": "Set up two mesh radios and send a message across the yard.",
+      "read": null
+    },
+    "Clear writing": {
+      "about": "Writing plainly so others understand and act.",
+      "start": "Read The Elements of Style and rewrite one notice in half the words.",
+      "read": "manual-elements-of-style"
+    },
+    "Public speaking": {
+      "about": "Speaking to a group clearly and calmly.",
+      "start": "Speak for two minutes at a meeting, prepared.",
+      "read": "manual-public-speaking"
+    },
+    "Active listening": {
+      "about": "Listening fully and repeating back what was meant.",
+      "start": "In your next disagreement, repeat back the other's point before answering.",
+      "read": "manual-follett-creative-experience"
+    },
+    "Conflict resolution": {
+      "about": "Settling disputes fairly before they harden.",
+      "start": "Read the guide on resolving a quarrel (Matthew 18).",
+      "read": "resolving-a-quarrel"
+    },
+    "Spanish": {
+      "about": "Speaking Spanish, the most-spoken second language in North America.",
+      "start": "Work through Unit 1 of the FSI course aloud.",
+      "read": "manual-fsi-spanish-1"
+    },
+    "Sign language": {
+      "about": "Signing with the deaf and hard of hearing, and in noise or silence.",
+      "start": "Learn the alphabet and 50 everyday signs.",
+      "read": "manual-sign-language"
+    },
+    "A second language": {
+      "about": "Learning any language your neighbors speak.",
+      "start": "Learn greetings, numbers and the words for food, water, help and medicine.",
+      "read": "manual-latin-for-beginners"
+    },
+    "Interpreting and translating": {
+      "about": "Carrying meaning between languages faithfully.",
+      "start": "Translate a simple notice and have a native speaker check it.",
+      "read": null
+    },
+    "Letter writing": {
+      "about": "Writing letters by hand, which still travel when networks fail.",
+      "start": "Write one letter a month to a relative or friend.",
+      "read": "manual-elements-of-style"
+    },
+    "Navigation and map reading": {
+      "about": "Finding your way with map, terrain and landmarks.",
+      "start": "Read the land navigation manual and walk a route by map alone.",
+      "read": "manual-fm-21-26"
+    },
+    "Compass use": {
+      "about": "Taking and following bearings with a compass.",
+      "start": "Walk a triangle on bearings and return to your start.",
+      "read": "manual-fm-21-26"
+    },
+    "Orienteering": {
+      "about": "Racing between checkpoints by map and compass.",
+      "start": "Join a local orienteering meet.",
+      "read": "manual-fm-21-26"
+    },
+    "Celestial navigation": {
+      "about": "Finding direction and position by sun and stars.",
+      "start": "Find north by the North Star and by a shadow stick.",
+      "read": "manual-bowditch-navigator"
+    },
+    "Wilderness survival": {
+      "about": "Staying alive outdoors: shelter, water, fire, signal, food.",
+      "start": "Read the survival manual and spend a night out with a minimal kit.",
+      "read": "manual-atp-3-50-21"
+    },
+    "Shelter building": {
+      "about": "Building shelter from tarp, debris or snow.",
+      "start": "Build a debris hut and sleep in it in mild weather.",
+      "read": "manual-bsa-1911"
+    },
+    "Camping": {
+      "about": "Living outdoors comfortably for a few days.",
+      "start": "Camp a weekend with the household's gear.",
+      "read": "manual-kephart-camping-woodcraft"
+    },
+    "Backpacking": {
+      "about": "Carrying what you need on your back for days on foot.",
+      "start": "Pack your go-bag and hike five miles with it.",
+      "read": "manual-kephart-camping-woodcraft"
+    },
+    "Weather reading": {
+      "about": "Reading sky, wind and pressure to tell coming weather.",
+      "start": "Note clouds and pressure each day for a month.",
+      "read": "manual-bowditch-navigator"
+    },
+    "Search and rescue": {
+      "about": "Finding and helping lost or trapped people.",
+      "start": "Take CERT or join a local search and rescue team.",
+      "read": "manual-fema-cert"
+    },
+    "Canoeing and kayaking": {
+      "about": "Paddling small boats safely.",
+      "start": "Take a paddling class and practice a wet exit.",
+      "read": null
+    },
+    "Swimming and water safety": {
+      "about": "Swimming well and keeping others safe in water.",
+      "start": "Take swimming lessons until you can swim 100 yards and tread water.",
+      "read": null
+    },
+    "Climbing": {
+      "about": "Climbing rock or walls safely with ropes and partners.",
+      "start": "Take an indoor climbing class to learn belaying.",
+      "read": null
+    },
+    "Geocaching": {
+      "about": "Finding hidden caches by GPS coordinates.",
+      "start": "Find three caches near home.",
+      "read": null
+    },
+    "Staying safe without shelter": {
+      "about": "Getting through days without a home: warmth, feet, water and safety.",
+      "start": "Read the first-days guide and the cold card.",
+      "read": "without-a-home-first-days"
+    },
+    "Auto maintenance and repair": {
+      "about": "Keeping a car running: fluids, filters, belts, brakes and fixes.",
+      "start": "Change the oil and check every fluid yourself.",
+      "read": "manual-tm-9-2700"
+    },
+    "Changing tires and jump-starting": {
+      "about": "Changing a flat and jump-starting a dead battery.",
+      "start": "Change a tire in the driveway and practice jump-start cable order.",
+      "read": "manual-tm-9-2700"
+    },
+    "Driving in snow and bad weather": {
+      "about": "Driving safely on ice, snow, flood and in poor sight.",
+      "start": "Practice braking in an empty snowy lot.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Bicycle repair": {
+      "about": "Fixing flats, brakes, chains and gears.",
+      "start": "Patch a tube and adjust your brakes.",
+      "read": null
+    },
+    "Cycling": {
+      "about": "Getting around by bicycle, with no fuel.",
+      "start": "Ride to the store with a load and a lock.",
+      "read": null
+    },
+    "Motorcycle riding and repair": {
+      "about": "Riding and servicing a motorcycle.",
+      "start": "Take a motorcycle safety course.",
+      "read": "manual-tm-9-2700"
+    },
+    "Towing and trailering": {
+      "about": "Hitching, loading and backing a trailer safely.",
+      "start": "Practice backing a trailer in an empty lot.",
+      "read": null
+    },
+    "Boat handling": {
+      "about": "Running and docking a boat, and safety on water.",
+      "start": "Take a boating safety course.",
+      "read": "manual-quartermaster"
+    },
+    "Commercial driving (CDL)": {
+      "about": "Driving trucks and buses under a commercial license.",
+      "start": "Study your state's CDL manual.",
+      "read": null
+    },
+    "Firearm safety": {
+      "about": "Handling and storing firearms so no one is hurt; locked away from children.",
+      "start": "Take a basic firearm safety course and keep every gun locked.",
+      "read": "manual-fm-23-9"
+    },
+    "Marksmanship": {
+      "about": "Shooting accurately: position, sight, trigger and breathing.",
+      "start": "Shoot at a range with an instructor; dry-fire practice at home.",
+      "read": "manual-fm-23-9"
+    },
+    "Firearm cleaning and maintenance": {
+      "about": "Cleaning and inspecting firearms so they work and stay safe.",
+      "start": "Clean your firearm after every range day, unloaded and checked.",
+      "read": "manual-fm-23-9"
+    },
+    "Self-defense": {
+      "about": "Avoiding, escaping and stopping an attack.",
+      "start": "Take a self-defense class; most of it is awareness and escape.",
+      "read": null
+    },
+    "Situational awareness": {
+      "about": "Noticing what is around you and what is out of place.",
+      "start": "Practice noting exits and people when you enter a place.",
+      "read": "manual-scouting-patrolling-1943"
+    },
+    "Home security and hardening": {
+      "about": "Making a home harder to break into: doors, locks, lights.",
+      "start": "Fit longer screws in door strike plates and light the entrances.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Fire safety and extinguishers": {
+      "about": "Preventing fires and putting out small ones.",
+      "start": "Learn PASS with an extinguisher and plan two ways out of each room.",
+      "read": "manual-fema-cert"
+    },
+    "Neighborhood watch": {
+      "about": "Neighbors watching out for each other and reporting.",
+      "start": "Meet the neighbors on your block and share phone numbers.",
+      "read": "manual-fema-cert"
+    },
+    "De-escalation": {
+      "about": "Calming an angry or frightened person before violence.",
+      "start": "Read the tactical negotiation manual on calming a person.",
+      "read": "manual-negotiation-tactical"
+    },
+    "Martial arts": {
+      "about": "Training body and discipline in a fighting art.",
+      "start": "Take classes at a reputable school for a season.",
+      "read": null
+    },
+    "Archery": {
+      "about": "Shooting a bow for sport or food.",
+      "start": "Take an archery lesson and shoot weekly.",
+      "read": "manual-pope-bow-and-arrow"
+    },
+    "CERT disaster response": {
+      "about": "Community Emergency Response Team skills: fire, triage, light rescue.",
+      "start": "Take your county's free CERT course.",
+      "read": "manual-fema-cert"
+    },
+    "Bow-making and fletching": {
+      "about": "Making bows and arrows by hand.",
+      "start": "Make a simple bow and arrows by the book.",
+      "read": "manual-pope-bow-and-arrow"
+    },
+    "Blade-smithing and sharpening": {
+      "about": "Forging and keeping blades sharp.",
+      "start": "Sharpen every blade you own, then try forging.",
+      "read": "manual-practical-blacksmithing"
+    },
+    "Planning and strategy (estimating the situation)": {
+      "about": "Thinking through a situation: mission, ground, people, time, and choices.",
+      "start": "Write a one-page estimate for one disaster your household faces.",
+      "read": "manual-fm-5-103"
+    },
+    "Logistics and supply lines": {
+      "about": "Getting the right things to the right place at the right time.",
+      "start": "Map what the household needs each week and where it comes from.",
+      "read": "manual-thorpe-pure-logistics"
+    },
+    "Small-unit tactics (movement, patrols, defense)": {
+      "about": "How a small group moves, watches and defends together.",
+      "start": "Read the infantry book's lessons; train only with lawful groups.",
+      "read": "manual-infantry-in-battle"
+    },
+    "Field fortification and cover": {
+      "about": "Using and building cover that stops harm.",
+      "start": "Read the fortification manual on cover and concealment.",
+      "read": "manual-fm-5-103"
+    },
+    "Building search and clearing": {
+      "about": "Searching buildings for people safely, as rescue teams do.",
+      "start": "Take CERT light search and rescue training.",
+      "read": "manual-fm-3-06-11"
+    },
+    "Rescue and personnel recovery": {
+      "about": "Finding and bringing back people in danger.",
+      "start": "Read the personnel recovery publication and join a CERT or SAR team.",
+      "read": "manual-jp-3-50"
+    },
+    "Crowd and civil-disturbance control": {
+      "about": "Keeping order and safety among crowds.",
+      "start": "Read the manual for understanding, and learn de-escalation first.",
+      "read": "manual-fm-3-19-15"
+    },
+    "Scouting and observation": {
+      "about": "Watching and reporting accurately without being seen.",
+      "start": "Read Scouting and Patrolling and practice a written observation report.",
+      "read": "manual-scouting-patrolling-1943"
+    },
+    "Counter-surveillance and blending in (the grey man)": {
+      "about": "Not drawing attention, and noticing who is watching.",
+      "start": "Read Baden-Powell's account; practice noticing who is around you.",
+      "read": "manual-baden-powell-spy"
+    },
+    "Reading people (behavior and deception cues)": {
+      "about": "Noticing stress, intent and deception in how people act.",
+      "start": "Read the analysis book on how judgments go wrong.",
+      "read": "manual-heuer-psychology-analysis"
+    },
+    "Intelligence gathering and analysis": {
+      "about": "Collecting information and judging what it means.",
+      "start": "Read the tradecraft primer and practice structured analysis.",
+      "read": "manual-cia-tradecraft-primer"
+    },
+    "Terrain and map-based planning": {
+      "about": "Planning routes and positions with a map and the ground.",
+      "start": "Plan your evacuation routes on a paper map with two alternates.",
+      "read": "manual-fm-21-26"
+    },
+    "Emergency planning": {
+      "about": "Writing the household's plans for each likely disaster.",
+      "start": "Write a plan for your most likely disaster using Emergency Plans.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Leading a team": {
+      "about": "Leading people toward a shared aim with trust and clarity.",
+      "start": "Read the leadership manual and lead one work day.",
+      "read": "manual-fm-22-100"
+    },
+    "Running a meeting": {
+      "about": "Running meetings that decide and end on time.",
+      "start": "Run a family meeting with an agenda and minutes.",
+      "read": "manual-roberts-rules"
+    },
+    "Organizing volunteers": {
+      "about": "Recruiting, assigning and thanking volunteers.",
+      "start": "Organize a cleanup or meal train with a sign-up sheet.",
+      "read": "manual-fema-is-242"
+    },
+    "Mutual aid organizing": {
+      "about": "Neighbors meeting needs together, freely.",
+      "start": "Start a neighbor list of needs and offers.",
+      "read": "manual-mutual-aid"
+    },
+    "Project management": {
+      "about": "Planning work into steps, people, time and resources.",
+      "start": "Plan one project with tasks, owners and dates.",
+      "read": "manual-nasa-se-handbook"
+    },
+    "Hospitality": {
+      "about": "Welcoming guests and strangers well, with food and shelter.",
+      "start": "Host a neighbor for a meal this month.",
+      "read": null
+    },
+    "Mediation": {
+      "about": "Helping two sides reach a fair agreement.",
+      "start": "Read the conciliation book and practice on a small dispute.",
+      "read": "manual-jeans-conciliation-arbitration"
+    },
+    "Fundraising": {
+      "about": "Raising money or goods for a common need.",
+      "start": "Run one small collection for a neighbor's need.",
+      "read": null
+    },
+    "Community gardening": {
+      "about": "Growing food together on shared ground.",
+      "start": "Join or start a community garden plot.",
+      "read": "manual-fb-255-home-garden"
+    },
+    "Homestead systems design": {
+      "about": "Designing a small holding so each part feeds the others.",
+      "start": "Read Ten Acres Enough and sketch your own plan.",
+      "read": "manual-morris-ten-acres-enough"
+    },
+    "Teaching": {
+      "about": "Helping others learn a skill or subject step by step.",
+      "start": "Teach one skill you have to one person, and ask them to teach it back.",
+      "read": "manual-how-to-study"
+    },
+    "Tutoring": {
+      "about": "Helping one learner with a subject at their pace.",
+      "start": "Tutor a child in reading or arithmetic once a week.",
+      "read": "manual-mason-home-education"
+    },
+    "Coaching": {
+      "about": "Helping someone improve by practice and feedback.",
+      "start": "Coach a young player or learner through one season.",
+      "read": "manual-james-talks-teachers"
+    },
+    "Mentoring": {
+      "about": "Guiding a younger person in life and work over time.",
+      "start": "Meet a younger person monthly to share what you know.",
+      "read": "manual-lacordaire-letters-young-men"
+    },
+    "Writing instructions and manuals": {
+      "about": "Writing steps others can follow without you there.",
+      "start": "Write the steps for one household task and have someone follow them.",
+      "read": "manual-elements-of-style"
+    },
+    "Research and fact-checking": {
+      "about": "Finding reliable sources and checking claims.",
+      "start": "Check one rumor against two independent sources.",
+      "read": "manual-thouless-straight-crooked"
+    },
+    "Memorization techniques": {
+      "about": "Remembering facts, texts and routes with method.",
+      "start": "Memorize the household's phone numbers and one psalm.",
+      "read": "manual-how-to-study"
+    },
+    "Budgeting": {
+      "about": "Planning how resources (money, time, stores) will be spent.",
+      "start": "Write one month's budget and compare it with what was spent.",
+      "read": "manual-fb-1757-diets-family-income"
+    },
+    "Bookkeeping": {
+      "about": "Recording money in and out accurately.",
+      "start": "Keep a simple ledger for one month.",
+      "read": "manual-farm-bookkeeping"
+    },
+    "Bartering and negotiating": {
+      "about": "Trading goods and work fairly without money.",
+      "start": "Read the guide to negotiation and barter, and trade one thing with a neighbor.",
+      "read": "manual-negotiation-operational"
+    },
+    "Inventory keeping": {
+      "about": "Knowing what you have, where, and how much.",
+      "start": "Count one shelf and enter it in Inventory.",
+      "read": "manual-rowe-bookkeeping"
+    },
+    "Small business running": {
+      "about": "Making and selling goods or services for a living.",
+      "start": "Sell one thing you make at a market.",
+      "read": "manual-rowe-bookkeeping"
+    },
+    "Selling at markets": {
+      "about": "Selling goods face to face at a fair price.",
+      "start": "Take a table at a farmers' market for a day.",
+      "read": "manual-gild-merchant"
+    },
+    "Document and records protection": {
+      "about": "Keeping key papers safe, copied and ready to grab.",
+      "start": "Copy IDs and deeds into a waterproof go-folder.",
+      "read": "manual-fema-are-you-ready"
+    },
+    "Couponing and frugal shopping": {
+      "about": "Buying more for less by planning and comparing.",
+      "start": "Plan one shopping trip with a list and price comparison.",
+      "read": "depression-thrift"
+    },
+    "Thrift and making do": {
+      "about": "Using up, wearing out, making do or doing without.",
+      "start": "Read the thrift guide and repair one thing instead of buying.",
+      "read": "depression-thrift"
+    },
+    "Computer repair": {
+      "about": "Diagnosing and fixing computer problems.",
+      "start": "Replace a hard drive or RAM in an old computer.",
+      "read": "manual-neets-22"
+    },
+    "Networking and Wi-Fi": {
+      "about": "Setting up and fixing local networks and Wi-Fi.",
+      "start": "Set up a home router and learn its settings.",
+      "read": "manual-neets-17"
+    },
+    "Programming": {
+      "about": "Writing instructions a computer follows.",
+      "start": "Write a small program that solves a household task.",
+      "read": "manual-sicp"
+    },
+    "Data backup and digital security": {
+      "about": "Keeping data safe, copied and private.",
+      "start": "Back up important files to two places, one offline.",
+      "read": null
+    },
+    "Microcontrollers and tinkering (Arduino, Raspberry Pi)": {
+      "about": "Building small gadgets with programmable boards.",
+      "start": "Blink an LED, then read a sensor.",
+      "read": "manual-kuphaldt-circuits-digital"
+    },
+    "Drone flying": {
+      "about": "Flying drones safely and lawfully.",
+      "start": "Learn the FAA rules and fly in an open field.",
+      "read": null
+    },
+    "Video gaming": {
+      "about": "Playing video games, for fun and friendship.",
+      "start": "Play a cooperative game with family.",
+      "read": null
+    },
+    "Electronics troubleshooting (meters and schematics)": {
+      "about": "Finding faults with a meter and a circuit diagram.",
+      "start": "Trace a simple schematic and test it with a meter.",
+      "read": "manual-neets-16"
+    },
+    "Computer hardware repair (parts and boards)": {
+      "about": "Replacing parts and repairing boards.",
+      "start": "Swap parts between two old computers to make one work.",
+      "read": "manual-neets-13"
+    },
+    "Keeping old computers running": {
+      "about": "Maintaining older machines so they keep serving.",
+      "start": "Keep one older laptop with offline software and manuals.",
+      "read": "manual-neets-22"
+    },
+    "Linux and offline servers": {
+      "about": "Running computers and services without the internet.",
+      "start": "Install Linux on an old laptop and run a local file share.",
+      "read": "manual-sicp"
+    },
+    "Chemistry basics": {
+      "about": "Understanding substances and reactions safely.",
+      "start": "Read the elementary chemistry book and do one safe experiment.",
+      "read": "manual-elementary-chemistry"
+    },
+    "Astronomy": {
+      "about": "Learning the sky: stars, planets and seasons.",
+      "start": "Learn five constellations and the North Star.",
+      "read": "manual-young-manual-astronomy"
+    },
+    "Bird watching": {
+      "about": "Watching and naming birds.",
+      "start": "Name ten birds at your feeder.",
+      "read": "manual-comstock-nature-study"
+    },
+    "Insect study": {
+      "about": "Watching and identifying insects.",
+      "start": "Identify ten insects in your garden.",
+      "read": "manual-comstock-nature-study"
+    },
+    "Geology and rock collecting": {
+      "about": "Learning rocks, minerals and land forms.",
+      "start": "Collect and identify ten local rocks.",
+      "read": "manual-comstock-nature-study"
+    },
+    "Weather observation and record-keeping": {
+      "about": "Keeping a daily weather record.",
+      "start": "Record temperature, rain and wind daily for a month.",
+      "read": "manual-comstock-nature-study"
+    },
+    "Ecology and land care": {
+      "about": "Understanding how land, water and life work together.",
+      "start": "Walk your land each season and note what changes.",
+      "read": "manual-clements-plant-succession"
+    },
+    "Singing": {
+      "about": "Using the voice in song.",
+      "start": "Learn three hymns or folk songs by heart.",
+      "read": "manual-st-gregory-hymnal"
+    },
+    "Choir": {
+      "about": "Singing in a group with parts.",
+      "start": "Join a parish or community choir.",
+      "read": "manual-st-gregory-hymnal"
+    },
+    "Guitar": {
+      "about": "Playing chords and songs on guitar.",
+      "start": "Learn G, C, D and E minor and play one song.",
+      "read": null
+    },
+    "Piano": {
+      "about": "Playing piano or keyboard.",
+      "start": "Learn to read a melody and play a simple hymn.",
+      "read": "manual-prout-harmony"
+    },
+    "Fiddle or violin": {
+      "about": "Playing fiddle tunes or violin music.",
+      "start": "Take lessons and learn one tune.",
+      "read": "manual-sharp-appalachian-folk-songs"
+    },
+    "Harmonica and portable instruments": {
+      "about": "Playing small instruments that go anywhere.",
+      "start": "Learn one tune on harmonica.",
+      "read": null
+    },
+    "Drumming": {
+      "about": "Keeping rhythm on drums.",
+      "start": "Learn a steady beat and play with others.",
+      "read": null
+    },
+    "Song leading": {
+      "about": "Leading a group in song.",
+      "start": "Lead one hymn at a family or parish gathering.",
+      "read": "manual-liber-usualis"
+    },
+    "Sacred music and chant": {
+      "about": "Singing the Church's chant and sacred music.",
+      "start": "Learn to read square notes with the plainsong grammar.",
+      "read": "manual-grammar-of-plainsong"
+    },
+    "Drawing": {
+      "about": "Drawing what you see.",
+      "start": "Draw one object from life each day.",
+      "read": null
+    },
+    "Painting": {
+      "about": "Painting in watercolor, oil or acrylic.",
+      "start": "Paint one landscape outside.",
+      "read": null
+    },
+    "Photography": {
+      "about": "Taking clear, useful photographs.",
+      "start": "Photograph every room for an insurance record.",
+      "read": null
+    },
+    "Calligraphy": {
+      "about": "Writing beautiful letters by hand.",
+      "start": "Learn one alphabet with a broad-nib pen.",
+      "read": null
+    },
+    "Jewelry making": {
+      "about": "Making jewelry from wire, beads and metal.",
+      "start": "Make a simple wire-wrapped pendant.",
+      "read": null
+    },
+    "Scrapbooking and family history": {
+      "about": "Keeping the family's story in pictures and notes.",
+      "start": "Make one page about a grandparent.",
+      "read": null
+    },
+    "Toy making": {
+      "about": "Making toys by hand for children.",
+      "start": "Make a wooden top or a rag doll.",
+      "read": "manual-bancroft-games"
+    },
+    "Origami and paper crafts": {
+      "about": "Folding and cutting paper into shapes.",
+      "start": "Fold a crane and teach a child.",
+      "read": null
+    },
+    "Stained glass": {
+      "about": "Cutting and leading colored glass.",
+      "start": "Take a beginner's class and make a sun catcher.",
+      "read": null
+    },
+    "Sign painting and lettering": {
+      "about": "Painting clear signs by hand.",
+      "start": "Letter one sign for your garden or door.",
+      "read": "manual-sign-painting"
+    },
+    "Storytelling": {
+      "about": "Telling stories aloud that teach and delight.",
+      "start": "Tell children one family story each week.",
+      "read": "manual-aesop-fables"
+    },
+    "Reading aloud": {
+      "about": "Reading books aloud well to others.",
+      "start": "Read a chapter aloud to the household each evening.",
+      "read": "manual-lang-blue-fairy-book"
+    },
+    "Journaling": {
+      "about": "Keeping a written record of days and thoughts.",
+      "start": "Write three lines each night.",
+      "read": null
+    },
+    "Creative writing": {
+      "about": "Writing stories, essays and plays.",
+      "start": "Write one short story for the household.",
+      "read": "manual-elements-of-style"
+    },
+    "Poetry": {
+      "about": "Reading and writing poems.",
+      "start": "Memorize one poem a month.",
+      "read": "manual-hopkins-poems"
+    },
+    "Genealogy": {
+      "about": "Tracing family history and lineage.",
+      "start": "Write down what your oldest relative remembers.",
+      "read": null
+    },
+    "Drama and acting": {
+      "about": "Acting in plays and pageants.",
+      "start": "Put on a short play with family or parish.",
+      "read": "manual-shakespeare-complete"
+    },
+    "Physical fitness": {
+      "about": "Strength, endurance and mobility for hard work.",
+      "start": "Follow the training manual's daily exercises for a month.",
+      "read": "manual-army-pt-1914"
+    },
+    "Running": {
+      "about": "Running for health and endurance.",
+      "start": "Run-walk three times a week, building to 30 minutes.",
+      "read": null
+    },
+    "Hiking": {
+      "about": "Walking trails and country on foot.",
+      "start": "Hike five miles with a light pack.",
+      "read": null
+    },
+    "Weightlifting": {
+      "about": "Building strength with weights.",
+      "start": "Learn squat, deadlift and press with a coach.",
+      "read": null
+    },
+    "Yoga and stretching": {
+      "about": "Stretching for flexibility and calm.",
+      "start": "Stretch ten minutes each morning.",
+      "read": null
+    },
+    "Team sports": {
+      "about": "Playing games together, building teamwork.",
+      "start": "Join a local team.",
+      "read": null
+    },
+    "Board games": {
+      "about": "Playing board games together.",
+      "start": "Hold a game night each week.",
+      "read": "manual-bancroft-games"
+    },
+    "Card games": {
+      "about": "Playing card games, needing only a deck.",
+      "start": "Learn three games for a power outage.",
+      "read": "manual-bancroft-games"
+    },
+    "Chess": {
+      "about": "Playing chess, training patience and foresight.",
+      "start": "Learn the moves and play one game a week.",
+      "read": null
+    },
+    "Puzzles": {
+      "about": "Solving puzzles and riddles.",
+      "start": "Do a jigsaw or logic puzzle together.",
+      "read": null
+    },
+    "Outdoor games for children": {
+      "about": "Games children play outside without equipment.",
+      "start": "Teach children three traditional games.",
+      "read": "manual-newell-games-songs"
+    },
+    "Dancing": {
+      "about": "Dancing alone or with others.",
+      "start": "Learn one folk dance.",
+      "read": null
+    },
+    "Praying the Divine Office": {
+      "about": "Praying the Church's hours: Lauds, Vespers, Compline.",
+      "start": "Pray Compline each night for a week.",
+      "read": "manual-divine-office"
+    },
+    "Praying the Rosary": {
+      "about": "Praying the Rosary daily, alone or as a family.",
+      "start": "Pray one decade together each evening.",
+      "read": "manual-raccolta-1910"
+    },
+    "Leading family prayer": {
+      "about": "Leading prayer at home, morning and evening.",
+      "start": "Lead grace before meals and night prayer.",
+      "read": "manual-garden-of-the-soul"
+    },
+    "Catechesis and religious education": {
+      "about": "Teaching the faith clearly.",
+      "start": "Teach one lesson from the Baltimore Catechism each week.",
+      "read": "manual-baltimore-catechism"
+    },
+    "Scripture study": {
+      "about": "Reading and studying Holy Scripture with the Church.",
+      "start": "Read a Gospel with the Catena Aurea.",
+      "read": "manual-douay-rheims"
+    },
+    "Spiritual reading": {
+      "about": "Reading the saints and masters of the spiritual life.",
+      "start": "Read one chapter of the Imitation of Christ daily.",
+      "read": "manual-imitation-of-christ"
+    },
+    "Pilgrimage and walking prayer": {
+      "about": "Walking to holy places in prayer.",
+      "start": "Walk to a nearby church or shrine praying the Rosary.",
+      "read": null
+    },
+    "Visiting the sick and homebound": {
+      "about": "Visiting and helping the sick and housebound.",
+      "start": "Visit one homebound parishioner each month.",
+      "read": "manual-home-hygiene-1922"
+    },
+    "Parish service and ministry": {
+      "about": "Serving the parish community.",
+      "start": "Volunteer for one parish ministry.",
+      "read": null
+    },
+    "Keeping a home reference library": {
+      "about": "Keeping the books and manuals a household needs.",
+      "start": "Check that the app's Library is installed, and add one printed book.",
+      "read": "manual-azarias-books-and-reading"
+    },
+    "Reading technical manuals": {
+      "about": "Reading and following technical manuals.",
+      "start": "Read one manual for an appliance you own.",
+      "read": "manual-how-to-study"
+    },
+    "Bookbinding and book repair": {
+      "about": "Binding and mending books.",
+      "start": "Repair a loose book spine with glue and cloth.",
+      "read": null
+    },
+    "Printing and copying without power": {
+      "about": "Copying by hand press, stencil or hand copying.",
+      "start": "Read Moxon on printing; make a simple stencil.",
+      "read": "manual-moxon-printing"
+    },
+    "Stress management and relaxation": {
+      "about": "Calming body and mind under strain.",
+      "start": "Practice slow breathing for five minutes daily.",
+      "read": "manual-spr-field-guide"
+    },
+    "Coping skills (CBT basics)": {
+      "about": "Noticing and changing unhelpful thoughts.",
+      "start": "Read the brief CBT guide and try one thought record.",
+      "read": "manual-va-brief-cbt"
+    },
+    "Keeping sleep and routine in hard times": {
+      "about": "Holding to sleep and daily rhythm when life is disrupted.",
+      "start": "Set fixed times for rising, meals, prayer and sleep.",
+      "read": "manual-spr-field-guide"
+    },
+    "Supporting someone through grief and loss": {
+      "about": "Being present to someone who grieves.",
+      "start": "Read the PFA guide's section on loss.",
+      "read": "manual-pfa-field-guide"
+    },
+    "Helping children through fear and trauma": {
+      "about": "Helping children feel safe and understood after a disaster.",
+      "start": "Read the PFA guide on children.",
+      "read": "manual-pfa-field-guide"
+    },
+    "Critical thinking": {
+      "about": "Weighing evidence and arguments carefully.",
+      "start": "Read Straight and Crooked Thinking and spot one fallacy a day.",
+      "read": "manual-thouless-straight-crooked"
+    },
+    "Problem solving and decision making": {
+      "about": "Finding causes and choosing a course.",
+      "start": "Write down a problem, three options and their costs.",
+      "read": "manual-dimnet-art-thinking"
+    },
+    "Checking information and rumors": {
+      "about": "Checking news and rumors before acting.",
+      "start": "Check one rumor against two sources before sharing.",
+      "read": "manual-thouless-straight-crooked"
+    },
+    "Systems thinking": {
+      "about": "Seeing how parts affect each other over time.",
+      "start": "Read the cybernetics book's first chapters.",
+      "read": "manual-ashby-introduction-cybernetics"
+    },
+    "Creative thinking and brainstorming": {
+      "about": "Finding new solutions.",
+      "start": "Read The Art of Thought and brainstorm 20 ideas.",
+      "read": "manual-wallas-art-of-thought"
+    }
+  }
+}

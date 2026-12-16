@@ -1,0 +1,100 @@
+{
+ "type": "flowchart",
+ "motion": "trace",
+ "title": "Emergency mode",
+ "subtitle": "Declare from the sidebar or Before you begin",
+ "nodes": [
+  {
+   "id": "dec",
+   "label": "Declare emergency",
+   "row": 0,
+   "col": 1,
+   "shape": "terminal",
+   "icon": "flag"
+  },
+  {
+   "id": "home",
+   "label": "Emergency home",
+   "row": 1,
+   "col": 1,
+   "sub": "event, day, alerts",
+   "focal": true
+  },
+  {
+   "id": "rat",
+   "label": "Rations",
+   "row": 2,
+   "col": 0,
+   "sub": "what to eat today"
+  },
+  {
+   "id": "plan",
+   "label": "The plan",
+   "row": 2,
+   "col": 1,
+   "sub": "roles, contacts, shutoffs, pickup"
+  },
+  {
+   "id": "leave",
+   "label": "Have to leave?",
+   "row": 3,
+   "col": 1,
+   "shape": "decision"
+  },
+  {
+   "id": "bo",
+   "label": "Bug out",
+   "row": 4,
+   "col": 2,
+   "sub": "grab list, go",
+   "icon": "car"
+  },
+  {
+   "id": "end",
+   "label": "End emergency",
+   "row": 4,
+   "col": 1,
+   "shape": "terminal",
+   "sub": "back to normal mode"
+  }
+ ],
+ "edges": [
+  [
+   "dec",
+   "home",
+   "",
+   "primary"
+  ],
+  [
+   "home",
+   "rat"
+  ],
+  [
+   "home",
+   "plan",
+   "",
+   "primary"
+  ],
+  [
+   "plan",
+   "leave",
+   "",
+   "primary"
+  ],
+  [
+   "leave",
+   "bo",
+   "yes"
+  ],
+  [
+   "leave",
+   "end",
+   "over",
+   "primary"
+  ],
+  [
+   "rat",
+   "leave"
+  ]
+ ]
+}

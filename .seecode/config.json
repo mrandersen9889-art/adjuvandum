@@ -1,0 +1,13 @@
+{
+  "skin": "light",
+  "motion": "auto",
+  "exportFormats": "html",
+  "size": "auto",
+  "scale": "auto",
+  "fps": 30,
+  "duration": "auto",
+  "outputDir": "docs/diagrams",
+  "profile": null,
+  "watermark": true,
+  "fonts": "system"
+}

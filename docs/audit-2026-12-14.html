@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adjuvandum links and flow audit</title>
+<style>
+  :root {
+    --bg: #f6f4ef; --surface: #ffffff; --text: #1d1d1b; --muted: #5d5a52; --line: #d9d4c7;
+    --accent: #8a3b12; --fix: #1f6f43; --leave: #5d5a52; --discuss: #8a5a00;
+    --red: #a32020; --chip: #efe9dc; --new: #e3f1e6; --gone: #f6e0dc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #17171a; --surface: #222226; --text: #ecebe6; --muted: #aaa69b; --line: #3a3a40;
+      --accent: #e39a6b; --fix: #6cc690; --leave: #aaa69b; --discuss: #e3b55c;
+      --red: #ef8a8a; --chip: #2d2c30; --new: #1f3527; --gone: #3d2523;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #17171a; --surface: #222226; --text: #ecebe6; --muted: #aaa69b; --line: #3a3a40;
+    --accent: #e39a6b; --fix: #6cc690; --leave: #aaa69b; --discuss: #e3b55c;
+    --red: #ef8a8a; --chip: #2d2c30; --new: #1f3527; --gone: #3d2523;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.55 "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 60rem; margin: 0 auto; padding: 2rem 16px 6rem; }
+  h1 { font-size: 2rem; margin: 0 0 .25rem; letter-spacing: .01em; }
+  h2 { font-size: 1.35rem; margin: 2.5rem 0 .5rem; padding-bottom: .3rem; border-bottom: 2px solid var(--accent); }
+  .lede { color: var(--muted); margin: 0 0 1rem; }
+  .how { background: var(--surface); border: 1px solid var(--line); border-radius: .5rem; padding: 1rem 1.25rem; }
+  .how p { margin: .4rem 0; }
+  .card { background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--line); border-radius: .5rem; padding: 1rem 1.25rem; margin: 1rem 0; }
+  .card.fix, .card.keep { border-left-color: var(--fix); } .card.revert { border-left-color: var(--red); } .card.leave { border-left-color: var(--leave); } .card.discuss { border-left-color: var(--discuss); }
+  .card h3 { margin: 0 0 .35rem; font-size: 1.1rem; }
+  .tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: .05rem .5rem; border-radius: 1rem; background: var(--chip); color: var(--muted); margin-right: .35rem; vertical-align: middle; }
+  .tag.r { color: var(--accent); } .tag.d { color: var(--red); }
+  .card p { margin: .4rem 0; }
+  .label { font-weight: 700; }
+  code { font-size: .85em; background: var(--chip); padding: .05rem .3rem; border-radius: .25rem; word-break: break-word; }
+  fieldset { border: 0; padding: 0; margin: .75rem 0 .4rem; display: flex; gap: .5rem; flex-wrap: wrap; }
+  legend { font-weight: 700; margin-bottom: .3rem; padding: 0; }
+  fieldset label { display: inline-flex; align-items: center; gap: .35rem; border: 1px solid var(--line); border-radius: .4rem; padding: .3rem .75rem; cursor: pointer; }
+  fieldset label:has(input:checked) { border-color: var(--text); font-weight: 700; }
+  textarea { width: 100%; min-height: 3.2rem; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: .4rem; padding: .5rem; }
+  :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .pics { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin: .75rem 0; }
+  @media (max-width: 640px) { .pics { grid-template-columns: 1fr; } }
+  .pic { border: 1px solid var(--line); border-radius: .4rem; padding: .6rem .75rem; background: var(--bg); font-size: .92rem; }
+  .pic .cap { font-weight: 700; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin-bottom: .3rem; }
+  .pic ul { list-style: none; margin: 0; padding: 0; }
+  .pic li { padding: .12rem .4rem; border-radius: .25rem; }
+  .pic li.in { margin-left: 1.1rem; }
+  .pic li.in2 { margin-left: 2.2rem; }
+  .pic li.gone { background: var(--gone); text-decoration: line-through; }
+  .pic li.new { background: var(--new); font-weight: 700; }
+  .pic .h { color: var(--muted); font-size: .8rem; margin-top: .3rem; }
+  .bar { position: sticky; bottom: 0; background: var(--surface); border-top: 1px solid var(--line); padding: .75rem 16px; display: flex; gap: .75rem; align-items: center; justify-content: center; flex-wrap: wrap; }
+  button { font: inherit; font-weight: 700; padding: .5rem 1.1rem; border-radius: .4rem; border: 1px solid var(--text); background: var(--text); color: var(--bg); cursor: pointer; }
+  button.ghost { background: transparent; color: var(--text); }
+  #status { color: var(--muted); font-size: .9rem; }
+  .agreed li { margin: .3rem 0; }
+  .ok { color: var(--fix); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Adjuvandum: links and data-flow audit</h1>
+  <p class="lede">14 December 2026 · for the author · your question: "examine every hyperlink and feature in every page and tell me if data entry leads to any dead ends or the implications of that data do not flow throughout the whole app"</p>
+
+  <div class="how">
+    <p><span class="label">How to answer.</span> Part 2 lists what I have already fixed: choose <b>Keep</b> or <b>Revert</b> for each. Part 3 lists decisions that are yours: choose <b>Fix</b> (do what is proposed), <b>Leave</b> or <b>Discuss</b>, and add a note if you like. Then press <b>Save my answers</b>. It saves <code>audit-answers-2026-12-14.md</code> to Downloads; move it into the app's <code>docs</code> folder and tell me.</p>
+    <p><span class="label">Pictures.</span> Where a proposal changes a screen, <b>Now</b> and <b>Proposed</b> are side by side. <span style="background:var(--new);font-weight:700;padding:0 .3rem">Green</span> is new.</p>
+    <p><span class="label">Kinds.</span> <span class="tag d">Dead end</span> you enter something and the screen leaves you nowhere to go. <span class="tag r">Flow</span> what you enter does not reach the other screens it should change.</p>
+  </div>
+
+  <h2>1. How I checked, and what was sound</h2>
+  <ul class="agreed">
+    <li><b>Every link between screens</b> (all 31 screens): a script read every button that moves you to another screen. <span class="ok">All point at a real screen, and every screen opens.</span></li>
+    <li><b>Every "open at this spot" link</b> (13 kinds, such as "open this product", "open this lifeline", "open Fuel &amp; Heating at Add a burner"): <span class="ok">each one is picked up by the screen it opens.</span></li>
+    <li><b>Where entered data goes</b>: I traced each kind of record to the screens that read it. Stock, people, fuel, burners, vehicles, water, medicines, skills, practice, tasks, goals, gifts, the Village and the Table, the Hunker-Down Test and Risk all reach Readiness, the Dashboard, Reports or Goals as they should.</li>
+    <li><b>Screen names in messages</b>: I searched every message for names of screens that have moved or been renamed.</li>
+    <li>Limits: this was done by reading the code and by the app's automated tests (Rust 405, screens 262, all passing), not by clicking through the running app.</li>
+  </ul>
+
+  <form id="audit">
+  <h2>2. Fixed today (from your hand-test and this audit)</h2>
+
+  <div class="card" data-id="A1" data-kind="done">
+    <h3><span class="tag d">Dead end</span>The Bug-Out Test led nowhere</h3>
+    <p>It said "See Kits." as plain words, listed what no kit has with no way to fix it, and, unlike the Hunker-Down Test and Risk, its failures could not become goals.</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Before</div><ul><li>Carrying too much: Jacob. See Kits.</li><li>GAPS No kit has: water filter.</li><li>RUNS OUT 7 days: water</li></ul></div>
+      <div class="pic"><div class="cap">Now</div><ul><li>Carrying too much: Jacob. <span class="new">Lighten the kits on Kits ›</span></li><li>GAPS No kit has: water filter. <span class="new">Pack it on Kits ›</span></li><li>RUNS OUT 7 days: water <span class="new">Make it a goal</span></li></ul></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="A2" data-kind="done">
+    <h3><span class="tag d">Dead end</span>No place to put new stock</h3>
+    <p>With no locations yet, Create new entry and Take/Add said "add them under Inventory › Locations", and going there would have lost everything typed. Now the form has its own small <b>Add a place</b> box (and "The place is not listed? Add it here"), and the new place is chosen for you.</p>
+  </div>
+
+  <div class="card" data-id="A3" data-kind="done">
+    <h3><span class="tag d">Dead end</span>Meals: logged, but no sign of it and no Undo in sight</h3>
+    <p>Logging a meal was told only to Narrator; Undo was a small underlined word under The day. Now a line appears under the button ("Logged: … It is under The day, below.") with an <b>Undo this meal</b> button, and The day's Undo is a real button with the same name. <b>Whole family</b> ticks everyone in Made for and in Who ate.</p>
+  </div>
+
+  <div class="card" data-id="A4" data-kind="done">
+    <h3><span class="tag r">Flow</span>Old screen names in messages</h3>
+    <p>Messages still sent you to places that have moved: "Inventory › Fuel &amp; Heating" (its own screen now), "› Burners" and "› Safe combinations" (now 2. Burners and 3. Stock and Use), "Inventory › Utilities › Fuel" (now Fuel &amp; Heating › 1. Fuel), "Inventory › Locations" (its own screen now), "Our stoves". Fixed on Readiness, the Hunker-Down Test, Fuel &amp; Heating's lines, the stove picker, Kits › Vehicles and the vehicle error.</p>
+  </div>
+
+  <div class="card" data-id="A5" data-kind="done">
+    <h3><span class="tag r">Flow</span>Links that looked like buttons</h3>
+    <p>Inventory, Meals and Fuel &amp; Heating drew their underlined links as grey buttons, because only some screens carried the link style. It is now one style for the whole app, the one you liked on Kits.</p>
+  </div>
+
+  <div class="card" data-id="A6" data-kind="done">
+    <h3><span class="tag r">Flow</span>Readiness: "No isobutane blend on hand lasts 0 days"</h3>
+    <p>With none of a fuel in stock, it now reads: "No isobutane blend on hand, so nothing for cooking on A Stove, 2 cooked meals a day … You plan for 3 days: 3 days short; you need 6 oz more." (Your hand-test 9: the meal's fuel was not taken because there was no isobutane container in stock to take it from; Meals now says so and links to Fuel &amp; Heating › 1. Fuel.)</p>
+  </div>
+
+  <h2>3. Your decisions</h2>
+
+  <div class="card" data-id="D1">
+    <h3><span class="tag r">Flow</span>What a place is for does not change any count yet</h3>
+    <p>Locations now says what each place is for: Hunkering down, Bugging out, or both. Today that is a label only. Readiness (staying home) counts <i>all</i> stock, including what is packed in kits; the Bug-Out Test counts only what is in kits and the vehicle.</p>
+    <p><span class="label">Proposal:</span> Readiness keeps counting everything at home (a go-bag in the closet is still food if you stay), but says how much of it is packed for leaving. The Bug-Out Test also counts places ticked <b>Bugging out</b> that are not kits (a garage shelf of camping gear) as "to grab on the way out", not as carried.</p>
+    <div class="pics">
+      <div class="pic"><div class="cap">Now: Readiness › Days of supply</div><ul><li>Food: 21 days</li></ul><div class="h">Bug-Out Test: kits and vehicle only</div></div>
+      <div class="pic"><div class="cap">Proposed</div><ul><li>Food: 21 days <span class="new">(3 of them packed in kits for leaving)</span></li></ul><div class="h">Bug-Out Test: kits and vehicle, <b class="new">plus "to grab on the way out" from places ticked Bugging out</b></div></div>
+    </div>
+  </div>
+
+  <div class="card" data-id="D2">
+    <h3><span class="tag r">Flow</span>Bug-Out Test runs are not kept</h3>
+    <p>Each Hunker-Down Test run is saved, with its after-action review, and shows in Reports. A Bug-Out Test run is forgotten when you leave the screen.</p>
+    <p><span class="label">Proposal:</span> save each Bug-Out Test run (date, on foot or by vehicle, what ran out first) and show the latest beside the Hunker-Down Test in Reports and on the Dashboard's readiness line.</p>
+  </div>
+
+  <div class="card" data-id="D3">
+    <h3><span class="tag r">Flow</span>What each person ate stays inside Meals</h3>
+    <p>Meals › The day checks each person against their need and the 2/3 floor, but only for the day you look at, and nowhere else hears of it. (The food itself does flow: it leaves stock, and Readiness counts what is left.)</p>
+    <p><span class="label">Proposal:</span> when anyone was under 2/3 yesterday, the Dashboard says so in one line that opens Meals at that day; Reports gains "A week of meals" (each person's calories a day against need).</p>
+  </div>
+
+  <h2>4. Anything else</h2>
+  <div class="card" data-id="X1">
+    <h3>Something I missed</h3>
+    <p>Write it here and I will add it to the plan.</p>
+  </div>
+  </form>
+</main>
+
+<div class="bar">
+  <button type="button" id="save">Save my answers</button>
+  <button type="button" class="ghost" id="copy">Copy them instead</button>
+  <span id="status" role="status" aria-live="polite"></span>
+</div>
+
+<script>
+  const KEY = 'adjuvandum-audit-2026-12-14';
+  const cards = [...document.querySelectorAll('.card[data-id]')];
+  cards.forEach((c) => {
+    const id = c.dataset.id;
+    const title = c.querySelector('h3').textContent.replace(/^(Redundancy|Disconnect|Dead end|Flow)/, '').trim();
+    const fs = document.createElement('fieldset');
+    fs.innerHTML = '<legend>Your answer for ' + id + '</legend>' +
+      (c.dataset.kind === 'done' ? ['Keep', 'Revert'] : ['Fix', 'Leave', 'Discuss']).map((v) => '<label><input type="radio" name="' + id + '" value="' + v + '"> ' + v + '</label>').join('');
+    const ta = document.createElement('textarea');
+    ta.name = id + '-note';
+    ta.setAttribute('aria-label', 'Notes for ' + id + ': ' + title);
+    ta.placeholder = 'Notes (optional)';
+    if (id === 'X1') { ta.setAttribute('aria-label', 'Anything else'); ta.placeholder = 'Anything else…'; c.appendChild(ta); }
+    else { c.appendChild(fs); c.appendChild(ta); }
+    c.dataset.title = title;
+  });
+  const form = document.getElementById('audit');
+  function read() {
+    const out = {};
+    cards.forEach((c) => {
+      const id = c.dataset.id;
+      const r = form.querySelector('input[name="' + id + '"]:checked');
+      out[id] = { choice: r ? r.value : '', note: form.querySelector('textarea[name="' + id + '-note"]').value };
+    });
+    return out;
+  }
+  function paint() {
+    cards.forEach((c) => {
+      const r = form.querySelector('input[name="' + c.dataset.id + '"]:checked');
+      c.classList.remove('fix', 'leave', 'discuss', 'keep', 'revert');
+      if (r) c.classList.add(r.value.toLowerCase());
+    });
+  }
+  try {
+    const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+    Object.entries(saved).forEach(([id, a]) => {
+      const r = form.querySelector('input[name="' + id + '"][value="' + a.choice + '"]');
+      if (r) r.checked = true;
+      const t = form.querySelector('textarea[name="' + id + '-note"]');
+      if (t) t.value = a.note || '';
+    });
+  } catch (e) {}
+  paint();
+  form.addEventListener('input', () => { paint(); try { localStorage.setItem(KEY, JSON.stringify(read())); } catch (e) {} });
+  function text() {
+    const a = read();
+    let s = '# Audit answers, ' + new Date().toISOString().slice(0, 10) + '\n\n(From docs/audit-2026-12-14.html.)\n\n';
+    cards.forEach((c) => {
+      const x = a[c.dataset.id];
+      s += '## ' + c.dataset.id + '. ' + c.dataset.title + '\n\n';
+      if (c.dataset.id !== 'X1') s += 'Answer: ' + (x.choice || '(not answered)') + '\n\n';
+      s += 'Notes: ' + (x.note.trim() || '(none)') + '\n\n';
+    });
+    return s;
+  }
+  const status = document.getElementById('status');
+  document.getElementById('save').addEventListener('click', () => {
+    const blob = new Blob([text()], { type: 'text/markdown' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'audit-answers-2026-12-14.md';
+    document.body.appendChild(a); a.click(); a.remove();
+    status.textContent = 'Saved to your Downloads folder as audit-answers-2026-12-14.md. Move it into the app\'s docs folder.';
+  });
+  document.getElementById('copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(text()); status.textContent = 'Copied. Paste it into the chat.'; }
+    catch (e) { status.textContent = 'Copying was blocked; use Save my answers.'; }
+  });
+</script>
+</body>
+</html>

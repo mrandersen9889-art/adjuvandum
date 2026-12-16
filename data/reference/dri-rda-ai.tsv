@@ -1,0 +1,42 @@
+# Dietary Reference Intakes: Recommended Dietary Allowances (RDA) and Adequate Intakes (AI)
+#
+# Source: Health Canada, "Dietary reference intakes tables: Reference values for vitamins" and
+# "... Reference values for elements" (page details 2025-11-19):
+#   https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-vitamins.html
+#   https://www.canada.ca/en/health-canada/services/food-nutrition/healthy-eating/dietary-reference-intakes/tables/reference-values-elements.html
+# The DRIs are one joint U.S.-Canadian standard (National Academies); the values are the same in both
+# countries. Includes the 2011 calcium and vitamin D values and the 2019 sodium and potassium values.
+#
+# Transcribed 2026-11-17. A plain number is an RDA; a number followed by * is an AI (the tables' own
+# marking). Elements with no RDA or AI (arsenic, boron, nickel, silicon, vanadium, sulfate) are left out.
+# EARs, ULs and CDRRs are in the source tables but not transcribed here.
+#
+# Units: µg = micrograms (U.S. labels: "mcg"); mg = milligrams. Vitamin A is µg RAE; folate is µg DFE;
+# niacin is mg NE (preformed niacin for infants 0-6 months); vitamin E is mg alpha-tocopherol.
+# The two IU columns are printed in the source; tests check them against the conversion factors.
+# Infant groups are 0-5.9 and 6-11.9 months.
+#
+# Tab-separated. Do not edit values without re-checking them against the source pages.
+group	vitamin_a_ug	vitamin_a_iu	vitamin_d_ug	vitamin_d_iu	vitamin_e_mg	vitamin_k_ug	vitamin_c_mg	thiamin_mg	riboflavin_mg	niacin_mg	vitamin_b6_mg	folate_ug	vitamin_b12_ug	pantothenic_acid_mg	biotin_ug	choline_mg	calcium_mg	chromium_ug	copper_ug	fluoride_mg	iodine_ug	iron_mg	magnesium_mg	manganese_mg	molybdenum_ug	phosphorus_mg	selenium_ug	zinc_mg	potassium_mg	sodium_mg	chloride_mg
+infant_0_6m	400*	1333*	10*	400*	4*	2.0*	40*	0.2*	0.3*	2*	0.1*	65*	0.4*	1.7*	5*	125*	200*	0.2*	200*	0.01*	110*	0.27*	30*	0.003*	2*	100*	15*	2*	400*	110*	180*
+infant_7_12m	500*	1667*	10*	400*	5*	2.5*	50*	0.3*	0.4*	4*	0.3*	80*	0.5*	1.8*	6*	150*	260*	5.5*	220*	0.5*	130*	11	75*	0.6*	3*	275*	20*	3	860*	370*	570*
+child_1_3	300	1000	15	600	6	30*	15	0.5	0.5	6	0.5	150	0.9	2*	8*	200*	700	11*	340	0.7*	90	7	80	1.2*	17	460	20	3	2000*	800*	1500*
+child_4_8	400	1333	15	600	7	55*	25	0.6	0.6	8	0.6	200	1.2	3*	12*	250*	1000	15*	440	1*	90	10	130	1.5*	22	500	30	5	2300*	1000*	1900*
+male_9_13	600	2000	15	600	11	60*	45	0.9	0.9	12	1.0	300	1.8	4*	20*	375*	1300	25*	700	2*	120	8	240	1.9*	34	1250	40	8	2500*	1200*	2300*
+male_14_18	900	3000	15	600	15	75*	75	1.2	1.3	16	1.3	400	2.4	5*	25*	550*	1300	35*	890	3*	150	11	410	2.2*	43	1250	55	11	3000*	1500*	2300*
+male_19_30	900	3000	15	600	15	120*	90	1.2	1.3	16	1.3	400	2.4	5*	30*	550*	1000	35*	900	4*	150	8	400	2.3*	45	700	55	11	3400*	1500*	2300*
+male_31_50	900	3000	15	600	15	120*	90	1.2	1.3	16	1.3	400	2.4	5*	30*	550*	1000	35*	900	4*	150	8	420	2.3*	45	700	55	11	3400*	1500*	2300*
+male_51_70	900	3000	15	600	15	120*	90	1.2	1.3	16	1.7	400	2.4	5*	30*	550*	1000	30*	900	4*	150	8	420	2.3*	45	700	55	11	3400*	1500*	2000*
+male_71_up	900	3000	20	800	15	120*	90	1.2	1.3	16	1.7	400	2.4	5*	30*	550*	1200	30*	900	4*	150	8	420	2.3*	45	700	55	11	3400*	1500*	1800*
+female_9_13	600	2000	15	600	11	60*	45	0.9	0.9	12	1.0	300	1.8	4*	20*	375*	1300	21*	700	2*	120	8	240	1.6*	34	1250	40	8	2300*	1200*	2300*
+female_14_18	700	2333	15	600	15	75*	65	1.0	1.0	14	1.2	400	2.4	5*	25*	400*	1300	24*	890	3*	150	15	360	1.6*	43	1250	55	9	2300*	1500*	2300*
+female_19_30	700	2333	15	600	15	90*	75	1.1	1.1	14	1.3	400	2.4	5*	30*	425*	1000	25*	900	3*	150	18	310	1.8*	45	700	55	8	2600*	1500*	2300*
+female_31_50	700	2333	15	600	15	90*	75	1.1	1.1	14	1.3	400	2.4	5*	30*	425*	1000	25*	900	3*	150	18	320	1.8*	45	700	55	8	2600*	1500*	2300*
+female_51_70	700	2333	15	600	15	90*	75	1.1	1.1	14	1.5	400	2.4	5*	30*	425*	1200	20*	900	3*	150	8	320	1.8*	45	700	55	8	2600*	1500*	2000*
+female_71_up	700	2333	20	800	15	90*	75	1.1	1.1	14	1.5	400	2.4	5*	30*	425*	1200	20*	900	3*	150	8	320	1.8*	45	700	55	8	2600*	1500*	1800*
+pregnancy_14_18	750	2500	15	600	15	75*	80	1.4	1.4	18	1.9	600	2.6	6*	30*	450*	1300	29*	1000	3*	220	27	400	2.0*	50	1250	60	12	2600*	1500*	2300*
+pregnancy_19_30	770	2567	15	600	15	90*	85	1.4	1.4	18	1.9	600	2.6	6*	30*	450*	1000	30*	1000	3*	220	27	350	2.0*	50	700	60	11	2900*	1500*	2300*
+pregnancy_31_50	770	2567	15	600	15	90*	85	1.4	1.4	18	1.9	600	2.6	6*	30*	450*	1000	30*	1000	3*	220	27	360	2.0*	50	700	60	11	2900*	1500*	2300*
+lactation_14_18	1200	4000	15	600	19	75*	115	1.4	1.6	17	2.0	500	2.8	7*	35*	550*	1300	44*	1300	3*	290	10	360	2.6*	50	1250	70	13	2500*	1500*	2300*
+lactation_19_30	1300	4333	15	600	19	90*	120	1.4	1.6	17	2.0	500	2.8	7*	35*	550*	1000	45*	1300	3*	290	9	310	2.6*	50	700	70	12	2800*	1500*	2300*
+lactation_31_50	1300	4333	15	600	19	90*	120	1.4	1.6	17	2.0	500	2.8	7*	35*	550*	1000	45*	1300	3*	290	9	320	2.6*	50	700	70	12	2800*	1500*	2300*

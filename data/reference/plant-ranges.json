@@ -1,0 +1,4991 @@
+{
+ "about": "Where each herb grows in North America: U.S. states and Canadian provinces where USDA NRCS PLANTS records it, with native status by region (L48 = lower 48 states, AK, HI, CAN, PR, VI; \"Native\" or \"Introduced\"). Keyed by the catalog Item name. Source: USDA, NRCS. The PLANTS Database (plants.usda.gov), public domain. Fetched by scripts/fetch-plant-ranges.mjs.",
+ "fetched": "2026-11-25",
+ "missing": [
+  "Myrrh",
+  "Camphor",
+  "Devil's claw",
+  "Boswellia (frankincense)",
+  "Tea tree oil",
+  "Arnica"
+ ],
+ "items": {
+  "Horseradish (with nasturtium)": {
+   "sci": "Armoracia rusticana",
+   "symbol": "ARRU4",
+   "accepted": "Armoracia rusticana G. Gaertn., B. Mey. & Scherb.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Dakota",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Nasturtium": {
+   "sci": "Tropaeolum majus",
+   "symbol": "TRMA7",
+   "accepted": "Tropaeolum majus L.",
+   "native": {
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PB": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "California",
+    "Guam",
+    "Hawaii",
+    "Massachusetts",
+    "New Hampshire",
+    "New York",
+    "Pennsylvania",
+    "Puerto Rico",
+    "U.S. Minor Outlying Islands",
+    "Virginia"
+   ],
+   "canada": []
+  },
+  "Uva ursi (bearberry)": {
+   "sci": "Arctostaphylos uva-ursi",
+   "symbol": "ARUV",
+   "accepted": "Arctostaphylos uva-ursi (L.) Spreng.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "GL": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alaska",
+    "Arizona",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Montana",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Dakota",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Dakota",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Lingonberry": {
+   "sci": "Vaccinium vitis-idaea",
+   "symbol": "VAVI",
+   "accepted": "Vaccinium vitis-idaea L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "GL": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alaska",
+    "Connecticut",
+    "Maine",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "New Hampshire",
+    "Vermont",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Oregon grape (berberine)": {
+   "sci": "Berberis aquifolium",
+   "symbol": "MAAQ2",
+   "accepted": "Mahonia aquifolium (Pursh) Nutt.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "California",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Kentucky",
+    "Michigan",
+    "Montana",
+    "New Jersey",
+    "New York",
+    "Ohio",
+    "Oregon",
+    "Washington"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Black seed (Nigella)": {
+   "sci": "Nigella sativa",
+   "symbol": "NISA2",
+   "accepted": "Nigella sativa L.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Connecticut"
+   ],
+   "canada": []
+  },
+  "Horse chestnut seed extract": {
+   "sci": "Aesculus hippocastanum",
+   "symbol": "AEHI",
+   "accepted": "Aesculus hippocastanum L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Connecticut",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Virginia",
+    "Washington",
+    "West Virginia"
+   ],
+   "canada": [
+    "British Columbia",
+    "New Brunswick",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Green tea": {
+   "sci": "Camellia sinensis",
+   "symbol": "CASI16",
+   "accepted": "Camellia sinensis (L.) Kuntze",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Florida",
+    "Georgia",
+    "North Carolina",
+    "South Carolina"
+   ],
+   "canada": []
+  },
+  "Garden sage": {
+   "sci": "Salvia officinalis",
+   "symbol": "SAOF2",
+   "accepted": "Salvia officinalis L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "California",
+    "Connecticut",
+    "Georgia",
+    "Idaho",
+    "Kentucky",
+    "Maine",
+    "Michigan",
+    "New Jersey",
+    "New York",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia"
+   ],
+   "canada": [
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Hawthorn": {
+   "sci": "Crataegus monogyna",
+   "symbol": "CRMO3",
+   "accepted": "Crataegus monogyna Jacq.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alaska",
+    "Arkansas",
+    "California",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Illinois",
+    "Kentucky",
+    "Maine",
+    "Massachusetts",
+    "Michigan",
+    "Montana",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "British Columbia",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Water hemlock": {
+   "sci": "Cicuta maculata",
+   "symbol": "CIMA2",
+   "accepted": "Cicuta maculata L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Poison hemlock": {
+   "sci": "Conium maculatum",
+   "symbol": "COMA2",
+   "accepted": "Conium maculatum L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Death camas": {
+   "sci": "Toxicoscordion venenosum",
+   "symbol": "ZIVEV",
+   "accepted": "Zigadenus venenosus S. Watson var. venenosus",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "California",
+    "Idaho",
+    "Nevada",
+    "Oregon",
+    "Utah",
+    "Washington"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia"
+   ]
+  },
+  "Pokeweed": {
+   "sci": "Phytolacca americana",
+   "symbol": "PHAM4",
+   "accepted": "Phytolacca americana L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Yew": {
+   "sci": "Taxus canadensis",
+   "symbol": "TACA7",
+   "accepted": "Taxus canadensis Marshall",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Connecticut",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Lily of the valley": {
+   "sci": "Convallaria majalis",
+   "symbol": "COMA7",
+   "accepted": "Convallaria majalis L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Poison ivy and poison sumac": {
+   "sci": "Toxicodendron radicans",
+   "symbol": "TORA2",
+   "accepted": "Toxicodendron radicans (L.) Kuntze",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Sassafras": {
+   "sci": "Sassafras albidum",
+   "symbol": "SAAL5",
+   "accepted": "Sassafras albidum (Nutt.) Nees",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Ontario"
+   ]
+  },
+  "Clove": {
+   "sci": "Syzygium aromaticum",
+   "symbol": "SYAR2",
+   "accepted": "Syzygium aromaticum (L.) Merr. & L.M. Perry",
+   "native": {
+    "PB": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Guam",
+    "Palau"
+   ],
+   "canada": []
+  },
+  "Oregano": {
+   "sci": "Origanum vulgare",
+   "symbol": "ORVU",
+   "accepted": "Origanum vulgare L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arkansas",
+    "California",
+    "Connecticut",
+    "Delaware",
+    "Illinois",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Vermont",
+    "Virginia",
+    "Washington"
+   ],
+   "canada": [
+    "British Columbia",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Peppermint": {
+   "sci": "Mentha ×piperita",
+   "symbol": "MEPI",
+   "accepted": "Mentha ×piperita L. (pro sp.) [aquatica × spicata]",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "PR": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "British Columbia",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Ginger": {
+   "sci": "Zingiber officinale",
+   "symbol": "ZIOF",
+   "accepted": "Zingiber officinale Roscoe",
+   "native": {
+    "PB": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Guam",
+    "Palau",
+    "Puerto Rico",
+    "Virgin Islands"
+   ],
+   "canada": []
+  },
+  "Fennel seed": {
+   "sci": "Foeniculum vulgare",
+   "symbol": "FOVU",
+   "accepted": "Foeniculum vulgare Mill.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arizona",
+    "California",
+    "Connecticut",
+    "Delaware",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Illinois",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "Nevada",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Virgin Islands",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Psyllium husk": {
+   "sci": "Plantago ovata",
+   "symbol": "PLOV",
+   "accepted": "Plantago ovata Forssk.",
+   "native": {
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Arizona",
+    "California",
+    "Nevada",
+    "Texas",
+    "Utah"
+   ],
+   "canada": []
+  },
+  "Senna": {
+   "sci": "Senna alexandrina",
+   "symbol": "SEAL5",
+   "accepted": "Senna alexandrina Mill.",
+   "native": {
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Virgin Islands"
+   ],
+   "canada": []
+  },
+  "Flaxseed": {
+   "sci": "Linum usitatissimum",
+   "symbol": "LIUS",
+   "accepted": "Linum usitatissimum L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Marshmallow root": {
+   "sci": "Althaea officinalis",
+   "symbol": "ALOF2",
+   "accepted": "Althaea officinalis L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "Kentucky",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Nebraska",
+    "New Jersey",
+    "New York",
+    "North Dakota",
+    "Ohio",
+    "Pennsylvania",
+    "Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Dandelion": {
+   "sci": "Taraxacum officinale",
+   "symbol": "TAOF",
+   "accepted": "Taraxacum officinale F.H. Wigg.",
+   "native": {
+    "AK": [
+     "Introduced",
+     "Native"
+    ],
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "GL": [
+     "Introduced",
+     "Native"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced",
+     "Native"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Usnea (old man's beard)": {
+   "sci": "Usnea",
+   "symbol": "USNEA2",
+   "accepted": "Usnea Dill. ex Adans.",
+   "native": {
+    "NA": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "White willow bark": {
+   "sci": "Salix alba",
+   "symbol": "SAAL2",
+   "accepted": "Salix alba L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Dakota",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Manitoba",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Cayenne (capsaicin)": {
+   "sci": "Capsicum annuum",
+   "symbol": "CAAN4",
+   "accepted": "Capsicum annuum L.",
+   "native": {
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced",
+     "Native"
+    ],
+    "NAV": [
+     "Introduced"
+    ],
+    "PB": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "California",
+    "Connecticut",
+    "Florida",
+    "Georgia",
+    "Guam",
+    "Hawaii",
+    "Louisiana",
+    "Maryland",
+    "Mississippi",
+    "Navassa Island",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "Palau",
+    "Pennsylvania",
+    "Puerto Rico",
+    "South Carolina",
+    "Texas",
+    "U.S. Minor Outlying Islands",
+    "Utah",
+    "Virgin Islands",
+    "Virginia"
+   ],
+   "canada": []
+  },
+  "Turmeric": {
+   "sci": "Curcuma longa",
+   "symbol": "CULO",
+   "accepted": "Curcuma longa L.",
+   "native": {
+    "HI": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Hawaii",
+    "Puerto Rico"
+   ],
+   "canada": []
+  },
+  "Rose hip": {
+   "sci": "Rosa canina",
+   "symbol": "ROCA3",
+   "accepted": "Rosa canina L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "California",
+    "Connecticut",
+    "District of Columbia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Missouri",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Utah",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "British Columbia",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Feverfew": {
+   "sci": "Tanacetum parthenium",
+   "symbol": "TAPA6",
+   "accepted": "Tanacetum parthenium (L.) Sch. Bip.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Utah",
+    "Vermont",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Butterbur (PA-free)": {
+   "sci": "Petasites hybridus",
+   "symbol": "PEHY",
+   "accepted": "Petasites hybridus (L.) G. Gaertn., B. Mey. & Scherb.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Connecticut",
+    "Delaware",
+    "Illinois",
+    "Massachusetts",
+    "Michigan",
+    "New Jersey",
+    "New York",
+    "Ohio",
+    "Pennsylvania",
+    "Washington",
+    "West Virginia"
+   ],
+   "canada": []
+  },
+  "Saw palmetto": {
+   "sci": "Serenoa repens",
+   "symbol": "SERE2",
+   "accepted": "Serenoa repens (W. Bartram) Small",
+   "native": {
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Florida",
+    "Georgia",
+    "Louisiana",
+    "Mississippi",
+    "South Carolina",
+    "Texas"
+   ],
+   "canada": []
+  },
+  "Goldenseal": {
+   "sci": "Hydrastis canadensis",
+   "symbol": "HYCA",
+   "accepted": "Hydrastis canadensis L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Ontario"
+   ]
+  },
+  "Thyme": {
+   "sci": "Thymus vulgaris",
+   "symbol": "THVU",
+   "accepted": "Thymus vulgaris L.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Delaware",
+    "Massachusetts",
+    "New York",
+    "Pennsylvania"
+   ],
+   "canada": []
+  },
+  "Mullein": {
+   "sci": "Verbascum thapsus",
+   "symbol": "VETH",
+   "accepted": "Verbascum thapsus L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Elderberry": {
+   "sci": "Sambucus canadensis",
+   "symbol": "SANIC4",
+   "accepted": "Sambucus nigra L. ssp. canadensis (L.) R. Bolli",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "PB": [
+     "Introduced"
+    ],
+    "PR": [
+     "Native"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Guam",
+    "Hawaii",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Palau",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virgin Islands",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Manitoba",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Echinacea": {
+   "sci": "Echinacea purpurea",
+   "symbol": "ECPU",
+   "accepted": "Echinacea purpurea (L.) Moench",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Colorado",
+    "Connecticut",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Ontario"
+   ]
+  },
+  "Slippery elm": {
+   "sci": "Ulmus rubra",
+   "symbol": "ULRU",
+   "accepted": "Ulmus rubra Muhl.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Licorice root": {
+   "sci": "Glycyrrhiza glabra",
+   "symbol": "GLGL",
+   "accepted": "Glycyrrhiza glabra L.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "California",
+    "Nevada",
+    "Utah"
+   ],
+   "canada": []
+  },
+  "Garlic": {
+   "sci": "Allium sativum",
+   "symbol": "ALSA2",
+   "accepted": "Allium sativum L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New York",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Carolina",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Manitoba",
+    "Ontario"
+   ]
+  },
+  "Calendula": {
+   "sci": "Calendula officinalis",
+   "symbol": "CAOF",
+   "accepted": "Calendula officinalis L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "California",
+    "Connecticut",
+    "Maine",
+    "Massachusetts",
+    "Michigan",
+    "New Hampshire",
+    "New York",
+    "Ohio",
+    "Pennsylvania",
+    "Washington",
+    "Wisconsin"
+   ],
+   "canada": [
+    "British Columbia",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Aloe vera gel": {
+   "sci": "Aloe vera",
+   "symbol": "ALVE2",
+   "accepted": "Aloe vera (L.) Burm. f.",
+   "native": {
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Florida",
+    "Hawaii",
+    "Puerto Rico",
+    "Texas",
+    "Virgin Islands"
+   ],
+   "canada": []
+  },
+  "Plantain (common and narrow-leaf)": {
+   "sci": "Plantago major",
+   "symbol": "PLMA2",
+   "accepted": "Plantago major L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PB": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Guam",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "U.S. Minor Outlying Islands",
+    "Utah",
+    "Vermont",
+    "Virgin Islands",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Yarrow": {
+   "sci": "Achillea millefolium",
+   "symbol": "ACMI2",
+   "accepted": "Achillea millefolium L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "GL": [
+     "Native"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced",
+     "Native"
+    ],
+    "SPM": [
+     "Introduced",
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Witch hazel": {
+   "sci": "Hamamelis virginiana",
+   "symbol": "HAVI4",
+   "accepted": "Hamamelis virginiana L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Comfrey": {
+   "sci": "Symphytum officinale",
+   "symbol": "SYOF",
+   "accepted": "Symphytum officinale L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Chamomile (German)": {
+   "sci": "Matricaria chamomilla",
+   "symbol": "MARE6",
+   "accepted": "Matricaria recutita L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arizona",
+    "Arkansas",
+    "Connecticut",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "New Jersey",
+    "New York",
+    "North Dakota",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Virginia",
+    "Washington",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Lemon balm": {
+   "sci": "Melissa officinalis",
+   "symbol": "MEOF2",
+   "accepted": "Melissa officinalis L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arkansas",
+    "California",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia"
+   ],
+   "canada": [
+    "British Columbia",
+    "Manitoba",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Lavender": {
+   "sci": "Lavandula angustifolia",
+   "symbol": "LAAN81",
+   "accepted": "Lavandula angustifolia Mill.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "New York",
+    "Vermont"
+   ],
+   "canada": []
+  },
+  "Valerian": {
+   "sci": "Valeriana officinalis",
+   "symbol": "VAOF",
+   "accepted": "Valeriana officinalis L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Connecticut",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Montana",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Vermont",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Passionflower": {
+   "sci": "Passiflora incarnata",
+   "symbol": "PAIN6",
+   "accepted": "Passiflora incarnata L.",
+   "native": {
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maryland",
+    "Mississippi",
+    "Missouri",
+    "New Jersey",
+    "North Carolina",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "South Carolina",
+    "Tennessee",
+    "Texas",
+    "Virginia",
+    "West Virginia"
+   ],
+   "canada": []
+  },
+  "St. John's wort": {
+   "sci": "Hypericum perforatum",
+   "symbol": "HYPE",
+   "accepted": "Hypericum perforatum L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Cinnamon (Ceylon preferred)": {
+   "sci": "Cinnamomum verum",
+   "symbol": "CIVE2",
+   "accepted": "Cinnamomum verum J. Presl",
+   "native": {
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PB": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Florida",
+    "Guam",
+    "Hawaii",
+    "Palau",
+    "Puerto Rico",
+    "Virgin Islands"
+   ],
+   "canada": []
+  },
+  "Fenugreek": {
+   "sci": "Trigonella foenum-graecum",
+   "symbol": "TRFO80",
+   "accepted": "Trigonella foenum-graecum L.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "California",
+    "Maryland"
+   ],
+   "canada": []
+  },
+  "Caraway": {
+   "sci": "Carum carvi",
+   "symbol": "CACA19",
+   "accepted": "Carum carvi L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Colorado",
+    "Connecticut",
+    "District of Columbia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Dakota",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Rosemary": {
+   "sci": "Rosmarinus officinalis",
+   "symbol": "ROOF",
+   "accepted": "Rosmarinus officinalis L.",
+   "native": {
+    "L48": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "California",
+    "North Carolina",
+    "Oregon",
+    "Puerto Rico",
+    "South Carolina",
+    "Texas"
+   ],
+   "canada": []
+  },
+  "Coriander and cilantro": {
+   "sci": "Coriandrum sativum",
+   "symbol": "COSA",
+   "accepted": "Coriandrum sativum L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Arizona",
+    "California",
+    "Connecticut",
+    "Delaware",
+    "Florida",
+    "Hawaii",
+    "Illinois",
+    "Louisiana",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Missouri",
+    "Montana",
+    "Nevada",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Virginia",
+    "Washington"
+   ],
+   "canada": [
+    "Nova Scotia",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Cranberry": {
+   "sci": "Vaccinium macrocarpon",
+   "symbol": "VAMA",
+   "accepted": "Vaccinium macrocarpon Aiton",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "California",
+    "Connecticut",
+    "Delaware",
+    "Illinois",
+    "Indiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "British Columbia",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Stinging nettle": {
+   "sci": "Urtica dioica",
+   "symbol": "URDI",
+   "accepted": "Urtica dioica L.",
+   "native": {
+    "AK": [
+     "Introduced",
+     "Native"
+    ],
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced",
+     "Native"
+    ],
+    "SPM": [
+     "Introduced",
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Chickweed": {
+   "sci": "Stellaria media",
+   "symbol": "STME2",
+   "accepted": "Stellaria media (L.) Vill.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Purslane": {
+   "sci": "Portulaca oleracea",
+   "symbol": "POOL",
+   "accepted": "Portulaca oleracea L.",
+   "native": {
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced",
+     "Native"
+    ],
+    "NAV": [
+     "Introduced"
+    ],
+    "PB": [
+     "Introduced",
+     "Native"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "VI": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Guam",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Navassa Island",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Palau",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "U.S. Minor Outlying Islands",
+    "Utah",
+    "Vermont",
+    "Virgin Islands",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Wild violet": {
+   "sci": "Viola sororia",
+   "symbol": "VISO",
+   "accepted": "Viola sororia Willd.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Ontario",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Red clover": {
+   "sci": "Trifolium pratense",
+   "symbol": "TRPR2",
+   "accepted": "Trifolium pratense L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Wood sorrel": {
+   "sci": "Oxalis stricta",
+   "symbol": "OXDI2",
+   "accepted": "Oxalis dillenii Jacq.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Ground ivy (creeping Charlie)": {
+   "sci": "Glechoma hederacea",
+   "symbol": "GLHE2",
+   "accepted": "Glechoma hederacea L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Self-heal (heal-all)": {
+   "sci": "Prunella vulgaris",
+   "symbol": "PRVU",
+   "accepted": "Prunella vulgaris L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Shepherd's purse": {
+   "sci": "Capsella bursa-pastoris",
+   "symbol": "CABU2",
+   "accepted": "Capsella bursa-pastoris (L.) Medik.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Nunavut",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Burdock": {
+   "sci": "Arctium minus",
+   "symbol": "ARMI2",
+   "accepted": "Arctium minus Bernh.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Chicory": {
+   "sci": "Cichorium intybus",
+   "symbol": "CIIN",
+   "accepted": "Cichorium intybus L.",
+   "native": {
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Lamb's quarters": {
+   "sci": "Chenopodium album",
+   "symbol": "CHAL7",
+   "accepted": "Chenopodium album L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced",
+     "Native"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Cleavers": {
+   "sci": "Galium aparine",
+   "symbol": "GAAP2",
+   "accepted": "Galium aparine L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Introduced",
+     "Native"
+    ],
+    "GL": [
+     "Introduced"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Yellow dock": {
+   "sci": "Rumex crispus",
+   "symbol": "RUCR",
+   "accepted": "Rumex crispus L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ],
+    "PR": [
+     "Introduced"
+    ],
+    "SPM": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Puerto Rico",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Goldenrod": {
+   "sci": "Solidago canadensis",
+   "symbol": "SOCA6",
+   "accepted": "Solidago canadensis L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Catnip": {
+   "sci": "Nepeta cataria",
+   "symbol": "NECA2",
+   "accepted": "Nepeta cataria L.",
+   "native": {
+    "AK": [
+     "Introduced"
+    ],
+    "CAN": [
+     "Introduced"
+    ],
+    "L48": [
+     "Introduced"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Wild mint": {
+   "sci": "Mentha arvensis",
+   "symbol": "MEAR4",
+   "accepted": "Mentha arvensis L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Labrador",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Bee balm (wild bergamot)": {
+   "sci": "Monarda fistulosa",
+   "symbol": "MOFI",
+   "accepted": "Monarda fistulosa L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arizona",
+    "Arkansas",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "Northwest Territories",
+    "Ontario",
+    "Quebec",
+    "Saskatchewan"
+   ]
+  },
+  "Jewelweed": {
+   "sci": "Impatiens capensis",
+   "symbol": "IMCA",
+   "accepted": "Impatiens capensis Meerb.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Staghorn sumac": {
+   "sci": "Rhus typhina",
+   "symbol": "RHTY",
+   "accepted": "Rhus typhina L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Pine and spruce needles": {
+   "sci": "Pinus strobus",
+   "symbol": "PIST",
+   "accepted": "Pinus strobus L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ],
+    "SPM": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kentucky",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Missouri",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "Ohio",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "Tennessee",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  },
+  "Black walnut": {
+   "sci": "Juglans nigra",
+   "symbol": "JUNI",
+   "accepted": "Juglans nigra L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Manitoba",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Wild onion, garlic and ramps": {
+   "sci": "Allium canadense",
+   "symbol": "ALCA3",
+   "accepted": "Allium canadense L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "New Brunswick",
+    "Ontario",
+    "Quebec"
+   ]
+  },
+  "Cattail": {
+   "sci": "Typha latifolia",
+   "symbol": "TYLA",
+   "accepted": "Typha latifolia L.",
+   "native": {
+    "AK": [
+     "Native"
+    ],
+    "CAN": [
+     "Native"
+    ],
+    "HI": [
+     "Introduced"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Alaska",
+    "Arizona",
+    "Arkansas",
+    "California",
+    "Colorado",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Hawaii",
+    "Idaho",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Montana",
+    "Nebraska",
+    "Nevada",
+    "New Hampshire",
+    "New Jersey",
+    "New Mexico",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Oregon",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Utah",
+    "Vermont",
+    "Virginia",
+    "Washington",
+    "West Virginia",
+    "Wisconsin",
+    "Wyoming"
+   ],
+   "canada": [
+    "Alberta",
+    "British Columbia",
+    "Manitoba",
+    "New Brunswick",
+    "Newfoundland",
+    "Northwest Territories",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec",
+    "Saskatchewan",
+    "Yukon"
+   ]
+  },
+  "Boneset": {
+   "sci": "Eupatorium perfoliatum",
+   "symbol": "EUPE3",
+   "accepted": "Eupatorium perfoliatum L.",
+   "native": {
+    "CAN": [
+     "Native"
+    ],
+    "L48": [
+     "Native"
+    ]
+   },
+   "us": [
+    "Alabama",
+    "Arkansas",
+    "Connecticut",
+    "Delaware",
+    "District of Columbia",
+    "Florida",
+    "Georgia",
+    "Illinois",
+    "Indiana",
+    "Iowa",
+    "Kansas",
+    "Kentucky",
+    "Louisiana",
+    "Maine",
+    "Maryland",
+    "Massachusetts",
+    "Michigan",
+    "Minnesota",
+    "Mississippi",
+    "Missouri",
+    "Nebraska",
+    "New Hampshire",
+    "New Jersey",
+    "New York",
+    "North Carolina",
+    "North Dakota",
+    "Ohio",
+    "Oklahoma",
+    "Pennsylvania",
+    "Rhode Island",
+    "South Carolina",
+    "South Dakota",
+    "Tennessee",
+    "Texas",
+    "Vermont",
+    "Virginia",
+    "West Virginia",
+    "Wisconsin"
+   ],
+   "canada": [
+    "Manitoba",
+    "New Brunswick",
+    "Nova Scotia",
+    "Ontario",
+    "Prince Edward Island",
+    "Quebec"
+   ]
+  }
+ }
+}

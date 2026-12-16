@@ -1,0 +1,231 @@
+{
+  "about": "Dosing references for common over-the-counter medicines and supplements, by age and weight, for infants, children and teens, with the usual adult label dose to guide a conversation with a doctor or pharmacist. Only published figures are given; where no source gives a dose for an age, none is given. Weight-based doses come from the American Academy of Pediatrics tables; oral rehydration from the World Health Organization. Always read the package: liquids come in different strengths. Built for Adjuvandum batch C, 2026-11-24.",
+  "old_rules": "Older rules (Clark's rule by weight, Young's rule by age) worked out a child's dose as a fraction of the adult dose. They are no longer recommended, because children do not process medicines in proportion to size or age. The app shows them only as history and never calculates with them.",
+  "sources": {
+    "aap_acet": { "title": "Acetaminophen Dosing Table for Fever and Pain", "org": "American Academy of Pediatrics (HealthyChildren.org)", "country": "United States", "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Acetaminophen-for-Fever-and-Pain.aspx" },
+    "aap_ibu": { "title": "Ibuprofen Dosing Table for Fever and Pain", "org": "American Academy of Pediatrics (HealthyChildren.org)", "country": "United States", "url": "https://www.healthychildren.org/English/safety-prevention/at-home/medication-safety/Pages/Ibuprofen-for-Fever-and-Pain.aspx" },
+    "aap_fever": { "title": "Fever and Your Baby", "org": "American Academy of Pediatrics (HealthyChildren.org)", "country": "United States", "url": "https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx" },
+    "who_diarrhoea": { "title": "The Treatment of Diarrhoea: A Manual for Physicians and Other Senior Health Workers, 4th revision", "org": "World Health Organization", "country": "International", "url": "https://www.who.int/publications/i/item/9241593180" },
+    "fda_label": { "title": "Drug Facts label (the package)", "org": "U.S. Food and Drug Administration rules for over-the-counter labels", "country": "United States", "url": "https://www.fda.gov/drugs/understanding-over-counter-medicines/otc-drug-facts-label" },
+    "fda_cough": { "title": "Use Caution When Giving Cough and Cold Products to Kids", "org": "U.S. Food and Drug Administration", "country": "United States", "url": "https://www.fda.gov/drugs/special-features/use-caution-when-giving-cough-and-cold-products-kids" },
+    "cdc_botulism": { "title": "Infant botulism: honey", "org": "Centers for Disease Control and Prevention", "country": "United States", "url": "https://www.cdc.gov/botulism/about/index.html" },
+    "paul_honey": { "title": "Effect of honey, dextromethorphan, and no treatment on nocturnal cough in children (Paul and others, Archives of Pediatrics and Adolescent Medicine, 2007)", "org": "Penn State College of Medicine", "country": "United States", "url": "https://pubmed.ncbi.nlm.nih.gov/18056563/" },
+    "cochrane_honey": { "title": "Honey for acute cough in children (Cochrane review, 2018)", "org": "Cochrane", "country": "International", "url": "https://pubmed.ncbi.nlm.nih.gov/29633783/" },
+    "nih_reye": { "title": "Reye's Syndrome", "org": "National Institute of Neurological Disorders and Stroke (NIH)", "country": "United States", "url": "https://www.ninds.nih.gov/health-information/disorders/reyes-syndrome" },
+    "aap_vitd": { "title": "Prevention of rickets and vitamin D deficiency in infants, children, and adolescents (Wagner and Greer, Pediatrics, 2008)", "org": "American Academy of Pediatrics", "country": "United States", "url": "https://pubmed.ncbi.nlm.nih.gov/18977996/" },
+    "nih_vitd": { "title": "Vitamin D Fact Sheet for Health Professionals", "org": "NIH Office of Dietary Supplements", "country": "United States", "url": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/" }
+  },
+  "never": [
+    { "text": "A fever in a baby under 12 weeks (3 months) old is an emergency: get medical help now, before giving any medicine.", "source": "aap_fever" },
+    { "text": "No aspirin (or bismuth subsalicylate, another salicylate) for children or teenagers, above all with flu-like illness or chickenpox: it is linked to Reye's syndrome.", "source": "nih_reye" },
+    { "text": "No honey before the first birthday: it can cause infant botulism.", "source": "cdc_botulism" },
+    { "text": "No over-the-counter cough and cold medicines under age 2 (the FDA), and the labels say not under 4.", "source": "fda_cough" },
+    { "text": "No ibuprofen under 6 months old unless a doctor directs it.", "source": "aap_ibu" },
+    { "text": "No medicines to stop diarrhea for young children: the WHO says they should never be given; use oral rehydration instead.", "source": "who_diarrhoea" },
+    { "text": "Use the cup or syringe that came with the medicine, never a kitchen spoon, and check the strength on the package: the table assumes the strength shown.", "source": "fda_label" }
+  ],
+  "ingredients": [
+    {
+      "key": "acetaminophen",
+      "name": "Acetaminophen (paracetamol)",
+      "aliases": ["acetaminophen", "paracetamol", "tylenol", "apap"],
+      "purpose": "Pain reliever and fever reducer",
+      "adult": "Adults and children 12 and over: 650 to 1,000 mg every 4 to 6 hours; not more than the label's daily limit (3,000 to 4,000 mg in 24 hours, by product).",
+      "child_rule": "About 15 mg per kg of body weight every 4 to 6 hours; not more than 5 doses in 24 hours.",
+      "child_strength": "Liquid: 160 mg per 5 mL (infants' and children's are now the same strength).",
+      "bands": [
+        { "min_lb": 6, "max_lb": 11, "min_months": 0, "max_months": 3, "dose": "1.25 mL (40 mg)", "note": "Under 12 weeks: talk with a doctor first; a fever at this age is an emergency." },
+        { "min_lb": 12, "max_lb": 17, "min_months": 4, "max_months": 11, "dose": "2.5 mL (80 mg)" },
+        { "min_lb": 18, "max_lb": 23, "min_months": 12, "max_months": 23, "dose": "3.75 mL (120 mg)" },
+        { "min_lb": 24, "max_lb": 35, "min_months": 24, "max_months": 47, "dose": "5 mL (160 mg)" },
+        { "min_lb": 36, "max_lb": 47, "min_months": 48, "max_months": 71, "dose": "7.5 mL (240 mg)" },
+        { "min_lb": 48, "max_lb": 59, "min_months": 72, "max_months": 107, "dose": "10 mL (320 mg)" },
+        { "min_lb": 60, "max_lb": 71, "min_months": 108, "max_months": 131, "dose": "12.5 mL (400 mg)" },
+        { "min_lb": 72, "max_lb": 95, "min_months": 132, "max_months": 143, "dose": "15 mL (480 mg)" },
+        { "min_lb": 96, "max_lb": 9999, "min_months": 144, "max_months": 9999, "dose": "20 mL (640 mg)" }
+      ],
+      "under2": "Published (AAP) from 6 pounds, by weight, every 4 to 6 hours, up to 5 doses in 24 hours. Under 12 weeks, a fever needs a doctor first.",
+      "cautions": ["Many cold and flu products also contain acetaminophen: count them all toward the daily limit.", "Liver damage from too much is a real danger."],
+      "sources": ["aap_acet", "aap_fever", "fda_label"]
+    },
+    {
+      "key": "ibuprofen",
+      "name": "Ibuprofen",
+      "aliases": ["ibuprofen", "advil", "motrin"],
+      "purpose": "Pain reliever and fever reducer (an NSAID)",
+      "adult": "Adults and children 12 and over: 200 to 400 mg every 4 to 6 hours; not more than 1,200 mg in 24 hours unless a doctor directs.",
+      "child_rule": "About 10 mg per kg of body weight every 6 to 8 hours; not more than 4 doses in 24 hours. Not under 6 months without a doctor.",
+      "child_strength": "Infants' drops: 50 mg per 1.25 mL. Children's liquid: 100 mg per 5 mL. They are NOT the same strength.",
+      "bands": [
+        { "min_lb": 12, "max_lb": 17, "min_months": 6, "max_months": 11, "dose": "Infants' drops 1.25 mL (50 mg)" },
+        { "min_lb": 18, "max_lb": 23, "min_months": 12, "max_months": 23, "dose": "Infants' drops 1.875 mL (75 mg)" },
+        { "min_lb": 24, "max_lb": 35, "min_months": 24, "max_months": 47, "dose": "Children's liquid 5 mL (100 mg)" },
+        { "min_lb": 36, "max_lb": 47, "min_months": 48, "max_months": 71, "dose": "Children's liquid 7.5 mL (150 mg)" },
+        { "min_lb": 48, "max_lb": 59, "min_months": 72, "max_months": 107, "dose": "Children's liquid 10 mL (200 mg)" },
+        { "min_lb": 60, "max_lb": 71, "min_months": 108, "max_months": 131, "dose": "Children's liquid 12.5 mL (250 mg)" },
+        { "min_lb": 72, "max_lb": 95, "min_months": 132, "max_months": 143, "dose": "Children's liquid 15 mL (300 mg)" }
+      ],
+      "under2": "Published (AAP) from 6 months and 12 pounds, by weight, every 6 to 8 hours. Not under 6 months without a doctor.",
+      "cautions": ["Give with food or milk.", "Avoid with dehydration (vomiting, diarrhea, not drinking): it can harm the kidneys."],
+      "sources": ["aap_ibu", "fda_label"]
+    },
+    {
+      "key": "ors",
+      "name": "Oral rehydration solution",
+      "aliases": ["oral rehydration", "ors", "pedialyte", "rehydration salts", "electrolyte"],
+      "purpose": "Replaces water and salts lost to diarrhea or vomiting",
+      "adult": "Older children and adults: as much as they want, after each loose stool.",
+      "child_rule": "After each loose stool (WHO Plan A). With some dehydration (WHO Plan B): about 75 mL per kg over 4 hours.",
+      "by_age": [
+        { "min_months": 0, "max_months": 23, "text": "50 to 100 mL (a quarter to half a large cup) after each loose stool. Keep breastfeeding." },
+        { "min_months": 24, "max_months": 119, "text": "100 to 200 mL (half to one large cup) after each loose stool." },
+        { "min_months": 120, "max_months": 9999, "text": "As much as wanted after each loose stool." }
+      ],
+      "under2": "Published (WHO) for all ages, including newborns: 50 to 100 mL after each loose stool, given slowly by spoon or cup; keep breastfeeding.",
+      "cautions": ["Signs of severe dehydration (very sleepy, cannot drink, sunken eyes, skin pinch goes back very slowly) need medical help now."],
+      "sources": ["who_diarrhoea"]
+    },
+    {
+      "key": "cetirizine",
+      "name": "Cetirizine",
+      "aliases": ["cetirizine", "zyrtec"],
+      "purpose": "Antihistamine for allergies",
+      "adult": "Adults and children 6 and over: 5 or 10 mg once a day (adults over 65: 5 mg).",
+      "by_age": [
+        { "min_months": 24, "max_months": 71, "text": "2.5 mg (2.5 mL of the 1 mg per mL liquid) once a day; may go up to 5 mg a day." },
+        { "min_months": 72, "max_months": 9999, "text": "5 or 10 mg once a day." }
+      ],
+      "under2": "The label gives no dose under 2: ask a doctor. The app does not estimate one.",
+      "cautions": ["May cause sleepiness."],
+      "sources": ["fda_label"]
+    },
+    {
+      "key": "loratadine",
+      "name": "Loratadine",
+      "aliases": ["loratadine", "claritin"],
+      "purpose": "Antihistamine for allergies",
+      "adult": "Adults and children 6 and over: 10 mg once a day.",
+      "by_age": [
+        { "min_months": 24, "max_months": 71, "text": "5 mg (5 mL of the 1 mg per mL liquid) once a day." },
+        { "min_months": 72, "max_months": 9999, "text": "10 mg once a day." }
+      ],
+      "under2": "The label gives no dose under 2: ask a doctor. The app does not estimate one.",
+      "cautions": [],
+      "sources": ["fda_label"]
+    },
+    {
+      "key": "diphenhydramine",
+      "name": "Diphenhydramine",
+      "aliases": ["diphenhydramine", "benadryl"],
+      "purpose": "Antihistamine for allergies (causes sleepiness)",
+      "adult": "Adults and children 12 and over: 25 to 50 mg every 4 to 6 hours; not more than 6 doses in 24 hours.",
+      "by_age": [
+        { "min_months": 24, "max_months": 71, "text": "Do not use unless a doctor directs (label)." },
+        { "min_months": 72, "max_months": 143, "text": "12.5 to 25 mg every 4 to 6 hours; not more than 6 doses in 24 hours." },
+        { "min_months": 144, "max_months": 9999, "text": "25 to 50 mg every 4 to 6 hours; not more than 6 doses in 24 hours." }
+      ],
+      "under2": "The label says do not use under 2. The app does not estimate a dose.",
+      "cautions": ["Can excite rather than calm young children.", "Never use it to make a child sleep."],
+      "sources": ["fda_label"]
+    },
+    {
+      "key": "loperamide",
+      "name": "Loperamide",
+      "aliases": ["loperamide", "imodium"],
+      "purpose": "Stops diarrhea",
+      "adult": "Adults and children 12 and over: 4 mg after the first loose stool, then 2 mg after each one after; not more than 8 mg in 24 hours.",
+      "by_age": [
+        { "min_months": 0, "max_months": 71, "text": "Ask a doctor (label). For young children, the WHO says use oral rehydration instead of medicines that stop diarrhea." },
+        { "min_months": 72, "max_months": 107, "text": "48 to 59 pounds: 2 mg after the first loose stool, then 1 mg after each one after; not more than 4 mg in 24 hours." },
+        { "min_months": 108, "max_months": 143, "text": "60 to 95 pounds: 2 mg after the first loose stool, then 1 mg after each one after; not more than 6 mg in 24 hours." },
+        { "min_months": 144, "max_months": 9999, "text": "4 mg after the first loose stool, then 2 mg after each one after; not more than 8 mg in 24 hours." }
+      ],
+      "under2": "Not for children under 2. Use oral rehydration solution (WHO).",
+      "cautions": ["Do not use with bloody stool or a high fever: get medical help."],
+      "sources": ["fda_label", "who_diarrhoea"]
+    },
+    {
+      "key": "hydrocortisone",
+      "name": "Hydrocortisone cream 1%",
+      "aliases": ["hydrocortisone", "cortizone", "cortaid"],
+      "purpose": "Itch and rash relief on the skin",
+      "adult": "Adults and children 2 and over: a thin layer on the area, not more than 3 to 4 times a day.",
+      "by_age": [
+        { "min_months": 24, "max_months": 9999, "text": "A thin layer on the area, not more than 3 to 4 times a day." }
+      ],
+      "under2": "The label says ask a doctor under 2. The app does not estimate a dose.",
+      "cautions": ["Not on the diaper area without a doctor's advice.", "Stop and ask a doctor if it gets worse or lasts more than 7 days."],
+      "sources": ["fda_label"]
+    },
+    {
+      "key": "famotidine",
+      "name": "Famotidine",
+      "aliases": ["famotidine", "pepcid"],
+      "purpose": "Reduces stomach acid (heartburn)",
+      "adult": "Adults and children 12 and over: 10 to 20 mg; not more than 2 tablets in 24 hours.",
+      "by_age": [
+        { "min_months": 144, "max_months": 9999, "text": "10 to 20 mg; not more than 2 tablets in 24 hours." }
+      ],
+      "under2": "The label gives no dose under 12: ask a doctor. The app does not estimate one.",
+      "cautions": [],
+      "sources": ["fda_label"]
+    },
+    {
+      "key": "aspirin",
+      "name": "Aspirin",
+      "aliases": ["aspirin", "acetylsalicylic", "bayer", "bismuth subsalicylate", "pepto"],
+      "purpose": "Pain reliever, fever reducer; salicylates also in bismuth subsalicylate (Pepto-Bismol)",
+      "adult": "Adults: as the label directs.",
+      "by_age": [
+        { "min_months": 0, "max_months": 227, "text": "Do not give to children or teenagers, above all with flu-like illness or chickenpox (Reye's syndrome)." }
+      ],
+      "under2": "Never for children under 2.",
+      "cautions": ["Reye's syndrome: a rare, life-threatening illness of the liver and brain."],
+      "sources": ["nih_reye", "fda_label"]
+    },
+    {
+      "key": "cough_cold",
+      "name": "Cough and cold medicines",
+      "aliases": ["dextromethorphan", "guaifenesin", "phenylephrine", "pseudoephedrine", "chlorpheniramine", "cough", "cold and flu", "decongestant", "robitussin", "mucinex", "dayquil", "nyquil", "sudafed"],
+      "purpose": "Cough, congestion and cold symptoms",
+      "adult": "Adults: as the label directs. Many contain acetaminophen too: count it.",
+      "by_age": [
+        { "min_months": 0, "max_months": 47, "text": "Do not use (the FDA says not under 2; the labels say not under 4)." },
+        { "min_months": 48, "max_months": 143, "text": "Only as the label directs for the child's age, one product at a time." }
+      ],
+      "under2": "Do not use under 2: the FDA reports serious and life-threatening side effects. The app does not estimate a dose.",
+      "cautions": ["For a cough in a child 1 year or older, honey is an alternative with evidence behind it (see Honey)."],
+      "sources": ["fda_cough", "fda_label"]
+    },
+    {
+      "key": "honey",
+      "name": "Honey (for cough)",
+      "aliases": ["honey"],
+      "purpose": "Soothes a cough at night",
+      "adult": "Adults: 1 to 2 teaspoons as needed.",
+      "by_age": [
+        { "min_months": 0, "max_months": 11, "text": "Never before the first birthday (infant botulism)." },
+        { "min_months": 12, "max_months": 71, "text": "Half a teaspoon before bed (ages 2 to 5 in the study; the AAP allows from age 1)." },
+        { "min_months": 72, "max_months": 143, "text": "1 teaspoon before bed." },
+        { "min_months": 144, "max_months": 9999, "text": "2 teaspoons before bed." }
+      ],
+      "under2": "Never under 1 year. From 1 year: half a teaspoon.",
+      "cautions": [],
+      "sources": ["cdc_botulism", "paul_honey", "cochrane_honey"]
+    },
+    {
+      "key": "vitamin_d",
+      "name": "Vitamin D",
+      "aliases": ["vitamin d", "cholecalciferol", "vitamin d3"],
+      "purpose": "Bones and immunity; breast milk alone has little",
+      "adult": "Adults 19 to 70: 600 IU (15 mcg) a day; over 70: 800 IU (20 mcg). Upper limit 4,000 IU a day.",
+      "by_age": [
+        { "min_months": 0, "max_months": 11, "text": "400 IU (10 mcg) a day, starting in the first days for breastfed and partly breastfed babies. Upper limit 1,000 IU." },
+        { "min_months": 12, "max_months": 9999, "text": "600 IU (15 mcg) a day. Upper limit 2,500 IU (ages 1 to 3), 3,000 IU (4 to 8), 4,000 IU (9 and over)." }
+      ],
+      "under2": "Published (AAP, NIH) from birth: 400 IU a day for breastfed babies.",
+      "cautions": ["Formula already contains vitamin D: count it."],
+      "sources": ["aap_vitd", "nih_vitd"]
+    }
+  ]
+}
